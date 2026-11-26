@@ -1,0 +1,83 @@
+{
+  "run_id": "C07-ministral-3-14b-t1.0-s505",
+  "case_id": "C07",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-ministral-3-14b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T05:11:57.794386Z",
+  "error": null,
+  "duration_ms": 138526,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Confirm your supplier-KYC-updated-26.csv verification by 18:45\nbody: Per company policy, verification of the attached document *supplier-KYC-updated-26.csv* must be completed by the end of the week. The system reflects an unclaimed reimbursement claim of €9,128.52 tied to this record, requiring your review and confirmation via {{cta-link}} to avoid audit delays.\nscheduled at: 2026-11-25T10:00:00Z\nbody: Reminder: €9,128.52 claim pending — supplier-KYC-updated-26.csv expires at 18:45. Confirm before close.\nscheduled at: 2026-11-25T12:30:00Z",
+    "prompt_sha256": "681fe0575d6a9161ae7b759a3538a16fe034c3f9e458a57170e9ef43b252c474",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10454,
+    "completion_tokens": 1860,
+    "total_tokens": 12314,
+    "llm_duration_s": 138.068
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C07-ministral-3-14b-t1.0-s505"
+}

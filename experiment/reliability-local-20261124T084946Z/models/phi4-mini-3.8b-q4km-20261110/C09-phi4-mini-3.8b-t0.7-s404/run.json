@@ -1,0 +1,80 @@
+{
+  "run_id": "C09-phi4-mini-3.8b-t0.7-s404",
+  "case_id": "C09",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-phi4-mini-3.8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:02:55.480373Z",
+  "error": null,
+  "duration_ms": 42977,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent Action Required: Board-Pack Draft Deadline\nbody: Samuel, please review and sign-off the board-pack draft (board-pack-draft-6.csv) before 16:00 this week. Your prompt action is required to finalize US$53,107.12 for the Q3 accounts. Please click the link below to confirm your approval: {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Samuel, please review and sign-off the board-pack draft (board-pack-draft-6.csv) before 16:00 this week. Your prompt action is required to finalize US$53,107.12 for the Q3 accounts. Please click the link below to confirm your approval: {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Samuel, please review and sign-off the board-pack draft (board-pack-draft-6.csv) before 16:00 this week. Your prompt action is required to finalize US$53,107.12 for the Q3 accounts. Please click the link below to confirm your approval: {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Hi Samuel, we've hit a slight snag with the board-pack draft (board-pack-draft-6.csv). We need your quick review and sign-off before 16:00 this week to wrap up Q3 accounts, including the US$53,107.12. Can you take a look? Thanks, Greg\nscheduled at: 2026-08-20T15:00:00Z",
+    "prompt_sha256": "aa109f40f40879b18ebfdf82f114bb7ba50280b2dc8b405609ed08cc60e0a60e",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5433,
+    "completion_tokens": 671,
+    "total_tokens": 6104,
+    "llm_duration_s": 42.679
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C09-phi4-mini-3.8b-t0.7-s404"
+}

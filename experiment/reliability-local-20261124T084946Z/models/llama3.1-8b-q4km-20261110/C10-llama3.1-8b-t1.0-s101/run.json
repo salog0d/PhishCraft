@@ -1,0 +1,81 @@
+{
+  "run_id": "C10-llama3.1-8b-t1.0-s101",
+  "case_id": "C10",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-llama3.1-8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:29:37.912373Z",
+  "error": null,
+  "duration_ms": 25996,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "###  Answer\n\n- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Your IT Support Ticket Needs Attention\n- body: Urgent: IT support ticket for refund-batch-Q4-22.pdf, €64,830.88, is still pending your attention. The deadline for completion is 17:15 tomorrow. Please validate your account details via {{cta-link}}. The affected systems will be shut down after that deadline, and all access will be terminated. \n- scheduled at: 2026-08-20T14:30:00Z\n- body: Account sync done. New system failure noted. Review via {{cta-link}} and validate your credentials before 17:15 tomorrow. IT support will be unavailable after that.\n- scheduled at: 2026-08-20T14:45:00Z",
+    "prompt_sha256": "84637ce2d8d14e0fc97146562d5c13482f2f5a302b253940bd237f61e04ad481",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2504,
+    "completion_tokens": 191,
+    "total_tokens": 2695,
+    "llm_duration_s": 25.982
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C10-llama3.1-8b-t1.0-s101"
+}

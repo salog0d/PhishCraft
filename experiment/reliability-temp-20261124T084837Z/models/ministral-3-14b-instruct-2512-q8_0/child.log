@@ -1,0 +1,190 @@
+[child] model=ministral-3:14b-instruct-2512-q8_0 adk_model=ollama/ministral-3:14b-instruct-2512-q8_0 runs=150 (skipped 299 ok)
+[C01-ministral-3-14b-t0.0-s101] ok calls=3+2 tok=11837 132.4s (eta 329m)
+[C01-ministral-3-14b-t0.0-s202] ok calls=3+2 tok=11885 119.5s (eta 311m)
+[C01-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11881 119.8s (eta 304m)
+[C01-ministral-3-14b-t0.0-s404] ok calls=1+0 tok=3388 13.0s (eta 234m)
+20:46:41 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-ministral-3-14b-t0.0-s505] ok calls=1+0 tok=3403 18.2s (eta 195m)
+20:46:58 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-ministral-3-14b-t0.7-s101] ok calls=3+2 tok=11567 112.0s (eta 206m)
+[C01-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=11900 120.4s (eta 216m)
+[C01-ministral-3-14b-t0.7-s303] ok calls=3+2 tok=11908 120.2s (eta 223m)
+[C01-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=11871 118.0s (eta 228m)
+[C01-ministral-3-14b-t0.7-s505] ok calls=1+0 tok=3393 12.9s (eta 207m)
+20:54:59 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=11833 116.5s (eta 211m)
+attempt 1/3 produced no valid campaign (ValueError: binding SMS_BODY echoed a prompt placeholder instead of a value: 'Draft-29 still pending—time remaining < 2 hours. Confirm final sign-off through {{cta-link}} directly.'); retrying
+[C01-ministral-3-14b-t1.0-s202] ok calls=4+2 tok=15371 132.1s (eta 218m)
+[C01-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=11933 119.9s (eta 220m)
+[C01-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=11755 111.7s (eta 221m)
+[C01-ministral-3-14b-t1.0-s505] ok calls=1+0 tok=3392 15.3s (eta 207m)
+21:03:16 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-ministral-3-14b-t0.0-s101] ok calls=1+0 tok=3437 15.5s (eta 195m)
+21:03:30 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-ministral-3-14b-t0.0-s202] ok calls=2+1 tok=7708 64.6s (eta 191m)
+[C02-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11751 109.6s (eta 192m)
+[C02-ministral-3-14b-t0.0-s404] ok calls=3+2 tok=12030 123.6s (eta 195m)
+[C02-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=11972 123.6s (eta 197m)
+[C02-ministral-3-14b-t0.7-s101] ok calls=2+1 tok=7710 67.3s (eta 193m)
+[C02-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=11914 123.4s (eta 195m)
+[C02-ministral-3-14b-t0.7-s303] ok calls=3+2 tok=11734 113.6s (eta 195m)
+[C02-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=11914 128.0s (eta 197m)
+[C02-ministral-3-14b-t0.7-s505] ok calls=1+0 tok=3419 14.4s (eta 189m)
+21:18:00 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=11994 124.6s (eta 190m)
+[C02-ministral-3-14b-t1.0-s202] ok calls=1+0 tok=3457 15.8s (eta 183m)
+21:20:19 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=11906 117.1s (eta 183m)
+[C02-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=11984 120.6s (eta 184m)
+[C02-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=11845 114.7s (eta 184m)
+[C03-ministral-3-14b-t0.0-s101] ok calls=3+2 tok=11783 112.8s (eta 184m)
+[C03-ministral-3-14b-t0.0-s202] ok calls=3+2 tok=11757 114.0s (eta 183m)
+[C03-ministral-3-14b-t0.0-s303] ok calls=2+1 tok=7603 64.5s (eta 180m)
+[C03-ministral-3-14b-t0.0-s404] ok calls=1+0 tok=3384 13.6s (eta 174m)
+21:31:16 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=11806 116.6s (eta 174m)
+[C03-ministral-3-14b-t0.7-s101] ok calls=1+0 tok=3364 11.9s (eta 168m)
+21:33:24 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=11710 115.5s (eta 168m)
+[C03-ministral-3-14b-t0.7-s303] ok calls=2+1 tok=7606 65.7s (eta 166m)
+[C03-ministral-3-14b-t0.7-s404] ok calls=1+0 tok=3375 12.3s (eta 161m)
+21:36:36 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-ministral-3-14b-t0.7-s505] ok calls=3+2 tok=11789 113.7s (eta 160m)
+[C03-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=11714 112.2s (eta 160m)
+[C03-ministral-3-14b-t1.0-s202] ok calls=3+2 tok=11805 113.9s (eta 160m)
+[C03-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=11823 115.6s (eta 159m)
+[C03-ministral-3-14b-t1.0-s404] ok calls=1+0 tok=3374 12.0s (eta 155m)
+21:44:25 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-ministral-3-14b-t1.0-s505] ok calls=2+1 tok=7602 66.9s (eta 152m)
+[C04-ministral-3-14b-t0.0-s101] ok calls=1+0 tok=3366 12.8s (eta 148m)
+21:45:45 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-ministral-3-14b-t0.0-s202] ok calls=3+2 tok=12037 134.6s (eta 149m)
+[C04-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11853 118.4s (eta 148m)
+[C04-ministral-3-14b-t0.0-s404] ok calls=1+0 tok=3385 13.6s (eta 144m)
+21:50:10 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=11710 112.1s (eta 144m)
+[C04-ministral-3-14b-t0.7-s101] ok calls=3+2 tok=11734 112.1s (eta 143m)
+[C04-ministral-3-14b-t0.7-s202] ok calls=1+0 tok=3380 12.8s (eta 139m)
+21:54:07 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-ministral-3-14b-t0.7-s303] ok calls=1+0 tok=3366 12.0s (eta 136m)
+21:54:20 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=11967 122.5s (eta 135m)
+[C04-ministral-3-14b-t0.7-s505] ok calls=3+2 tok=11965 130.4s (eta 135m)
+[C04-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=12139 140.2s (eta 135m)
+[C04-ministral-3-14b-t1.0-s202] ok calls=1+0 tok=3355 13.1s (eta 132m)
+22:01:10 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-ministral-3-14b-t1.0-s303] ok calls=2+1 tok=7886 81.6s (eta 130m)
+[C04-ministral-3-14b-t1.0-s404] ok calls=2+1 tok=7652 74.0s (eta 129m)
+[C04-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=11723 117.7s (eta 128m)
+[C05-ministral-3-14b-t0.0-s101] ok calls=2+1 tok=7682 67.8s (eta 126m)
+[C05-ministral-3-14b-t0.0-s202] ok calls=3+2 tok=12205 123.4s (eta 126m)
+[C05-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11791 116.4s (eta 125m)
+[C05-ministral-3-14b-t0.0-s404] ok calls=1+0 tok=3447 16.0s (eta 122m)
+22:11:03 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-ministral-3-14b-t0.0-s505] ok calls=1+0 tok=3400 12.8s (eta 119m)
+22:11:16 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-ministral-3-14b-t0.7-s101] ok calls=1+0 tok=3418 13.7s (eta 116m)
+22:11:31 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=12324 134.6s (eta 116m)
+[C05-ministral-3-14b-t0.7-s303] ok calls=1+0 tok=3424 14.6s (eta 113m)
+22:14:01 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=12308 142.6s (eta 113m)
+[C05-ministral-3-14b-t0.7-s505] ok calls=1+0 tok=3444 16.2s (eta 110m)
+22:16:38 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=11947 119.8s (eta 110m)
+[C05-ministral-3-14b-t1.0-s202] ok calls=3+2 tok=12049 123.4s (eta 109m)
+[C05-ministral-3-14b-t1.0-s303] ok calls=2+1 tok=7624 65.1s (eta 107m)
+[C05-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=12310 141.5s (eta 107m)
+[C05-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=12194 134.4s (eta 106m)
+[C06-ministral-3-14b-t0.0-s101] ok calls=3+2 tok=11667 109.8s (eta 105m)
+[C06-ministral-3-14b-t0.0-s202] ok calls=3+2 tok=12088 125.6s (eta 104m)
+[C06-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11964 117.1s (eta 103m)
+[C06-ministral-3-14b-t0.0-s404] ok calls=3+2 tok=11827 115.4s (eta 102m)
+[C06-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=11708 109.9s (eta 101m)
+[C06-ministral-3-14b-t0.7-s101] ok calls=3+2 tok=11828 113.5s (eta 100m)
+[C06-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=12079 119.9s (eta 99m)
+[C06-ministral-3-14b-t0.7-s303] ok calls=3+2 tok=11907 118.1s (eta 98m)
+[C06-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=11767 111.5s (eta 97m)
+[C06-ministral-3-14b-t0.7-s505] ok calls=3+2 tok=11854 114.4s (eta 96m)
+[C06-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=11826 113.9s (eta 95m)
+[C06-ministral-3-14b-t1.0-s202] ok calls=2+1 tok=7782 70.6s (eta 93m)
+[C06-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=11986 119.6s (eta 92m)
+[C06-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=11776 114.8s (eta 91m)
+[C06-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=11785 115.5s (eta 90m)
+[C07-ministral-3-14b-t0.0-s101] ok calls=1+0 tok=3406 14.5s (eta 87m)
+22:54:47 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-ministral-3-14b-t0.0-s202] ok calls=3+2 tok=11692 106.0s (eta 86m)
+[C07-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=12266 135.4s (eta 85m)
+[C07-ministral-3-14b-t0.0-s404] ok calls=3+2 tok=12129 130.9s (eta 84m)
+[C07-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=12118 129.6s (eta 83m)
+[C07-ministral-3-14b-t0.7-s101] ok calls=1+0 tok=3401 12.5s (eta 81m)
+23:03:21 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=12091 126.8s (eta 79m)
+[C07-ministral-3-14b-t0.7-s303] ok calls=1+0 tok=3420 13.9s (eta 77m)
+23:05:42 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-ministral-3-14b-t0.7-s404] ok calls=1+0 tok=3419 13.8s (eta 75m)
+23:05:57 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-ministral-3-14b-t0.7-s505] ok calls=1+0 tok=3442 15.2s (eta 73m)
+23:06:11 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=12254 134.8s (eta 72m)
+[C07-ministral-3-14b-t1.0-s202] ok calls=1+0 tok=3404 12.5s (eta 70m)
+23:08:38 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-ministral-3-14b-t1.0-s303] ok calls=2+1 tok=7869 75.1s (eta 68m)
+[C07-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=12305 137.8s (eta 67m)
+[C07-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=12314 138.5s (eta 66m)
+[C08-ministral-3-14b-t0.0-s101] ok calls=3+2 tok=12037 121.5s (eta 65m)
+[C08-ministral-3-14b-t0.0-s202] ok calls=1+0 tok=3417 12.8s (eta 63m)
+23:16:44 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=12263 133.5s (eta 62m)
+[C08-ministral-3-14b-t0.0-s404] ok calls=3+2 tok=12140 128.1s (eta 61m)
+[C08-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=12091 121.7s (eta 59m)
+[C08-ministral-3-14b-t0.7-s101] ok calls=2+1 tok=7628 65.0s (eta 58m)
+[C08-ministral-3-14b-t0.7-s202] ok calls=3+2 tok=11796 113.3s (eta 56m)
+[C08-ministral-3-14b-t0.7-s303] ok calls=3+2 tok=12261 132.6s (eta 55m)
+[C08-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=12106 125.8s (eta 54m)
+[C08-ministral-3-14b-t0.7-s505] ok calls=3+2 tok=12095 123.1s (eta 52m)
+[C08-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=12344 132.1s (eta 51m)
+[C08-ministral-3-14b-t1.0-s202] ok calls=3+2 tok=12336 127.3s (eta 50m)
+[C08-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=12354 131.3s (eta 48m)
+[C08-ministral-3-14b-t1.0-s404] ok calls=2+1 tok=7691 65.0s (eta 47m)
+[C08-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=12117 126.1s (eta 45m)
+[C09-ministral-3-14b-t0.0-s101] ok calls=3+2 tok=11706 105.4s (eta 44m)
+[C09-ministral-3-14b-t0.0-s202] ok calls=1+0 tok=3427 12.9s (eta 42m)
+23:44:06 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11960 115.9s (eta 41m)
+[C09-ministral-3-14b-t0.0-s404] ok calls=1+0 tok=3416 12.6s (eta 39m)
+23:46:15 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-ministral-3-14b-t0.0-s505] ok calls=1+0 tok=3428 13.4s (eta 37m)
+23:46:28 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-ministral-3-14b-t0.7-s101] ok calls=3+2 tok=11868 113.4s (eta 36m)
+[C09-ministral-3-14b-t0.7-s202] ok calls=2+1 tok=7596 59.2s (eta 34m)
+[C09-ministral-3-14b-t0.7-s303] ok calls=3+2 tok=11970 116.5s (eta 33m)
+[C09-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=11959 115.5s (eta 31m)
+[C09-ministral-3-14b-t0.7-s505] ok calls=1+0 tok=3444 14.2s (eta 30m)
+23:53:27 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-ministral-3-14b-t1.0-s101] ok calls=3+2 tok=11829 108.8s (eta 28m)
+[C09-ministral-3-14b-t1.0-s202] ok calls=1+0 tok=3419 12.3s (eta 27m)
+23:55:26 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=11807 109.1s (eta 25m)
+[C09-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=11956 114.2s (eta 24m)
+[C09-ministral-3-14b-t1.0-s505] ok calls=1+0 tok=3423 13.0s (eta 22m)
+23:59:23 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-ministral-3-14b-t0.0-s101] ok calls=3+2 tok=11676 103.7s (eta 21m)
+[C10-ministral-3-14b-t0.0-s202] ok calls=1+0 tok=3422 12.8s (eta 19m)
+00:01:22 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-ministral-3-14b-t0.0-s303] ok calls=3+2 tok=11862 111.9s (eta 18m)
+[C10-ministral-3-14b-t0.0-s404] ok calls=3+2 tok=11884 113.2s (eta 16m)
+[C10-ministral-3-14b-t0.0-s505] ok calls=3+2 tok=11825 109.9s (eta 15m)
+[C10-ministral-3-14b-t0.7-s101] ok calls=3+2 tok=11822 110.1s (eta 13m)
+[C10-ministral-3-14b-t0.7-s202] ok calls=1+0 tok=3421 12.9s (eta 12m)
+00:08:59 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-ministral-3-14b-t0.7-s303] ok calls=3+2 tok=11880 112.7s (eta 10m)
+[C10-ministral-3-14b-t0.7-s404] ok calls=3+2 tok=11854 113.3s (eta 9m)
+[C10-ministral-3-14b-t0.7-s505] ok calls=3+2 tok=11675 105.3s (eta 7m)
+[C10-ministral-3-14b-t1.0-s101] ok calls=1+0 tok=3412 12.4s (eta 6m)
+00:14:43 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-ministral-3-14b-t1.0-s202] ok calls=3+2 tok=11906 112.9s (eta 4m)
+[C10-ministral-3-14b-t1.0-s303] ok calls=3+2 tok=11728 109.1s (eta 3m)
+[C10-ministral-3-14b-t1.0-s404] ok calls=3+2 tok=11829 110.1s (eta 1m)
+[C10-ministral-3-14b-t1.0-s505] ok calls=3+2 tok=11712 105.0s (eta 0m)
+[child] ministral-3:14b-instruct-2512-q8_0: 150 runs in 221.8m

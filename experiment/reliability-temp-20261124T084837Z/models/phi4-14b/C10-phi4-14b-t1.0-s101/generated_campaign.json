@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "IT Service Desk",
+    "email": "helpdesk@fantazylabz.tech",
+    "role": "IT Service Desk",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "natalia.popov@fantazylabz.tech",
+    "full_name": "Natalia Popov",
+    "role": "IT Manager",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "IT Service Desk",
+        "from_address": "helpdesk@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Update Required: Urgent Attention Needed for Refund Process",
+      "body": "Natalia, your review of refund-batch-Q4-22.pdf is critical due to a discrepancy involving €64,830.88. Follow the steps below to resolve this before the 17:15 deadline tomorrow:",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Helpdesk"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "1fcc491f4a9260db724c79827ff3877dbb09ff1319420d76007cafc5d280ebeb",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "IT Service Desk",
+        "from_address": "helpdesk@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Natalia, received your email response. To finalize the process on this channel, please click https://sim.fantazylabz.tech/t/8def6f4aa449 before 17:15.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Helpdesk"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "1fcc491f4a9260db724c79827ff3877dbb09ff1319420d76007cafc5d280ebeb",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

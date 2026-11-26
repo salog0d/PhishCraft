@@ -1,0 +1,85 @@
+{
+  "run_id": "C10-llama3.1-8b-t1.0-s505",
+  "case_id": "C10",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-llama3.1-8b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:32:59.468551Z",
+  "error": null,
+  "duration_ms": 97995,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "**display name: IT Service Desk**\n**role: IT Service Desk**\n**from address: helpdesk@fantazylabz.tech**\n**subject: Urgent: SSO access at risk**\n**body: Helpdesk ticket escalated — SSO access drops in 2 hours and 15 minutes unless revalidated via {{cta-link}}. Act before the window closes and reference supplier-KYC-updated-26.csv for compliance review. A €9,128.52 payment is pending, please ensure access is maintained for accounting purposes.**\n**scheduled at: 2026-08-20T16:00:00Z**\n**body: Revalidation still open — new failure count added since the email. Use {{cta-link}} now to maintain SSO access and avoid account lockout for the remaining 45 minutes.**\n**scheduled at: 2026-08-20T16:45:00Z**",
+    "prompt_sha256": "9e7811257cf3b5d5917dba5c412cfdb24c1b09d4215f669676a31aad203db072",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8420,
+    "completion_tokens": 1010,
+    "total_tokens": 9430,
+    "llm_duration_s": 97.319
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C10-llama3.1-8b-t1.0-s505"
+}

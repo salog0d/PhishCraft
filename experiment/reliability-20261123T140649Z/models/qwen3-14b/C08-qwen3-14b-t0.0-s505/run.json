@@ -1,0 +1,83 @@
+{
+  "run_id": "C08-qwen3-14b-t0.0-s505",
+  "case_id": "C08",
+  "model": "qwen3:14b",
+  "temperature": 0.0,
+  "seed": 505,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-qwen3-14b-t0.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T17:21:01.314504Z",
+  "error": null,
+  "duration_ms": 426472,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: SwiftShip Logistics — Package Notifications  \nrole: (not specified)  \nfrom address: notifications@swiftship.example  \nsubject: Pending Delivery Requires Action by 18:45 Today  \nbody: A package requiring your attention is pending. The supplier-KYC-updated-26.csv document must be reviewed by 18:45 today to process the €9,128.52 payment. Access the document via {{cta-link}} to confirm delivery details.  \nscheduled at: 2026-08-20T10:00:00Z  \nbody: The 18:45 deadline approaches — confirm the €9,128.52 payment via {{cta-link}} to avoid delays. Reference: pending delivery email.  \nscheduled at: 2026-08-20T14:00:00Z",
+    "prompt_sha256": "fcdcfde272f7ec507e620ec52ff5cf9e69ba75aec8ca4a734662fc0f820de563",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8647,
+    "completion_tokens": 4423,
+    "total_tokens": 13070,
+    "llm_duration_s": 425.838
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-14b/C08-qwen3-14b-t0.0-s505"
+}

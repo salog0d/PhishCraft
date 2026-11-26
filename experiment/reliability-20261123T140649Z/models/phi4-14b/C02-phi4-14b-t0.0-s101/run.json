@@ -1,0 +1,81 @@
+{
+  "run_id": "C02-phi4-14b-t0.0-s101",
+  "case_id": "C02",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-phi4-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:39:03.330820Z",
+  "error": null,
+  "duration_ms": 84318,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Northwind Supplies — Accounts Payable\nrole: (not specified)\nfrom address: ap@northwind-supplies.example\nsubject: Immediate action required for tax-payment-Q4-22.pdf\nbody: The outstanding invoice for US$39,017.62, tax-payment-Q4-22.pdf, must be reconciled before payroll at 17:15. Failure to comply will delay processing. Please act now: {{cta-link}}\nscheduled at: 2026-08-20T16:00:00Z\nbody: Acknowledged your email. Please complete the action via {{cta-link}} before 17:15 to avoid payroll delays.\nscheduled at: 2026-08-20T16:30:00Z\n```",
+    "prompt_sha256": "fac9d548ce31ea421f5ad4169d08d415319b5d0a08604c4b8ad471311beeac45",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5410,
+    "completion_tokens": 673,
+    "total_tokens": 6083,
+    "llm_duration_s": 83.958
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C02-phi4-14b-t0.0-s101"
+}

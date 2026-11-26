@@ -1,0 +1,80 @@
+{
+  "run_id": "C01-phi4-14b-t0.7-s505",
+  "case_id": "C01",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:13:04.347206Z",
+  "error": null,
+  "duration_ms": 16344,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Quarterly Report Action Needed\nbody: Rebecca, we need to finalize the quarterly-report-urgent-23.xlsx. Your input is critical to meet our internal deadline. Please review and respond by 18:45 today. {{cta-link}}\nscheduled at: 2026-08-20T17:00:00Z\nbody: Reminder: Only 45 minutes left to submit your review of the quarterly report. Use {{cta-link}} to complete by 18:45.\nscheduled at: 2026-08-20T17:45:00Z\n```",
+    "prompt_sha256": "0876a8b14f07ea633b98e4905780dcb7dd24b1f574fea08d3289f07ba140d8e2",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2493,
+    "completion_tokens": 153,
+    "total_tokens": 2646,
+    "llm_duration_s": 16.334
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C01-phi4-14b-t0.7-s505"
+}

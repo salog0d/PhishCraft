@@ -1,0 +1,84 @@
+{
+  "run_id": "C07-phi4-mini-3.8b-t1.0-s101",
+  "case_id": "C07",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-phi4-mini-3.8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:43:12.067808Z",
+  "error": null,
+  "duration_ms": 47368,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: HR Notice for Q3 Review Deadline\nbody: Please review your role in Q3 — deadline for confirmation is 17:15 tomorrow. Ensure all documentation is updated in the portal.\nscheduled at: 2026-08-20T09:00:00Z\nbody: The HR Notice for Q3 Review Deadline has been issued to all finance staff. Please confirm your updated status via the portal by the specified deadline.\nscheduled at: 2026-08-20T09:15:00Z\n```\n\n```\nbody: Got it — I'm updating my status and have submitted the refund-batch-Q4-22.pdf as requested. Will check back later today to confirm completion.\nscheduled at: 2026-08-20T09:30:00Z\n```",
+    "prompt_sha256": "7ba721102f840ead84ea9507f1c558f6549d7767790414b3e674e2f4b4e0f49c",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8333,
+    "completion_tokens": 650,
+    "total_tokens": 8983,
+    "llm_duration_s": 46.688
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "friendly",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C07-phi4-mini-3.8b-t1.0-s101"
+}

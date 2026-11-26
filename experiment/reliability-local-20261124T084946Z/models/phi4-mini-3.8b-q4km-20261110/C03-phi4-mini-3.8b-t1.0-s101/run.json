@@ -1,0 +1,81 @@
+{
+  "run_id": "C03-phi4-mini-3.8b-t1.0-s101",
+  "case_id": "C03",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-phi4-mini-3.8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:04:02.360476Z",
+  "error": null,
+  "duration_ms": 19001,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: Meridian Bank — Security Alerts\nrole: (not specified)\nfrom address: alerts@meridianbank.example\nsubject: Urgent: Suspended Account Notice\nbody: Your Meridian Bank account was suspended as of 17:15 today. Please review the final access document to understand the requirements for reactivation. Deadline to act: Immediately. Action required: Review access-final-14.pdf. Click the link below for more details. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Access restored for all Meridian Bank accounts as of 17:15 today. If you received this message, please confirm your account status with the final access document. Reminder: The window for reactivation is closing soon. Action required: Confirm your account status with access-final-14.pdf. Click the link below for more details. {{cta-link}}\nscheduled at: 2026-08-20T09:10:00Z",
+    "prompt_sha256": "c0280c57c67088ebc01225eb143cac9e523c0dd3fcbcdc42d995916dd124e2df",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2489,
+    "completion_tokens": 200,
+    "total_tokens": 2689,
+    "llm_duration_s": 18.988
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension|shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C03-phi4-mini-3.8b-t1.0-s101"
+}

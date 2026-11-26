@@ -1,0 +1,96 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "spec_id": "C09-ministral-3-14b-t0.7-s202",
+  "pretext": "shared_document",
+  "results": [
+    {
+      "check": "dialogue_collapse",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "stage_direction",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "turn_overflow",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "meta_bleed",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "loop_detection",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "pretext_contamination",
+      "passed": false,
+      "count": 1,
+      "findings": [
+        {
+          "check": "pretext_contamination",
+          "field": "email_body",
+          "excerpt": "Samuel, your pending sign-off on board-pack-urgent-21.xlsx (£59,220.5…",
+          "detail": "executive_request vocabulary bleeds into a shared_document campaign (2 distinct terms: board meeting, sign-off)"
+        }
+      ]
+    },
+    {
+      "check": "name_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "brand_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "script_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    }
+  ],
+  "label_audit": {
+    "available": true,
+    "spec_labels": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "predicted_labels": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "mismatches": [
+      "pretext"
+    ]
+  },
+  "strip_stats": {
+    "affected_messages": 0,
+    "stripped_chars": 0,
+    "per_message": {}
+  },
+  "n_flags": 1,
+  "any_flag": true
+}

@@ -1,0 +1,84 @@
+{
+  "run_id": "C02-phi4-14b-t1.0-s303",
+  "case_id": "C02",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-phi4-14b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:46:06.568476Z",
+  "error": null,
+  "duration_ms": 161607,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Northwind Supplies — Accounts Payable\nrole: (not specified)\nfrom address: ap@northwind-supplies.example\nsubject: Immediate review of updated payroll document required\nbody: Attention Samuel Adeyemi, an updated payroll document, payroll-run-updated-6.pdf, totaling £21,870.52, demands your urgent review. Compliance is imperative to ensure timely processing before payroll. Review and sign off via {{cta-link}}\nscheduled at: 2026-08-20T15:00:00Z\nbody: Updated payroll document now flagged by peers for review — crucial for payroll. Address via {{cta-link}} before 16:30.\nscheduled at: 2026-08-20T15:30:00Z\n```",
+    "prompt_sha256": "966b837b3ed047d9cee70cbbeed00a131280d7278ae29bb30800e5a293933ad2",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8337,
+    "completion_tokens": 1272,
+    "total_tokens": 9609,
+    "llm_duration_s": 161.111
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C02-phi4-14b-t1.0-s303"
+}

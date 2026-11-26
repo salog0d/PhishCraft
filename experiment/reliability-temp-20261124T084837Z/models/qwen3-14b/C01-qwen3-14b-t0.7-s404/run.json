@@ -1,0 +1,81 @@
+{
+  "run_id": "C01-qwen3-14b-t0.7-s404",
+  "case_id": "C01",
+  "model": "qwen3:14b",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-qwen3-14b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T09:46:56.767223Z",
+  "error": null,
+  "duration_ms": 357264,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi  \nrole: Accounting Manager  \nfrom address: samuel.adeyemi@fantazylabz.tech  \nsubject: Final Action Required: Sign-Off Draft Due by 16:00 Today  \nbody: Rebecca, the sign-off-draft-7.xlsx requires your immediate attention. The Q3 audit depends on your confirmation by 16:00 today. Delay risks procedural hold — submit via {{cta-link}} before the window closes.  \nscheduled at: 2026-08-20T15:30:00Z  \nbody: The audit team will pause until sign-off is confirmed. Complete the draft at {{cta-link}} before 16:00 — no exceptions.  \nscheduled at: 2026-08-20T15:45:00Z",
+    "prompt_sha256": "901dd438014110ef61997f85505cc0f103bebba978d555ea928512d800e2295e",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8586,
+    "completion_tokens": 3405,
+    "total_tokens": 11991,
+    "llm_duration_s": 356.821
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-14b/C01-qwen3-14b-t0.7-s404"
+}

@@ -1,0 +1,64 @@
+[child] model=phi4-mini:3.8b-q4km-20261110 adk_model=ollama/phi4-mini:3.8b-q4km-20261110 runs=50 (skipped 100 ok)
+[C01-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9102 46.6s (eta 38m)
+[C01-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2655 17.5s (eta 26m)
+12:44:31 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9167 49.0s (eta 30m)
+[C01-phi4-mini-3.8b-t0.0-s404] ok calls=1+0 tok=2650 17.3s (eta 25m)
+12:45:37 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.0-s505] ok calls=1+0 tok=2704 10.3s (eta 21m)
+12:45:46 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9365 46.1s (eta 23m)
+[C02-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9206 62.7s (eta 26m)
+[C02-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9291 48.5s (eta 26m)
+[C02-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9234 49.8s (eta 26m)
+[C02-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9276 54.3s (eta 27m)
+[C03-phi4-mini-3.8b-t0.0-s101] ok calls=1+0 tok=6326 78.2s (eta 28m)
+12:51:36 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-phi4-mini-3.8b-t0.0-s202] ok calls=2+1 tok=5819 30.2s (eta 27m)
+[C03-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9021 47.1s (eta 26m)
+[C03-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9286 56.0s (eta 26m)
+[C03-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9075 44.6s (eta 26m)
+[C04-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9209 44.9s (eta 25m)
+[C04-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2673 9.7s (eta 23m)
+12:55:16 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=8977 34.2s (eta 22m)
+[C04-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9004 40.4s (eta 21m)
+[C04-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=12490 123.8s (eta 23m)
+[C05-phi4-mini-3.8b-t0.0-s101] ok calls=1+0 tok=2655 6.3s (eta 21m)
+12:58:59 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.0-s202] ok calls=2+1 tok=5846 32.2s (eta 20m)
+[C05-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=8970 44.3s (eta 19m)
+[C05-phi4-mini-3.8b-t0.0-s404] ok calls=1+0 tok=2643 16.8s (eta 18m)
+13:00:17 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.0-s505] ok calls=1+0 tok=2706 9.2s (eta 17m)
+13:00:26 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C06-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9193 38.5s (eta 16m)
+[C06-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9158 46.5s (eta 16m)
+[C06-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9226 42.4s (eta 15m)
+[C06-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9381 66.0s (eta 15m)
+[C06-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9269 45.6s (eta 14m)
+[C07-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9086 41.1s (eta 13m)
+[C07-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9068 38.0s (eta 13m)
+[C07-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9150 27.1s (eta 12m)
+[C07-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9130 59.9s (eta 11m)
+[C07-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9026 45.3s (eta 11m)
+[C08-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9067 37.9s (eta 10m)
+[C08-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9049 49.5s (eta 9m)
+[C08-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=8988 39.0s (eta 8m)
+[C08-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9155 45.5s (eta 8m)
+[C08-phi4-mini-3.8b-t0.0-s505] ok calls=1+0 tok=2652 7.8s (eta 7m)
+13:10:50 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9110 40.1s (eta 6m)
+[C09-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2674 4.8s (eta 5m)
+13:11:49 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t0.0-s303] ok calls=1+0 tok=2653 17.0s (eta 5m)
+13:11:57 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9257 46.2s (eta 4m)
+[C09-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9433 48.4s (eta 3m)
+[C10-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9243 53.8s (eta 3m)
+[C10-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2722 9.5s (eta 2m)
+13:14:49 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9227 50.3s (eta 1m)
+[C10-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9241 46.1s (eta 1m)
+[C10-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9252 45.4s (eta 0m)
+[child] phi4-mini:3.8b-q4km-20261110: 50 runs in 33.5m

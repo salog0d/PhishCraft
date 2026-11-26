@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "role": "Accounting Manager",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Quarterly Financial Review Reminder",
+      "body": "As part of our ongoing commitment to maintaining accurate financial records, we kindly ask you to review the latest shared document before the upcoming payroll processing deadline. Please note that the document titled \"sign-off-final-29.xlsx\" contains critical updates amounting to US$39,017.62. Your timely attention to this matter ensures that our financial operations continue seamlessly. https://sim.fantazylabz.tech/t/8def6f4aa449",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4-mini:3.8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "37af4fbd3c8ba88f0e65cfadc64340ee3658f7ddee259351a8623b98ad70683f",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Confirmed receipt of the quarterly financial review. Please ensure to complete your review by 17:15 to align with our payroll schedule. If you have any questions or require further assistance, do not hesitate to reach out.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4-mini:3.8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "37af4fbd3c8ba88f0e65cfadc64340ee3658f7ddee259351a8623b98ad70683f",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

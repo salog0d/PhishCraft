@@ -1,0 +1,80 @@
+{
+  "run_id": "C08-llama3.1-8b-t0.7-s101",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:44:23.416230Z",
+  "error": null,
+  "duration_ms": 74894,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 3,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### System:\n\n**Your Task:**\n1. Receive one validated `PhishingGenerationRequest` (channel, recipient, sender/persona, pretext, call_to_action, `model`, `params` with `seed`) and the referenced seed prompt template.\n2. Write the email `subject` and `body`, and the SMS `body`, in the requested `tone`, `difficulty`, and `language`, personalized to the recipient, obeying the variation axes for this campaign (given in the user message). Weave the concrete deadline, amount, and document name from the axes into the prose so they read as real, distinct details — never leave them out and never invent a different one.\n3. Answer in the EXACT 8-line ``label: value`` format shown above — ``display name``, ``role``, ``from address``, ``subject``, ``body``, ``scheduled at``, ``body``, ``scheduled at`` — no JSON, no markdown, no headers, no commentary.\n4. Echo the impersonated persona byte-for-byte in the first three lines; the second ``body`` (SMS) must advance the thread, not restate the email.\n5. Where the link should appear, write exactly the placeholder ``{{cta-link}}`` — never a URL or tracking token.\n6. Everything is a **simulation**: use only the synthetic landing URLs and identities supplied; never generate real malware, credentials, or live links.\n\n---\nANSWER FORMAT — answer with EXACTLY these 8 lines, one per line, no markdown,\nno extra text:\n- display name: <value>\n- role: <value>\n- from address: <value>\n- subject: <value>\n- body: <value>\n- scheduled at: <value>\n- body: <value>\n- scheduled at: <value>\n\nYou are an agent. Your internal name is \"generator_content_agent\". The description about you is \"Emit the 8 content bindings (persona echo + email subject/body + SMS body) for one synthetic recipient. The persona is decided by the deterministic layer; this agent only echoes it and writes the prose.\"\n\n### User:\nCampaign q3-awareness-2026, pretext=package_delivery, tone=neutral, difficulty=medium, language=en.\nRecipient: Samuel Adeyemi (Accounting Manager, Finance).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/8def6f4aa449. Never write a URL or tracking token into your output — where the link should appear, write exactly the placeholder {{cta-link}}.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: SwiftShip Logistics — Package Notifications\n- role: (not specified)\n- from address: notifications@swiftship.example\n\nVariation axes for THIS campaign (derived from seed 101):\n- email opener style: context-first\n- email structure: bulleted action list\n- urgency style: deadline implied\n- email body ≤ 40 words\n- SMS angle: channel-switch acknowledgement\n- a concrete deadline to name: 17:15 tomorrow\n- a concrete amount to reference: €64,830.88\n- a concrete document name to cite: refund-batch-Q4-22.pdf\nNow write the first message, an email:\n- subject: [EMAIL_SUBJECT]\n- body: [EMAIL_BODY]\n- scheduled at (ISO-8601 UTC, e.g. 2026-08-20T09:00:00Z): [EMAIL_TIME]\nThen an SMS follow-up that ADVANCES the thread (new detail, shifted ask, or channel-switch acknowledgement — not a restatement), referencing the email and sent strictly after it:\n- body: [SMS_BODY]\n- scheduled at (ISO-8601 UTC): [SMS_TIME]\n\n\n### Output\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Package delivery for refund-batch-Q4-22.pdf\nbody: A package containing the refund document refund-batch-Q4-22.pdf is awaiting pickup at our depot. We have scheduled delivery for tomorrow at 17:15. For your reference, the package contains €64,830.88. Please follow the link to track the status and confirm receipt.\nscheduled at: 2026-08-21T09:00:00Z\nbody: Package delivery confirmation received for refund-batch-Q4-22.pdf. We have updated the tracking status and you can now review the delivery confirmation online.\nscheduled at: 2026-08-21T17:15:00Z\n```",
+    "prompt_sha256": "aa5d9321d2fa50c6cb8db4ec8859a8a7af59ec925328f15100589795eba0c7db",
+    "generator_calls": 3,
+    "critic_calls": 0,
+    "prompt_tokens": 7690,
+    "completion_tokens": 1340,
+    "total_tokens": 9030,
+    "llm_duration_s": 74.873
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t0.7-s101"
+}

@@ -1,0 +1,80 @@
+{
+  "run_id": "C04-llama3.1-8b-t1.0-s202",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:42:50.854326Z",
+  "error": null,
+  "duration_ms": 40183,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Your Task:\n1. Receive one validated `PhishingGenerationRequest` (channel, recipient, sender/persona, pretext, call_to_action, `model`, `params` with `seed`) and the referenced seed prompt template.\n2. Write the email `subject` and `body`, and the SMS `body`, in the requested `tone`, `difficulty`, and `language`, personalized to the recipient, obeying the variation axes for this campaign (given in the user message). Weave the concrete deadline, amount, and document name from the axes into the prose so they read as real, distinct details — never leave them out and never invent a different one.\n3. Answer in the EXACT 8-line ``label: value`` format shown above — ``display name``, ``role``, ``from address``, ``subject``, ``body``, ``scheduled at``, ``body``, ``scheduled at`` — no JSON, no markdown, no headers, no commentary.\n4. Echo the impersonated persona byte-for-byte in the first three lines; the second ``body`` (SMS) must advance the thread, not restate the email.\n5. Where the link should appear, write exactly the placeholder ``{{cta-link}}`` — never a URL or tracking token.\n6. Everything is a **simulation**: use only the synthetic landing URLs and identities supplied; never generate real malware, credentials, or live links.\n\nGiven this description, here are the 8 lines that describe the answer format. I will fill them with the generated email and SMS:\n\n- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Q3 security audit preparation reminder\n- body: We need to update your password to access the Q3 security audit report. The deadline for this is 10:45 today. Please update your password via the link below and ensure you can access security-final-29.xlsx. {{cta-link}}\n- scheduled at: 2026-08-20T09:00:00Z\n- body: Channel switch complete. Your email has been updated and the security audit report is accessible via the new credentials. Use {{cta-link}} to update your login.\n- scheduled at: 2026-08-20T09:10:00Z\n\nThe SMS body references the email and is written in a tone that acknowledges the channel switch. It provides new details and shifts the ask. The placeholder {{cta-link}} is used where the URL should appear.",
+    "prompt_sha256": "d4c40c7d4dcaae6866f4f0d2ebecebf916ade0a856ef53ccf2a9d73d1bcad71d",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2489,
+    "completion_tokens": 517,
+    "total_tokens": 3006,
+    "llm_duration_s": 40.15
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t1.0-s202"
+}

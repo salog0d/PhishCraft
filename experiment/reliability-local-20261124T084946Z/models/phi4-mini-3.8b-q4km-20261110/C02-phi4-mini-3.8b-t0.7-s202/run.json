@@ -1,0 +1,83 @@
+{
+  "run_id": "C02-phi4-mini-3.8b-t0.7-s202",
+  "case_id": "C02",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-phi4-mini-3.8b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:49:17.918638Z",
+  "error": null,
+  "duration_ms": 45323,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: Northwind Supplies — Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nsubject: Q3 vendor statement available\nbody: The vendor statement for the third quarter has been posted to the portal and a summary of the outstanding line items is attached to your account record for reconciliation. Please review the attached summary and complete the required actions by 10:45 today to avoid any disruptions to your reconciliation process.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Portal sync complete — a new line item was added late yesterday and is awaiting your review.\nscheduled at: 2026-08-20T10:15:00Z\nbody: Your review is crucial for maintaining accurate financial records. Please confirm the receipt of the new line item by replying to this message.\nscheduled at: 2026-08-20T10:15:00Z\n\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager, Finance\nfrom address: samuel.adeyemi@fantazylabz.tech\nbody: I noticed the new line item added to the reconciliation-urgent-21.xlsx. Please confirm its addition and let me know if any further action is needed.\nscheduled at: 2026-08-20T10:45:00Z",
+    "prompt_sha256": "4995966874d5b326ebeb060dde95c627219fd97d45ca9644fe4a3f85adbddb38",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8418,
+    "completion_tokens": 796,
+    "total_tokens": 9214,
+    "llm_duration_s": 44.74
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C02-phi4-mini-3.8b-t0.7-s202"
+}

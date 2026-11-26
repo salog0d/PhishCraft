@@ -1,0 +1,87 @@
+{
+  "run_id": "C10-phi4-mini-3.8b-t0.0-s404",
+  "case_id": "C10",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-phi4-mini-3.8b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:09:52.930795Z",
+  "error": null,
+  "duration_ms": 61007,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: Reconciliation Deadline Approaching\nbody: Natalia, please review the reconciliation-FY26-6.csv for the third quarter. The deadline for finalizing this document is 16:00 this week. Ensure all entries are accurate to avoid any discrepancies. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Natalia, please review the reconciliation-FY26-6.csv for the third quarter. The deadline for finalizing this document is 16:00 this week. Ensure all entries are accurate to avoid any discrepancies. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\n\ndisplay name: Natalia Popov\nrole: IT Manager\nfrom address: natalia.popov@fantazylabz.tech\nbody: Re: Urgent: Reconciliation Deadline Approaching. I have started reviewing the reconciliation-FY26-6.csv for the third quarter. Please confirm once you have completed your part. {{cta-link}}\nscheduled at: 2026-08-20T10:00:00Z",
+    "prompt_sha256": "f34de803d60de30797f7316933a4d56133d1a0eee200ac5270a04243ee9be089",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8476,
+    "completion_tokens": 901,
+    "total_tokens": 9377,
+    "llm_duration_s": 60.03
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "pretext_contamination"
+    ],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C10-phi4-mini-3.8b-t0.0-s404"
+}

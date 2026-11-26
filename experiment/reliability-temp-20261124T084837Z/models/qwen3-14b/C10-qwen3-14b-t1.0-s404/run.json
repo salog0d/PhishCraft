@@ -1,0 +1,83 @@
+{
+  "run_id": "C10-qwen3-14b-t1.0-s404",
+  "case_id": "C10",
+  "model": "qwen3:14b",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-qwen3-14b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:43:39.919509Z",
+  "error": null,
+  "duration_ms": 401248,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk  \nrole: IT Service Desk  \nfrom address: helpdesk@fantazylabz.tech  \nsubject: SSO Access Revocation Imminent – Act by 16:00 Today  \nbody: Natalia, your SSO access will be revoked at 16:00 today unless you revalidate via {{cta-link}}. The reconciliation-FY26-6.csv document shows a pending $53,107.12 adjustment requiring your approval.  \nscheduled at: 2026-08-20T09:00:00Z  \nbody: Reminder: Revalidation needed by 16:00 today to avoid a $53,107.12 charge. Confirm via {{cta-link}} immediately.  \nscheduled at: 2026-08-20T10:15:00Z",
+    "prompt_sha256": "f34de803d60de30797f7316933a4d56133d1a0eee200ac5270a04243ee9be089",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8608,
+    "completion_tokens": 4027,
+    "total_tokens": 12635,
+    "llm_duration_s": 400.666
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-14b/C10-qwen3-14b-t1.0-s404"
+}

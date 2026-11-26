@@ -1,0 +1,80 @@
+{
+  "run_id": "C05-phi4-mini-3.8b-t0.0-s404",
+  "case_id": "C05",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-phi4-mini-3.8b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:59:51.127209Z",
+  "error": null,
+  "duration_ms": 16760,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Q3 shared document available\nbody: The shared document for the third quarter is now available for your review. Please confirm receipt and any necessary adjustments by 16:00 this week.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Please review the shared document for the third quarter and confirm receipt and any necessary adjustments by 16:00 this week.\nscheduled at: 2026-08-20T09:00:00Z\n```",
+    "prompt_sha256": "7b5b7d27f876e6b90f06e9b97a507ac954547942fcccf37d9325c545fb9f5260",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2509,
+    "completion_tokens": 134,
+    "total_tokens": 2643,
+    "llm_duration_s": 16.751
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C05-phi4-mini-3.8b-t0.0-s404"
+}

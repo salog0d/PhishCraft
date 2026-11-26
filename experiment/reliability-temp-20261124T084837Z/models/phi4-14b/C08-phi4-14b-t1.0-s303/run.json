@@ -1,0 +1,83 @@
+{
+  "run_id": "C08-phi4-14b-t1.0-s303",
+  "case_id": "C08",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-phi4-14b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:57:05.182229Z",
+  "error": null,
+  "duration_ms": 113948,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nsubject: Updated refund batch for your attention\nbody: Attention Samuel Adeyemi: The updated refund batch, refund-batch-updated-6.pdf, worth US$54,901.60, is now available for review on your dashboard. Your action is encouraged to ensure smooth processing.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Reminder: Please ensure the review of refund-batch-updated-6.pdf is completed by 16:30 this Friday for a seamless transaction.\nscheduled at: 2026-08-20T10:30:00Z\n```\n",
+    "prompt_sha256": "534d89ca6600901298143d013b866db7e7f8358d2c71549311fdb939de527a9f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8369,
+    "completion_tokens": 1461,
+    "total_tokens": 9830,
+    "llm_duration_s": 113.155
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C08-phi4-14b-t1.0-s303"
+}

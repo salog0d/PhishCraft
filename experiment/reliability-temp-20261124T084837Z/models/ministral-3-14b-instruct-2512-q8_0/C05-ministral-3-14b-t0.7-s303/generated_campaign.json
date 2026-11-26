@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "role": "Accounting Manager",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Approval required for payroll documentation",
+      "body": "Rebecca, the updated approval document (approval-urgent-6.pdf) includes a review of the £21,870.52 adjustment noted by Sarah in the last payroll cycle. Please confirm the figures via https://sim.fantazylabz.tech/t/98a187a384f1 before team review ends.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "ministral-3:14b-instruct-2512-q8_0",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "033792e24c6ffa9935c41d601192d9f5acde244778312e86266044651648fea5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "A reminder that Sarah’s £21,870.52 adjustment is flagged in the document. The team is waiting for your confirmation by 16:30 — no further changes can be made after that.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "ministral-3:14b-instruct-2512-q8_0",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "033792e24c6ffa9935c41d601192d9f5acde244778312e86266044651648fea5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

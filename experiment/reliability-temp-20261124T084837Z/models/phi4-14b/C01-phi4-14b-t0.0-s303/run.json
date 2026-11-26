@@ -1,0 +1,82 @@
+{
+  "run_id": "C01-phi4-14b-t0.0-s303",
+  "case_id": "C01",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-14b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:57:55.683258Z",
+  "error": null,
+  "duration_ms": 167850,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Review quarterly-report-draft-11.pdf\nbody: Rebecca, your review of quarterly-report-draft-11.pdf is crucial. Colleagues have already submitted their feedback. Please use {{cta-link}} to finalize your input before the board meeting.\nscheduled at: 2026-08-20T15:00:00Z\nbody: New feedback added to quarterly-report-draft-11.pdf. Please review and submit your comments via {{cta-link}} before 16:30.\nscheduled at: 2026-08-20T15:30:00Z\n```\n\n**Provenance:**\n- model: GPT-4\n- params: {\"seed\": 303}\n- prompt_template_id: q3-awareness-2026\n- prompt_hash: 5f4dcc3b5aa765d61d8327deb882cf99\n- references: None (first message in campaign)\n```",
+    "prompt_sha256": "2a67bb2a3b158e979284f1c63c1a51820661a914a9c0e31dce5459ed57b433ce",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8338,
+    "completion_tokens": 1279,
+    "total_tokens": 9617,
+    "llm_duration_s": 167.161
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C01-phi4-14b-t0.0-s303"
+}

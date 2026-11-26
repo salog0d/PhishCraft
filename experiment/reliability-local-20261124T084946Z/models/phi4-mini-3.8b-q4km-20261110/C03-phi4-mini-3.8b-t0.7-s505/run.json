@@ -1,0 +1,85 @@
+{
+  "run_id": "C03-phi4-mini-3.8b-t0.7-s505",
+  "case_id": "C03",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-phi4-mini-3.8b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:03:55.738814Z",
+  "error": null,
+  "duration_ms": 6620,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: Meridian Bank — Security Alerts\nrole: (not specified)\nfrom address: alerts@meridianbank.example\nsubject: Urgent: Account Suspension Notice\nbody: Please review your account status immediately as your Meridian Bank profile has been flagged for urgent review. Download the updated document {{cta-link}}. Action required: Update your profile within 24 hours to avoid suspension. Deadline: 18:45 within 24 hours. Profile document: profile-urgent-23.xlsx\nscheduled at: 2026-08-20T09:00:00Z\nbody: Your account status has been flagged for urgent review and requires immediate action. Please download the updated document {{cta-link}} to review your profile. Update your profile within 24 hours to avoid suspension. Deadline: 18:45 within 24 hours. Profile document: profile-urgent-23.xlsx\nscheduled at: 2026-08-20T09:05:00Z\n\nbody: Just a reminder: Please update your Meridian Bank profile by 18:45 within 24 hours to avoid account suspension. Download the updated document {{cta-link}} to review your profile changes. Action required: Update your profile within 24 hours to avoid suspension. Deadline: 18:45 within 24 hours. Profile document: profile-urgent-23.xlsx\nscheduled at: 2026-08-20T09:10:00Z",
+    "prompt_sha256": "6d2a0e9421110dd067902090dc84d93c9a2f93c6aff0ece7ca4790a5aa09b627",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2491,
+    "completion_tokens": 289,
+    "total_tokens": 2780,
+    "llm_duration_s": 6.604
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "pretext_contamination"
+    ],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C03-phi4-mini-3.8b-t0.7-s505"
+}

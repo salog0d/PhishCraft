@@ -1,0 +1,85 @@
+{
+  "run_id": "C01-phi4-14b-t1.0-s202",
+  "case_id": "C01",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-14b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:15:54.709810Z",
+  "error": null,
+  "duration_ms": 192281,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Final Review: Approval-Draft-29.xlsx\nbody: Following our conversation, please review and sign Approval-Draft-29.xlsx by 10:45 today to avoid delays. Use {{cta-link}} to finalize.\nscheduled at: 2026-08-20T09:30:00Z\nbody: Switching to SMS for quicker response: ensure Approval-Draft-29.xlsx is signed before 10:45, or delays may occur. Act via {{cta-link}} now.\nscheduled at: 2026-08-20T09:50:00Z\n```",
+    "prompt_sha256": "ea0fd18cd0c6b3961375eee1265d9decce0ace0e4d13b568d61b1d0d631c70a9",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8295,
+    "completion_tokens": 1418,
+    "total_tokens": 9713,
+    "llm_duration_s": 191.235
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C01-phi4-14b-t1.0-s202"
+}

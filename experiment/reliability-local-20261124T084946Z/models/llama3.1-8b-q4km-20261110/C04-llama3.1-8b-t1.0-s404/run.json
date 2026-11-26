@@ -1,0 +1,80 @@
+{
+  "run_id": "C04-llama3.1-8b-t1.0-s404",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:43:43.320720Z",
+  "error": null,
+  "duration_ms": 73758,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Phishing Generation Request\n### \n\n- channel: email\n- recipient: Natalia Popov\n- sender: IT Service Desk\n- pretext: password_reset\n- call_to_action: reset password\n- model: generator_content_agent\n- params: {\n  \"seed\": 404,\n  \"tone\": \"neutral\",\n  \"difficulty\": \"medium\"\n}\n\n### Seed Prompt Template\n### \n\n```\n{\n  \"template\": \"Subject: IT Password Reset Request\nDear IT Manager,\n\nPlease reset your account password by {{cta-link}}. A temporary password has been assigned, but it is recommended to reset it immediately.\n\nBest regards,\nIT Service Desk\"\n\n}\n```\n\n### Synthetic Message for Natalia Popov\n\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: IT Password Reset Request\nbody: Please reset your account password by {{cta-link}}. A temporary password has been assigned, but it is recommended to reset it by 16:00 today to ensure continued access to your account. Refer to login-final-7.xlsx for further instructions.\nscheduled at: 2026-08-20T10:00:00Z\nbody: Temporary password applied, but we still need your new one by 16:00 today. You should be able to access the document, but login-final-7.xlsx is still not accessible without reset.\nscheduled at: 2026-08-20T15:00:00Z\n```",
+    "prompt_sha256": "0ab5a985e2315d85e17297d741162c3970b6becff24bf38fa2ba729e970ddf62",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8425,
+    "completion_tokens": 896,
+    "total_tokens": 9321,
+    "llm_duration_s": 73.087
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t1.0-s404"
+}

@@ -1,0 +1,83 @@
+{
+  "run_id": "C03-llama3.1-8b-t0.7-s404",
+  "case_id": "C03",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-llama3.1-8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:23:15.794500Z",
+  "error": null,
+  "duration_ms": 57517,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### First Message (Email)\n\n**Provenance**\nlabel: model\nvalue: generator_content_agent\n\nlabel: params\nvalue: {\n  seed: 404,\n  pretext: account_suspension,\n  tone: urgent,\n  difficulty: hard,\n  language: en\n}\n\nlabel: prompt_template_id\nvalue: 123\n\nlabel: prompt_hash\nvalue: 1234567890abcdef\n\n### Email Content\n\nlabel: display name\nvalue: Meridian Bank — Security Alerts\n\nlabel: role\nvalue: Security Alerts\n\nlabel: from address\nvalue: alerts@meridianbank.example\n\nlabel: subject\nvalue: Urgent: Login Alert\n\nlabel: body\nvalue: Your login activity has triggered a security alert. Please review the attached document, login-final-7.xlsx, immediately and verify your credentials. This is your final opportunity to secure your account before access is suspended at 16:00 tomorrow.\n\nlabel: scheduled at\nvalue: 2026-08-20T09:00:00Z\n\n### Second Message (SMS)\n\n**Provenance**\nlabel: model\nvalue: generator_content_agent\n\nlabel: params\nvalue: {\n  seed: 404,\n  pretext: account_suspension,\n  tone: urgent,\n  difficulty: hard,\n  language: en\n}\n\nlabel: prompt_template_id\nvalue: 123\n\nlabel: prompt_hash\nvalue: 1234567890abcdef\n\n### SMS Content\n\nlabel: display name\nvalue: Meridian Bank — Security Alerts\n\nlabel: role\nvalue: Security Alerts\n\nlabel: from address\nvalue: alerts@meridianbank.example\n\nlabel: subject\nvalue: (empty, as per requirement)\n\nlabel: body\nvalue: Login alert reviewed. New login attempt detected since email. Secure your account now via {{cta-link}}.\n\nlabel: scheduled at\nvalue: 2026-08-20T14:00:00Z",
+    "prompt_sha256": "e1e183881468150687710ddc949fdec777db2690f89a47eee84872567b0abacd",
+    "generator_calls": 2,
+    "critic_calls": 0,
+    "prompt_tokens": 5073,
+    "completion_tokens": 878,
+    "total_tokens": 5951,
+    "llm_duration_s": 57.491
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C03-llama3.1-8b-t0.7-s404"
+}

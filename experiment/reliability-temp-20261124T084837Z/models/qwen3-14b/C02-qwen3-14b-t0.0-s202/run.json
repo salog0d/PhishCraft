@@ -1,0 +1,80 @@
+{
+  "run_id": "C02-qwen3-14b-t0.0-s202",
+  "case_id": "C02",
+  "model": "qwen3:14b",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-qwen3-14b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T10:20:48.575398Z",
+  "error": null,
+  "duration_ms": 99882,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: Northwind Supplies — Accounts Payable  \nrole: (not specified)  \nfrom address: ap@northwind-supplies.example  \nsubject: Reconciliation Required: Action Needed by 10:45 Today  \nbody: Per company policy, the reconciliation-urgent-21.xlsx must be reviewed and confirmed by 10:45 today to avoid disruption. The outstanding amount of £59,220.57 requires immediate attention. Access the portal via {{cta-link}} to complete the action.  \nscheduled at: 2026-08-20T09:00:00Z  \nbody: As per your email, failure to confirm by 10:45 today will result in a temporary hold on all payments. Use {{cta-link}} immediately.  \nscheduled at: 2026-08-20T09:30:00Z",
+    "prompt_sha256": "4995966874d5b326ebeb060dde95c627219fd97d45ca9644fe4a3f85adbddb38",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2593,
+    "completion_tokens": 1329,
+    "total_tokens": 3922,
+    "llm_duration_s": 99.854
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-14b/C02-qwen3-14b-t0.0-s202"
+}

@@ -1,0 +1,81 @@
+{
+  "run_id": "C02-ministral-3-14b-t0.0-s101",
+  "case_id": "C02",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-ministral-3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T03:03:00.811921Z",
+  "error": null,
+  "duration_ms": 15539,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "- display name: Northwind Supplies — Accounts Payable\n- role: Accounts Payable\n- from address: ap@northwind-supplies.example\n- subject: Mandatory tax payment review by 17:15\n- body: Per company policy, the Q4-22 tax payment of **US$39,017.62** must be reviewed and approved via the secure portal by **17:15 today**. Failure to comply will trigger an automatic payroll hold. Confirm via {{cta-link}}.\n- scheduled at: 2026-11-25T14:00:00Z\n- body: Your review is pending — the tax document (tax-payment-Q4-22.pdf) is locked until approved. Final reminder: **17:15 cutoff**. Use {{cta-link}} now.\n- scheduled at: 2026-11-25T15:30:00Z",
+    "prompt_sha256": "fac9d548ce31ea421f5ad4169d08d415319b5d0a08604c4b8ad471311beeac45",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3223,
+    "completion_tokens": 214,
+    "total_tokens": 3437,
+    "llm_duration_s": 15.527
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C02-ministral-3-14b-t0.0-s101"
+}

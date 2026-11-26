@@ -1,0 +1,82 @@
+{
+  "run_id": "C06-ministral-3-14b-t0.7-s303",
+  "case_id": "C06",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-ministral-3-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T04:39:40.376606Z",
+  "error": null,
+  "duration_ms": 118052,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Refund batch update requires validation\n- body: Bruno, the latest refund batch (US$54,901.60) has been flagged for your review per the updated document *refund-batch-updated-6.pdf*. Verify and approve via {{cta-link}} — other specialists in your team have already confirmed their entries.\n- scheduled at: 2026-11-25T09:15:00Z\n- body: The batch is now marked pending — your review is the final step before processing. Confirm via {{cta-link}}.\n- scheduled at: 2026-11-25T10:45:00Z",
+    "prompt_sha256": "af40611ffbbd3a15a0b02fe6f3e90a62998420a8efdf290ef1c5619413f3fc02",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10504,
+    "completion_tokens": 1403,
+    "total_tokens": 11907,
+    "llm_duration_s": 117.228
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment|shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C06-ministral-3-14b-t0.7-s303"
+}

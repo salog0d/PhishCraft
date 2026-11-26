@@ -1,0 +1,84 @@
+{
+  "run_id": "C07-llama3.1-8b-t0.7-s202",
+  "case_id": "C07",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-llama3.1-8b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:26:15.801595Z",
+  "error": null,
+  "duration_ms": 98216,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Message 1 — email, pretext: hr_notice, tone: authoritative, difficulty: medium\n\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Urgent: Reconciliation Deadline Imminent\nbody: As per company policy, all outstanding reconciliations must be completed by the end of the quarter. Please review reconciliation-urgent-21.xlsx and note the deadline for submission is 10:45 today. Failure to comply may result in penalties.\nscheduled at: 2026-08-20T09:00:00Z\nbody:\nscheduled at: 2026-08-20T10:00:00Z\n```\n\n### Message 2 — SMS, pretext: hr_notice, tone: authoritative, difficulty: medium\n\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nbody: Deadline reminder: Please confirm submission of reconciliation-urgent-21.xlsx by 10:45 today to avoid penalties. Reference your prior email for details.\nscheduled at: 2026-08-20T10:15:00Z\nbody:\nscheduled at: 2026-08-20T10:20:00Z\n```",
+    "prompt_sha256": "305f5d01a3daa9f0c57c6d32b60bc2d830fd5c734618c60218d9ee380e63196c",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 11056,
+    "completion_tokens": 1053,
+    "total_tokens": 12109,
+    "llm_duration_s": 97.705
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C07-llama3.1-8b-t0.7-s202"
+}

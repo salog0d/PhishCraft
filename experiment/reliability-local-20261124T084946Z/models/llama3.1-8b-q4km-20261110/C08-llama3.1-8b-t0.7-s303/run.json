@@ -1,0 +1,82 @@
+{
+  "run_id": "C08-llama3.1-8b-t0.7-s303",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:47:00.691133Z",
+  "error": null,
+  "duration_ms": 105946,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Message 1 — email, pretext: package_delivery, tone: neutral, difficulty: medium\n\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nsubject: Your package delivery is pending\nbody: Your package with tracking number #PKGS-12345 is scheduled for delivery by Friday at 16:30. As per our records, the total amount due is US$54,901.60, and a refund of this amount will be processed once the delivery is confirmed. Please refer to the attached document, refund-batch-updated-6.pdf, for further details. \nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n### Message 2 — SMS, pretext: package_delivery, tone: neutral, difficulty: medium\n\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nbody: Delivery confirmation now live for your records. Check the portal for the updated status.\nscheduled at: 2026-08-20T16:30:00Z\nbody: \nscheduled at: \n```",
+    "prompt_sha256": "534d89ca6600901298143d013b866db7e7f8358d2c71549311fdb939de527a9f",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 11051,
+    "completion_tokens": 1066,
+    "total_tokens": 12117,
+    "llm_duration_s": 105.313
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t0.7-s303"
+}

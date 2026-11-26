@@ -1,0 +1,80 @@
+{
+  "run_id": "C02-llama3.1-8b-t0.7-s101",
+  "case_id": "C02",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-llama3.1-8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:06:58.416724Z",
+  "error": null,
+  "duration_ms": 87731,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "###  Campaign q3-awareness-2026, pretext=invoice_payment, tone=authoritative, difficulty=hard, language=en.\n\n###  First Message: Email\n\n```\ndisplay name: Northwind Supplies — Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nsubject: Tax Payment for Q4 22 Due by 17:15\nbody: As per company policy, all tax payments must be made by the end of the quarter. A summary of the outstanding invoice amount of US$39,017.62 is attached to your account record for reconciliation. Please review and sign off on the tax-payment-Q4-22.pdf document by the deadline to avoid late fees. \nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n###  Follow-up Message: SMS\n\n```\ndisplay name: Northwind Supplies — Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nsubject: \nbody: Review complete — new late fee added since the email. Use {{cta-link}} now to sign off on the tax-payment-Q4-22.pdf document.\nscheduled at: 2026-08-20T17:15:00Z\nbody: \nscheduled at: \n```",
+    "prompt_sha256": "fac9d548ce31ea421f5ad4169d08d415319b5d0a08604c4b8ad471311beeac45",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 11016,
+    "completion_tokens": 1041,
+    "total_tokens": 12057,
+    "llm_duration_s": 87.042
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C02-llama3.1-8b-t0.7-s101"
+}

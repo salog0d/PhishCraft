@@ -1,0 +1,83 @@
+{
+  "run_id": "C02-phi4-mini-3.8b-t0.7-s101",
+  "case_id": "C02",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-phi4-mini-3.8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:48:43.036045Z",
+  "error": null,
+  "duration_ms": 34880,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: Northwind Supplies — Accounts Payable\nrole: (not specified)\nfrom address: ap@northwind-supplies.example\nsubject: Q3 Vendor Statement Available\nbody: The Q3 vendor statement has been posted to the portal and a summary of the outstanding line items is attached to your account record for reconciliation. Please review the statement for accuracy. Deadline for approval is 17:15 before payroll.\nscheduled at: 2026-08-20T09:00:00Z\nbody: A new item was added to your account after payroll — please confirm its accuracy and approval by 17:15 today. {{cta-link}}\nscheduled at: 2026-08-20T10:15:00Z\nbody: Sam, the new item added to your account after payroll has been confirmed for accuracy and approval. Please let me know if there are any discrepancies. {{cta-link}}\nscheduled at: 2026-08-20T10:30:00Z",
+    "prompt_sha256": "fac9d548ce31ea421f5ad4169d08d415319b5d0a08604c4b8ad471311beeac45",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5464,
+    "completion_tokens": 524,
+    "total_tokens": 5988,
+    "llm_duration_s": 34.58
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C02-phi4-mini-3.8b-t0.7-s101"
+}

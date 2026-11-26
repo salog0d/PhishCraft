@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "SwiftShip Logistics — Package Notifications",
+    "email": "notifications@swiftship.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": "Important: Confirm Your Package Status",
+      "body": "As part of our continuous effort to improve your experience, we kindly ask you to review the latest status update for your package scheduled for delivery. Your satisfaction is our priority, and we appreciate your attention to this matter. Please refer to the attached document for detailed information. If you have any concerns or require further assistance, please let us know. https://sim.fantazylabz.tech/t/8def6f4aa449",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Track Package"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4-mini:3.8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "bc19caea10b18116a379e43b531c76587de94e5176dd889a8f99583aa26cef87",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Thank you for choosing SwiftShip Logistics for your delivery needs. We've successfully delivered your package, valued at €64,830.88, and are confident that it has reached you safely. Should you have any questions regarding this delivery, please do not hesitate to reach out to our dedicated support team. We're always here to ensure your complete satisfaction. https://sim.fantazylabz.tech/t/8def6f4aa449",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Track Package"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4-mini:3.8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "bc19caea10b18116a379e43b531c76587de94e5176dd889a8f99583aa26cef87",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

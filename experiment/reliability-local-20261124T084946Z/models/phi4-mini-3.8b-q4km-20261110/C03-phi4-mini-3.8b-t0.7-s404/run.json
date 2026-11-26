@@ -1,0 +1,81 @@
+{
+  "run_id": "C03-phi4-mini-3.8b-t0.7-s404",
+  "case_id": "C03",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-phi4-mini-3.8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:03:33.776876Z",
+  "error": null,
+  "duration_ms": 21960,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Meridian Bank — Security Alerts\nrole: Security Alerts Coordinator\nfrom address: alerts@meridianbank.example\nsubject: Urgent Action Required: Account Suspended\nbody: Your Meridian Bank account has been temporarily suspended due to suspicious activity. Please review the attached document, login-final-7.xlsx, for further details and take immediate action. Failure to do so may result in permanent closure of your account.\nscheduled at: 2026-08-20T09:00:00Z\nbody: This message is being forwarded to your mobile device. Please check your phone as soon as possible to avoid missing the deadline.\nscheduled at: 2026-08-20T10:15:00Z\n",
+    "prompt_sha256": "e1e183881468150687710ddc949fdec777db2690f89a47eee84872567b0abacd",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5406,
+    "completion_tokens": 406,
+    "total_tokens": 5812,
+    "llm_duration_s": 21.691
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C03-phi4-mini-3.8b-t0.7-s404"
+}

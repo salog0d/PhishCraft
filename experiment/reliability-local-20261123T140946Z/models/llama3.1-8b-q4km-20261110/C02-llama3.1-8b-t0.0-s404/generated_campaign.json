@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Northwind Supplies — Accounts Payable",
+    "email": "ap@northwind-supplies.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Northwind Supplies — Accounts Payable",
+        "from_address": "ap@northwind-supplies.example",
+        "impersonated_brand": null
+      },
+      "subject": "Reconciliation for FY26-Q3 Due by 16:00 This Week",
+      "body": "Your account has been compromised due to an outstanding balance of US$53,107.12. Please review the attached reconciliation-FY26-6.csv document and settle the amount immediately to avoid further action. https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "View Invoice"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "45ccac00324aa1914737a428d1e87e90397cfae40275985905056dedc73c981b",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Northwind Supplies — Accounts Payable",
+        "from_address": "ap@northwind-supplies.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Reconciliation review complete — new payment method added to your account. Use https://sim.fantazylabz.tech/t/5bb4b991d8e5 to settle the outstanding balance before the deadline.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "View Invoice"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "45ccac00324aa1914737a428d1e87e90397cfae40275985905056dedc73c981b",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

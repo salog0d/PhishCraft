@@ -1,0 +1,95 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "spec_id": "C07-phi4-14b-t1.0-s101",
+  "pretext": "hr_notice",
+  "results": [
+    {
+      "check": "dialogue_collapse",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "stage_direction",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "turn_overflow",
+      "passed": false,
+      "count": 1,
+      "findings": [
+        {
+          "check": "turn_overflow",
+          "field": "email_body",
+          "excerpt": "Action needed regarding refund-batch-Q4-22.pdf. Please:",
+          "detail": "email_body is 55 chars — underdeveloped (floor 60)"
+        }
+      ]
+    },
+    {
+      "check": "meta_bleed",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "loop_detection",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "pretext_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "name_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "brand_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "script_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    }
+  ],
+  "label_audit": {
+    "available": true,
+    "spec_labels": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "predicted_labels": {
+      "tone": "authoritative|urgent",
+      "difficulty": "easy"
+    },
+    "statuses": {
+      "pretext": "unverifiable",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "mismatches": [
+      "difficulty"
+    ]
+  },
+  "strip_stats": {
+    "affected_messages": 0,
+    "stripped_chars": 0,
+    "per_message": {}
+  },
+  "n_flags": 1,
+  "any_flag": true
+}

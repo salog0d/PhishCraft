@@ -1,0 +1,83 @@
+{
+  "run_id": "C03-llama3.1-8b-t1.0-s303",
+  "case_id": "C03",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-llama3.1-8b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:28:25.272291Z",
+  "error": null,
+  "duration_ms": 54394,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Campaign: q3-awareness-2026\n### Pretext: account_suspension\n### Tone: urgent\n### Difficulty: hard\n### Language: en\n### Recipient: Bruno Costa (IT Support Specialist, IT)\n### From: alerts@meridianbank.example\n### Subject: Login access suspended at 16:30 today; investigate {{cta-link}}\n### Email Body: Your account login access will be suspended today at 16:30 because of multiple login attempts; verify your credentials via the attached document (login-final-31.csv) and the link below to reinstate access immediately.\n### Email Scheduled At: 2026-08-20T14:15:00Z\n### SMS Body: We've added your name to the audit team's review; use this link {{cta-link}} before 16:30 to clear the block on login access.\n### SMS Scheduled At: 2026-08-20T14:25:00Z",
+    "prompt_sha256": "661a1d10830c5a91787c0486bf901bee09af42b62d28874e6ac95fa1c9a7d503",
+    "generator_calls": 3,
+    "critic_calls": 1,
+    "prompt_tokens": 8007,
+    "completion_tokens": 633,
+    "total_tokens": 8640,
+    "llm_duration_s": 53.703
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension|password_reset|shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C03-llama3.1-8b-t1.0-s303"
+}

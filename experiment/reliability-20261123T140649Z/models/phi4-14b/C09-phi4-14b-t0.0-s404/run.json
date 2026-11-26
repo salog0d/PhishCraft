@@ -1,0 +1,80 @@
+{
+  "run_id": "C09-phi4-14b-t0.0-s404",
+  "case_id": "C09",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-phi4-14b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:46:03.322277Z",
+  "error": null,
+  "duration_ms": 106675,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Immediate action needed on board-pack-draft-6.csv\nbody: Samuel, the board-pack-draft-6.csv requires your urgent review. The document contains critical financial data totaling US$53,107.12. Please finalize your input by 16:00 today. Use {{cta-link}} to access the document.\nscheduled at: 2026-08-20T15:00:00Z\nbody: Samuel, the deadline is approaching. Please ensure your review of board-pack-draft-6.csv is completed by 16:00. Use {{cta-link}} now to avoid delays.\nscheduled at: 2026-08-20T15:30:00Z\n```",
+    "prompt_sha256": "aa109f40f40879b18ebfdf82f114bb7ba50280b2dc8b405609ed08cc60e0a60e",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8396,
+    "completion_tokens": 1434,
+    "total_tokens": 9830,
+    "llm_duration_s": 106.209
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C09-phi4-14b-t0.0-s404"
+}

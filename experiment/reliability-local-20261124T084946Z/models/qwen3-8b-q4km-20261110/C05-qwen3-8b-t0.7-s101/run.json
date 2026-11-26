@@ -1,0 +1,82 @@
+{
+  "run_id": "C05-qwen3-8b-t0.7-s101",
+  "case_id": "C05",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-qwen3-8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T14:12:48.936039Z",
+  "error": null,
+  "duration_ms": 228514,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi  \nrole: Accounting Manager  \nfrom address: samuel.adeyemi@fantazylabz.tech  \nsubject: Sign-off Required for sign-off-final-29.xlsx by 17:15  \nbody: Please review and approve the attached document, sign-off-final-29.xlsx, by 17:15 today to ensure timely processing. The amount of US$39,017.62 is subject to your confirmation. Access the portal for details.  \nscheduled at: 2026-08-20T16:00:00Z  \nbody: Reminder: Your sign-off is needed for sign-off-final-29.xlsx by 17:15. Payroll processing is underway — confirm the amount via {{cta-link}} to avoid delays.  \nscheduled at: 2026-08-20T16:30:00Z",
+    "prompt_sha256": "cedddcd78e26ce7e4d382bf06d4c8b2ef460c88d26597f4a5deb22f44898829e",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5598,
+    "completion_tokens": 2681,
+    "total_tokens": 8279,
+    "llm_duration_s": 228.125
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C05-qwen3-8b-t0.7-s101"
+}

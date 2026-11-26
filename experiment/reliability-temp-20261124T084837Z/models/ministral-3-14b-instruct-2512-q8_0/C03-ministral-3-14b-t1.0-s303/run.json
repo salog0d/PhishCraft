@@ -1,0 +1,85 @@
+{
+  "run_id": "C03-ministral-3-14b-t1.0-s303",
+  "case_id": "C03",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-ministral-3-14b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T03:42:04.285967Z",
+  "error": null,
+  "duration_ms": 115551,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Meridian Bank — Security Alerts\nrole: Security Operations\nfrom address: alerts@meridianbank.example\nsubject: Immediate action: Your login data in login-final-31.csv is flagged\nbody: Your credentials were flagged in login-final-31.csv. Multiple failed attempts detected — verify immediately to secure access or risk account lockout.\nscheduled at: 2026-11-25T11:00:00Z\nbody: Further attempts logged since the email. Use {{cta-link}} by 16:30 to validate and prevent lockout.\nscheduled at: 2026-11-25T12:00:00Z\n```",
+    "prompt_sha256": "661a1d10830c5a91787c0486bf901bee09af42b62d28874e6ac95fa1c9a7d503",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10444,
+    "completion_tokens": 1379,
+    "total_tokens": 11823,
+    "llm_duration_s": 114.769
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "pretext_contamination"
+    ],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C03-ministral-3-14b-t1.0-s303"
+}

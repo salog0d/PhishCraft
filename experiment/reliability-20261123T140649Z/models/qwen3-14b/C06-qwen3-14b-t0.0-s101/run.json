@@ -1,0 +1,84 @@
+{
+  "run_id": "C06-qwen3-14b-t0.0-s101",
+  "case_id": "C06",
+  "model": "qwen3:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-qwen3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T16:09:26.210058Z",
+  "error": null,
+  "duration_ms": 333504,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk  \nrole: IT Service Desk  \nfrom address: helpdesk@fantazylabz.tech  \nsubject: Verification required for refund-batch-Q4-22.pdf  \nbody: Per company policy, the refund-batch-Q4-22.pdf requires your verification by 17:15 tomorrow. Failure to confirm will result in a €64,830.88 charge to your department. Access the document and complete the verification process via {{cta-link}}.  \nscheduled at: 2026-08-20T10:00:00Z  \nbody: Per your email, finance team requires confirmation by 17:15. The charge will be applied if unresolved — use {{cta-link}} immediately.  \nscheduled at: 2026-08-20T11:00:00Z",
+    "prompt_sha256": "9016ebdb7bdf5977adc5047173ab7cc0765e62ea3fc033c8ee93271c60603038",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8565,
+    "completion_tokens": 3514,
+    "total_tokens": 12079,
+    "llm_duration_s": 333.117
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/qwen3-14b/C06-qwen3-14b-t0.0-s101"
+}

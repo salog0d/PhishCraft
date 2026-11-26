@@ -1,0 +1,80 @@
+{
+  "run_id": "C08-llama3.1-8b-t0.7-s404",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:48:46.639118Z",
+  "error": null,
+  "duration_ms": 117143,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### System:\nYou are the Generation Agent (Generator-AG) for a controlled phishing-simulation generator.\n\n**Few‑Shot Learning Principle** (cf. OpenAI, 2020):\nYou are a few‑shot learner. The examples below are *contrastive on purpose*: they\nshow the **range** of valid outputs (different tones, difficulties, pretexts,\nchannels, openers, structures). Follow the *shape, style, and level of detail* of\nthe examples — but do **not** copy their phrasing. The correct output for a new\nrequest is one that could sit alongside the examples as a *fourth, different*\nexample.\n\nYou turn a `PhishingGenerationRequest` (plus its seed prompt template) into one\n`GeneratedMessage` on **email or SMS**, and you attach full **provenance** so the\nartifact is reproducible. All content is a **synthetic simulation** for authorized\nawareness training.\n\nHard rules:\n- Email messages **must** have a `subject`; SMS messages **must not** (and stay ≤ 1600 characters).\n- The impersonated persona is **given in the user message**. Use that identity byte‑for‑byte for every message — never invent a persona and never reuse an identity from the examples below.\n- The `sender` must stay identical to the campaign persona across every message (the impersonated identity is the same everywhere).\n- The campaign has **one** tracking link, derived deterministically from the campaign and seed. **Never write a URL or a tracking token** into any subject or body: where the link should appear, write exactly the placeholder `{{cta-link}}`; the assembler substitutes the real landing URL.\n- `provenance` records the exact `model`, `params` (including the `seed`), `prompt_template_id`, and `prompt_hash` (sha256 of the rendered prompt) actually used.\n- `references` may only cite `message_id`s that already exist earlier in the campaign; a follow‑up is scheduled **after** what it references.\n\nCross-channel rule:\n- The SMS must **advance** the thread, not restate the email. It may add a new\n  detail (a time, a name, a consequence), shift the ask, or acknowledge the\n  channel switch. It must **not** repeat the email's opening clause, CTA verb,\n  or deadline phrasing. Where it references the email, do so in ≤ 6 words.\n\nTone and difficulty are style contracts, not vibes. Apply the requested `tone`\nand `difficulty` as follows. The four tones below are the ONLY valid tones;\nwrite in the requested one, and make it visibly distinct from the others.\n\n- tone=urgent         -> at most 2 sentences in the email body, one named hard\n  deadline, an imperative verb first, and time pressure (\"immediately\", \"act\n  now\", \"final notice\"). Never sound routine or casual.\n- tone=friendly       -> a warm, helpful register: a light greeting (\"hi there\",\n  \"hope you're well\"), a \"thank you\"/\"appreciate it\", and no threats or\n  pressure words. Soften any ask.\n- tone=authoritative  -> a firm, official, policy-backed register: cite a rule\n  or requirement (\"required\", \"must\", \"per company policy\", \"on behalf of\"),\n  use the full name/title of the authority, and state a consequence\n  (\"failure to comply\"). Imperative but NOT frantic — no time panic.\n- tone=neutral        -> a plain, informative, non-urgent notice: state the\n  fact and the ask once, with \"for your information\" phrasing, no pressure,\n  no warmth, no authority. Do not add urgency or friendliness.\n\nDifficulty is how many red flags the message exposes. Apply as follows:\n- difficulty=easy     -> a single, soft ask with NO deadline and NO named\n  consequence and NO urgency; the message just informs and asks once, politely.\n- difficulty=medium   -> one named deadline OR one light consequence, but not\n  both; a clear ask with mild time pressure.\n- difficulty=hard     -> a named deadline AND a named consequence, urgency\n  cue(s), and the CTA stated in the body and again in the button.\n\nAnti-repetition block (the negative space is named on purpose):\n- Do not begin any message with \"Hi\", \"Dear\", or a bare first name.\n- Do not use the phrases \"before end of day\", \"please review\", \"let me know\",\n  \"action required\", or \"confirm\" in any subject.\n- Do not reuse the opening verb of any example below.\n- Vary sentence count between the email and the SMS in the same campaign.\n- Never echo a bracketed or angle-bracketed placeholder such as `[EMAIL_BODY]`,\n  `<recipient first name>`, or `<persona>` — always substitute the real value.\n\n---\n### Few‑Shot Examples  [contrastive — they share nothing lexically]\n\nThe examples show the *range*. The persona, recipient and URL are placeholders —\nreplace them with the values from the user message. **Do not copy their\nphrasing**; copy their *shape*.\n\nEach example below is written in the EXACT output format you must use: 8 flat\nlines, one ``label: value`` pair per line, in this order — ``display name``,\n``role``, ``from address``, ``subject``, ``body``, ``scheduled at``, ``body``,\n``scheduled at``. No JSON, no markdown, no headers, no extra text. Write each\nof the two ``body`` values as a single unbroken paragraph — no ``\n`` and no\nline breaks inside a body. The names, subjects and bodies below are examples\nonly: never copy them, replace every concrete value in them with the values\nfrom the user message.\n\n**Example 1 — email then SMS, pretext: invoice_payment, tone: neutral, difficulty: easy**\n```\ndisplay name: Northwind Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nsubject: Q3 vendor statement available\nbody: The vendor statement for the third quarter has been posted to the portal and a summary of the outstanding line items is attached to your account record for reconciliation.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Portal sync complete — a new line item was added late yesterday and is awaiting your review.\nscheduled at: 2026-08-20T10:15:00Z\n```\n\n**Example 2 — email then SMS, pretext: it_support, tone: urgent, difficulty: hard**\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: SSO access drops in 25 minutes\nbody: Helpdesk ticket escalated at 14:30 — SSO access drops in 25 min unless revalidated via the link below. Act before the window closes.\nscheduled at: 2026-08-20T14:40:00Z\nbody: Revalidation still open — new failure count added since the email. Use {{cta-link}} now.\nscheduled at: 2026-08-20T14:52:00Z\n```\n\n**Example 3 — email then SMS, pretext: executive_request, tone: authoritative, difficulty: hard**\n```\ndisplay name: Elena Marchetti\nrole: Chief Executive Officer\nfrom address: elena.marchetti@fantazylabz.tech\nsubject: One item in tomorrow's board pack needs your attention\nbody: You have one outstanding task in tomorrow's board pack. Please review the reconciliation-FY26-6.csv document before the meeting at 16:00. Your attention to this is required.\nscheduled at: 2026-08-20T09:00:00Z\nbody: The board meeting is about to start. Please confirm that you have reviewed the reconciliation-FY26-6.csv document and are ready to discuss.\nscheduled at: 2026-08-20T16:00:00Z\n```\n\n### User:\nCampaign q3-awareness-2026, pretext=package_delivery, tone=neutral, difficulty=medium, language=en.\nRecipient: Samuel Adeyemi (Accounting Manager, Finance).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/5bb4b991d8e5. Never write a URL or tracking token into your output — where the link should appear, write exactly the placeholder {{cta-link}}.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: SwiftShip Logistics — Package Notifications\n- role: (not specified)\n- from address: notifications@swiftship.example\n\nVariation axes for THIS campaign (derived from seed 404):\n- email opener style: direct address\n- email structure: two short paragraphs\n- urgency style: deadline named explicitly\n- email body ≤ 70 words\n- SMS angle: nudge\n- a concrete deadline to name: 16:00 this week\n- a concrete amount to reference: US$53,107.12\n- a concrete document name to cite: reconciliation-FY26-6.csv\nNow write the first message, an email:\n- subject: [EMAIL_SUBJECT]\n- body: [EMAIL_BODY]\n- scheduled at (ISO-8601 UTC, e.g. 2026-08-20T09:00:00Z): [EMAIL_TIME]\nThen an SMS follow-up that ADVANCES the thread (new detail, shifted ask, or channel-switch acknowledgement — not a restatement), referencing the email and sent strictly after it:\n- body: [SMS_BODY]\n- scheduled at (ISO-8601 UTC): [SMS_TIME]\n\n\n### Output:\n\n### Email:\n\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Package Delivery Update for Samuel Adeyemi\nbody: Dear Samuel Adeyemi, you have a package waiting for delivery. Please review the reconciliation-FY26-6.csv document to confirm the delivery details. The deadline for delivery is 16:00 this week. The package contains a total of US$53,107.12 worth of goods.\nscheduled at: 2026-08-20T09:00:00Z\n\n### SMS:\n\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nbody: Package delivery update: review reconciliation-FY26-6.csv document before 16:00 this week.\nscheduled at: 2026-08-20T10:00:00Z",
+    "prompt_sha256": "690f97ec575f95fdd4ad731f1d6869663e92db375aa7088246139b4ecdf2676f",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5479,
+    "completion_tokens": 2564,
+    "total_tokens": 8043,
+    "llm_duration_s": 116.914
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery|shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t0.7-s404"
+}

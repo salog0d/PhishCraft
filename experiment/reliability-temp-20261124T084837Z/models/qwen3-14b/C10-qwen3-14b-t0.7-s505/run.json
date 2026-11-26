@@ -1,0 +1,85 @@
+{
+  "run_id": "C10-qwen3-14b-t0.7-s505",
+  "case_id": "C10",
+  "model": "qwen3:14b",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-qwen3-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:17:39.000488Z",
+  "error": null,
+  "duration_ms": 340825,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk  \nrole: IT Service Desk  \nfrom address: helpdesk@fantazylabz.tech  \nsubject: Critical system access expires at 18:45 — immediate action required  \nbody: Your access to the secure portal will terminate at 18:45 today if the updated supplier KYC file (supplier-KYC-updated-26.csv) is not validated. Failure to confirm by the deadline will result in a €9,128.52 charge to your department's budget. {{cta-link}}  \nscheduled at: 2026-08-20T10:00:00Z  \nbody: Reminder: Access expires at 18:45 — validation needed to avoid €9,128.52 charge. {{cta-link}}  \nscheduled at: 2026-08-20T10:30:00Z",
+    "prompt_sha256": "9e7811257cf3b5d5917dba5c412cfdb24c1b09d4215f669676a31aad203db072",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8575,
+    "completion_tokens": 2885,
+    "total_tokens": 11460,
+    "llm_duration_s": 339.895
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-14b/C10-qwen3-14b-t0.7-s505"
+}

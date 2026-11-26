@@ -1,0 +1,201 @@
+[child] model=phi4-mini:3.8b-q4km-20261110 adk_model=ollama/phi4-mini:3.8b-q4km-20261110 runs=150 (skipped 297 ok)
+[C01-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9070 85.2s (eta 212m)
+[C01-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2655 8.7s (eta 116m)
+17:36:26 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9167 58.6s (eta 125m)
+[C01-phi4-mini-3.8b-t0.0-s404] ok calls=1+0 tok=2724 12.2s (eta 100m)
+17:37:37 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.0-s505] ok calls=1+0 tok=2728 11.0s (eta 85m)
+17:37:45 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.7-s101] ok calls=1+0 tok=2640 8.5s (eta 74m)
+17:37:53 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.7-s202] ok calls=1+0 tok=2752 7.2s (eta 65m)
+17:38:12 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 4 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t0.7-s303] ok calls=1+0 tok=2701 19.4s (eta 62m)
+17:38:23 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 5 pending and revived 0 dequeued logging task(s) onto the new loop
+refinement produced no valid campaign (ValueError: bindings missing 'body'); keeping the previous attempt
+[C01-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=9363 33.0s (eta 64m)
+[C01-phi4-mini-3.8b-t0.7-s505] ok calls=1+0 tok=2705 20.4s (eta 62m)
+17:39:14 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-phi4-mini-3.8b-t1.0-s101] ok calls=3+2 tok=9182 46.8s (eta 66m)
+[C01-phi4-mini-3.8b-t1.0-s202] ok calls=3+2 tok=9246 45.5s (eta 68m)
+[C01-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=9028 38.4s (eta 69m)
+[C01-phi4-mini-3.8b-t1.0-s404] ok calls=3+2 tok=9285 49.1s (eta 72m)
+[C01-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=9054 44.9s (eta 73m)
+[C02-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9201 45.9s (eta 75m)
+[C02-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9128 44.2s (eta 76m)
+[C02-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9358 66.0s (eta 79m)
+[C02-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=12930 143.4s (eta 91m)
+[C02-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9247 52.8s (eta 91m)
+refinement produced no valid campaign (ValueError: bindings missing 'scheduled at'); keeping the previous attempt
+[C02-phi4-mini-3.8b-t0.7-s101] ok calls=2+1 tok=5988 34.9s (eta 90m)
+[C02-phi4-mini-3.8b-t0.7-s202] ok calls=3+2 tok=9214 45.3s (eta 89m)
+[C02-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=9070 42.5s (eta 89m)
+[C02-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=13102 142.3s (eta 97m)
+[C02-phi4-mini-3.8b-t0.7-s505] ok calls=3+2 tok=9262 60.9s (eta 97m)
+[C02-phi4-mini-3.8b-t1.0-s101] ok calls=1+0 tok=2745 12.3s (eta 94m)
+17:54:29 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-phi4-mini-3.8b-t1.0-s202] ok calls=3+2 tok=9135 46.0s (eta 93m)
+[C02-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=9245 51.5s (eta 93m)
+[C02-phi4-mini-3.8b-t1.0-s404] ok calls=3+2 tok=9215 41.2s (eta 92m)
+[C02-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=9230 53.6s (eta 91m)
+[C03-phi4-mini-3.8b-t0.0-s101] ok calls=1+0 tok=6326 74.7s (eta 93m)
+17:59:07 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-phi4-mini-3.8b-t0.0-s202] ok calls=2+1 tok=5819 32.0s (eta 91m)
+[C03-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9060 52.1s (eta 90m)
+[C03-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9077 45.0s (eta 90m)
+[C03-phi4-mini-3.8b-t0.0-s505] ok calls=2+1 tok=5866 30.4s (eta 88m)
+[C03-phi4-mini-3.8b-t0.7-s101] ok calls=3+2 tok=9258 58.1s (eta 88m)
+[C03-phi4-mini-3.8b-t0.7-s202] ok calls=1+0 tok=2631 21.8s (eta 86m)
+18:02:55 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=9136 46.1s (eta 85m)
+[C03-phi4-mini-3.8b-t0.7-s404] ok calls=2+1 tok=5812 22.0s (eta 83m)
+[C03-phi4-mini-3.8b-t0.7-s505] ok calls=1+0 tok=2780 6.6s (eta 81m)
+18:04:21 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-phi4-mini-3.8b-t1.0-s101] ok calls=1+0 tok=2689 19.0s (eta 79m)
+18:04:33 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-phi4-mini-3.8b-t1.0-s202] ok calls=1+0 tok=2733 12.0s (eta 77m)
+18:04:39 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C03-phi4-mini-3.8b-t1.0-s303] ok calls=4+2 tok=11917 67.0s (eta 77m)
+[C03-phi4-mini-3.8b-t1.0-s404] ok calls=2+1 tok=5944 27.8s (eta 76m)
+[C03-phi4-mini-3.8b-t1.0-s505] ok calls=1+0 tok=2711 4.9s (eta 74m)
+18:08:12 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=12593 153.5s (eta 77m)
+[C04-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2673 8.4s (eta 75m)
+18:09:11 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=8887 39.0s (eta 74m)
+[C04-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9004 44.4s (eta 73m)
+[C04-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=12490 133.5s (eta 76m)
+[C04-phi4-mini-3.8b-t0.7-s101] ok calls=1+0 tok=2615 4.1s (eta 74m)
+18:12:51 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-phi4-mini-3.8b-t0.7-s202] ok calls=3+2 tok=9121 44.7s (eta 73m)
+[C04-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=8899 41.0s (eta 72m)
+[C04-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=9242 66.2s (eta 72m)
+[C04-phi4-mini-3.8b-t0.7-s505] ok calls=3+2 tok=8925 40.0s (eta 71m)
+[C04-phi4-mini-3.8b-t1.0-s101] ok calls=2+1 tok=5999 24.6s (eta 70m)
+[C04-phi4-mini-3.8b-t1.0-s202] ok calls=1+0 tok=2618 16.6s (eta 68m)
+18:16:35 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-phi4-mini-3.8b-t1.0-s303] ok calls=2+1 tok=5746 19.6s (eta 67m)
+[C04-phi4-mini-3.8b-t1.0-s404] ok calls=3+2 tok=9202 51.5s (eta 66m)
+[C04-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=8993 35.5s (eta 65m)
+[C05-phi4-mini-3.8b-t0.0-s101] ok calls=1+0 tok=2655 7.8s (eta 64m)
+18:18:30 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9138 42.8s (eta 63m)
+[C05-phi4-mini-3.8b-t0.0-s303] ok calls=1+0 tok=2698 10.2s (eta 62m)
+18:19:23 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.0-s404] ok calls=1+0 tok=2641 7.5s (eta 60m)
+18:19:32 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.0-s505] ok calls=1+0 tok=2652 8.1s (eta 59m)
+18:19:40 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.7-s101] ok calls=3+2 tok=9063 40.8s (eta 58m)
+[C05-phi4-mini-3.8b-t0.7-s202] ok calls=3+2 tok=9042 44.2s (eta 57m)
+[C05-phi4-mini-3.8b-t0.7-s303] ok calls=1+0 tok=2769 13.6s (eta 56m)
+18:21:23 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.7-s404] ok calls=1+0 tok=2748 12.7s (eta 55m)
+18:21:28 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t0.7-s505] ok calls=1+0 tok=2774 5.6s (eta 53m)
+18:21:48 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValueError: binding EMAIL_SUBJECT echoed a prompt placeholder instead of a value: '[EMAIL_SUBJECT]'); retrying
+[C05-phi4-mini-3.8b-t1.0-s101] ok calls=4+2 tok=11865 60.4s (eta 53m)
+[C05-phi4-mini-3.8b-t1.0-s202] ok calls=3+2 tok=9166 33.6s (eta 52m)
+[C05-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=9117 40.6s (eta 52m)
+[C05-phi4-mini-3.8b-t1.0-s404] ok calls=1+0 tok=2645 3.4s (eta 50m)
+18:24:06 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=8989 43.8s (eta 50m)
+[C06-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9341 56.2s (eta 49m)
+[C06-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9292 47.0s (eta 49m)
+[C06-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9226 56.2s (eta 48m)
+[C06-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9128 42.6s (eta 48m)
+[C06-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9075 45.2s (eta 47m)
+[C06-phi4-mini-3.8b-t0.7-s101] ok calls=3+2 tok=9341 42.7s (eta 47m)
+[C06-phi4-mini-3.8b-t0.7-s202] ok calls=3+2 tok=9165 42.1s (eta 46m)
+[C06-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=9340 54.2s (eta 45m)
+[C06-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=9158 40.2s (eta 45m)
+[C06-phi4-mini-3.8b-t0.7-s505] ok calls=3+2 tok=9298 42.9s (eta 44m)
+[C06-phi4-mini-3.8b-t1.0-s101] ok calls=3+2 tok=9244 49.6s (eta 44m)
+[C06-phi4-mini-3.8b-t1.0-s202] ok calls=3+2 tok=9218 51.8s (eta 43m)
+[C06-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=9190 48.6s (eta 42m)
+[C06-phi4-mini-3.8b-t1.0-s404] ok calls=3+2 tok=9172 51.4s (eta 42m)
+[C06-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=9299 61.6s (eta 41m)
+[C07-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9108 53.5s (eta 41m)
+[C07-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9128 38.0s (eta 40m)
+[C07-phi4-mini-3.8b-t0.0-s303] ok calls=1+0 tok=2674 8.8s (eta 39m)
+18:38:31 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9168 47.3s (eta 38m)
+[C07-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=8929 30.9s (eta 38m)
+[C07-phi4-mini-3.8b-t0.7-s101] ok calls=3+2 tok=9167 49.7s (eta 37m)
+[C07-phi4-mini-3.8b-t0.7-s202] ok calls=3+2 tok=9197 47.1s (eta 36m)
+[C07-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=8963 30.5s (eta 36m)
+[C07-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=9135 55.0s (eta 35m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C07-phi4-mini-3.8b-t0.7-s505] ok calls=2+0 tok=5449 28.3s (eta 34m)
+[C07-phi4-mini-3.8b-t1.0-s101] ok calls=3+2 tok=8983 47.4s (eta 34m)
+[C07-phi4-mini-3.8b-t1.0-s202] ok calls=3+2 tok=9228 52.6s (eta 33m)
+[C07-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=9077 65.9s (eta 33m)
+[C07-phi4-mini-3.8b-t1.0-s404] ok calls=2+1 tok=5806 37.6s (eta 32m)
+[C07-phi4-mini-3.8b-t1.0-s505] ok calls=1+0 tok=2839 10.4s (eta 31m)
+18:47:08 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9206 50.1s (eta 30m)
+[C08-phi4-mini-3.8b-t0.0-s202] ok calls=3+2 tok=9130 48.7s (eta 30m)
+[C08-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=8953 46.8s (eta 29m)
+[C08-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9006 39.9s (eta 28m)
+[C08-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9098 43.0s (eta 28m)
+[C08-phi4-mini-3.8b-t0.7-s101] ok calls=1+0 tok=2680 9.0s (eta 27m)
+18:50:54 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-phi4-mini-3.8b-t0.7-s202] ok calls=3+2 tok=9144 49.5s (eta 26m)
+[C08-phi4-mini-3.8b-t0.7-s303] ok calls=2+1 tok=5828 31.2s (eta 25m)
+[C08-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=9115 43.4s (eta 25m)
+[C08-phi4-mini-3.8b-t0.7-s505] ok calls=3+2 tok=9156 56.6s (eta 24m)
+[C08-phi4-mini-3.8b-t1.0-s101] ok calls=3+2 tok=9015 41.1s (eta 23m)
+[C08-phi4-mini-3.8b-t1.0-s202] ok calls=1+0 tok=2653 16.6s (eta 23m)
+18:54:50 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=9098 28.5s (eta 22m)
+[C08-phi4-mini-3.8b-t1.0-s404] ok calls=3+2 tok=9237 52.2s (eta 21m)
+[C08-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=8907 35.9s (eta 20m)
+[C09-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9152 57.8s (eta 20m)
+[C09-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2656 7.8s (eta 19m)
+18:57:52 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9067 51.9s (eta 18m)
+[C09-phi4-mini-3.8b-t0.0-s404] ok calls=1+0 tok=6429 75.4s (eta 18m)
+19:00:13 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9221 64.2s (eta 17m)
+[C09-phi4-mini-3.8b-t0.7-s101] ok calls=3+2 tok=9370 60.1s (eta 17m)
+[C09-phi4-mini-3.8b-t0.7-s202] ok calls=1+0 tok=2648 6.1s (eta 16m)
+19:02:20 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=9175 53.6s (eta 15m)
+[C09-phi4-mini-3.8b-t0.7-s404] ok calls=2+1 tok=6104 43.0s (eta 14m)
+[C09-phi4-mini-3.8b-t0.7-s505] ok calls=3+2 tok=9141 45.3s (eta 14m)
+[C09-phi4-mini-3.8b-t1.0-s101] ok calls=1+0 tok=2627 7.1s (eta 13m)
+19:04:38 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-phi4-mini-3.8b-t1.0-s202] ok calls=3+2 tok=9241 70.4s (eta 12m)
+refinement produced no valid campaign (ValueError: bindings missing 'body'); keeping the previous attempt
+[C09-phi4-mini-3.8b-t1.0-s303] ok calls=2+1 tok=6073 35.8s (eta 12m)
+[C09-phi4-mini-3.8b-t1.0-s404] ok calls=3+2 tok=9120 41.6s (eta 11m)
+[C09-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=9255 59.7s (eta 10m)
+[C10-phi4-mini-3.8b-t0.0-s101] ok calls=3+2 tok=9142 39.2s (eta 10m)
+[C10-phi4-mini-3.8b-t0.0-s202] ok calls=1+0 tok=2722 10.9s (eta 9m)
+19:09:06 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-phi4-mini-3.8b-t0.0-s303] ok calls=3+2 tok=9459 64.3s (eta 8m)
+[C10-phi4-mini-3.8b-t0.0-s404] ok calls=3+2 tok=9377 61.0s (eta 8m)
+[C10-phi4-mini-3.8b-t0.0-s505] ok calls=3+2 tok=9252 50.6s (eta 7m)
+[C10-phi4-mini-3.8b-t0.7-s101] ok calls=3+2 tok=9182 43.5s (eta 6m)
+[C10-phi4-mini-3.8b-t0.7-s202] ok calls=1+0 tok=2730 27.1s (eta 6m)
+19:13:14 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C10-phi4-mini-3.8b-t0.7-s303] ok calls=3+2 tok=9389 56.5s (eta 5m)
+[C10-phi4-mini-3.8b-t0.7-s404] ok calls=3+2 tok=9182 49.7s (eta 4m)
+[C10-phi4-mini-3.8b-t0.7-s505] ok calls=3+2 tok=9257 64.1s (eta 3m)
+[C10-phi4-mini-3.8b-t1.0-s101] ok calls=3+2 tok=9338 52.7s (eta 3m)
+refinement produced no valid campaign (ValueError: bindings missing 'body'); keeping the previous attempt
+[C10-phi4-mini-3.8b-t1.0-s202] ok calls=2+1 tok=5891 33.6s (eta 2m)
+[C10-phi4-mini-3.8b-t1.0-s303] ok calls=3+2 tok=8944 28.4s (eta 1m)
+refinement produced no valid campaign (ValueError: binding EMAIL_BODY echoed a prompt placeholder instead of a value: "Hi Natalia, just a quick check-in to make sure your account details are current. We have updated the reconciliation-FY26-6.csv and your latest balance is US$53,107.12. Please confirm that this is in line with your records. If everything looks good, there's no rush; you have until 16:00 this week to review your information. Feel free to reach out if you need any assistance. Best, [Name Redacted], IT Service Desk."); keeping the previous attempt
+[C10-phi4-mini-3.8b-t1.0-s404] ok calls=2+1 tok=5970 36.6s (eta 1m)
+[C10-phi4-mini-3.8b-t1.0-s505] ok calls=3+2 tok=9266 63.3s (eta 0m)
+[child] phi4-mini:3.8b-q4km-20261110: 150 runs in 104.6m

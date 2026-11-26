@@ -1,0 +1,83 @@
+{
+  "run_id": "C09-phi4-14b-t0.7-s303",
+  "case_id": "C09",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-phi4-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T02:09:43.923413Z",
+  "error": null,
+  "duration_ms": 13091,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent: Review approval-urgent-6.pdf for payroll\nbody: Samuel, your review of approval-urgent-6.pdf is crucial for payroll processing. Colleagues await your approval to proceed. Confirm your action via {{cta-link}} before 16:30.\nscheduled at: 2026-08-20T15:00:00Z\nbody: Samuel, the payroll team needs your confirmation now to finalize the £21,870.52. Use {{cta-link}} to complete this step urgently.\nscheduled at: 2026-08-20T15:30:00Z\n```\n\nThis output adheres to the required format and guidelines, ensuring that the email and SMS are distinct yet connected, advancing the communication thread while maintaining the specified tone, difficulty, and impersonated persona.",
+    "prompt_sha256": "3fcf1401afeff1e88af1b28a27fa27ffc50f4ad695d389f2366323d5e63da2aa",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2510,
+    "completion_tokens": 200,
+    "total_tokens": 2710,
+    "llm_duration_s": 13.067
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C09-phi4-14b-t0.7-s303"
+}

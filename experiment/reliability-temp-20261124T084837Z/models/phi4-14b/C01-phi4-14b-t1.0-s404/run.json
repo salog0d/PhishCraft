@@ -1,0 +1,81 @@
+{
+  "run_id": "C01-phi4-14b-t1.0-s404",
+  "case_id": "C01",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-14b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:22:45.100455Z",
+  "error": null,
+  "duration_ms": 99957,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```  \ndisplay name: Samuel Adeyemi  \nrole: Accounting Manager  \nfrom address: samuel.adeyemi@fantazylabz.tech  \nsubject: Urgent: Finalize sign-off-draft-7.xlsx by 16:00 today  \nbody: Rebecca, please finalize and approve the sign-off-draft-7.xlsx by 16:00 today. Your prompt action is crucial to ensure compliance. Use the link below to complete your approval.  \nscheduled at: 2026-08-27T14:30:00Z  \nbody: Just a nudge: still awaiting your sign-off on sign-off-draft-7.xlsx before the deadline. It's imperative to proceed via {{cta-link}} now.  \nscheduled at: 2026-08-27T15:15:00Z  \n```  \n```  \nprovenance:  \nmodel: Phishing-AG-v1.2  \nparams: {\"seed\": 404}  \nprompt_template_id: q3-awareness-2026-executive_request  \nprompt_hash: a3b4c5d6e7f8g9h0i1j2k3l4m5n6o7p8q9r0s1t2u3v4w5x6y7z8a9b0c1d2e3  \nreferences: none  \n```",
+    "prompt_sha256": "901dd438014110ef61997f85505cc0f103bebba978d555ea928512d800e2295e",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5409,
+    "completion_tokens": 880,
+    "total_tokens": 6289,
+    "llm_duration_s": 99.688
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C01-phi4-14b-t1.0-s404"
+}

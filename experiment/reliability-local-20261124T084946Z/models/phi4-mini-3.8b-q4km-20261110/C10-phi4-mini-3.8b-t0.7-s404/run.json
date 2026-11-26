@@ -1,0 +1,84 @@
+{
+  "run_id": "C10-phi4-mini-3.8b-t0.7-s404",
+  "case_id": "C10",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-phi4-mini-3.8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:13:51.726180Z",
+  "error": null,
+  "duration_ms": 49653,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: SSO Access Dropping Soon\nbody: The SSO access drops in 25 minutes unless revalidated via the link below. Act before the window closes.\nscheduled at: 2026-08-20T14:40:00Z\nbody: SSO access drops again at 14:55. Revalidation still open — new failure count added since the email. Use {{cta-link}} now.\nscheduled at: 2026-08-20T14:52:00Z",
+    "prompt_sha256": "f34de803d60de30797f7316933a4d56133d1a0eee200ac5270a04243ee9be089",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8440,
+    "completion_tokens": 742,
+    "total_tokens": 9182,
+    "llm_duration_s": 48.704
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "urgent",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C10-phi4-mini-3.8b-t0.7-s404"
+}

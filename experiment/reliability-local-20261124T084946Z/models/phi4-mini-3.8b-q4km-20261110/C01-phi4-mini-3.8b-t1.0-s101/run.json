@@ -1,0 +1,84 @@
+{
+  "run_id": "C01-phi4-mini-3.8b-t1.0-s101",
+  "case_id": "C01",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-mini-3.8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:39:06.003332Z",
+  "error": null,
+  "duration_ms": 46806,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Action Required Before Board Meeting\nbody: Please sign-off final-32.csv before 17:15 UTC to avoid delays. The deadline is imminent. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Your prompt response is crucial to meet our tight deadline for the board meeting. Thank you for your cooperation.\nscheduled at: 2026-08-20T09:15:00Z\nbody: Rebecca, please confirm receipt of this urgent request to ensure everything is in place for tomorrow's board meeting. Acknowledged.\nscheduled at: 2026-08-20T09:20:00Z",
+    "prompt_sha256": "698f365fa6f1b862ccfe53df39a0852723debd73a9949124abf0cdd1a0261b9f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8410,
+    "completion_tokens": 772,
+    "total_tokens": 9182,
+    "llm_duration_s": 45.638
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C01-phi4-mini-3.8b-t1.0-s101"
+}

@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "role": "Accounting Manager",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Follow-up on approval-draft-29.xlsx",
+      "body": "Per our earlier exchange, your review of **approval-draft-29.xlsx** is now overdue. **Final reminder**: complete the validation by **10:45 AM today** to avoid delay in processing. Confirm access via https://sim.fantazylabz.tech/t/4c5a6d168433.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/4c5a6d168433",
+        "button_label": "Review Summary"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "ministral-3:14b-instruct-2512-q8_0",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 202
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "7402b7289d7d692775a971b89f2a320a331f01c05263310bebb0797a112e7d6c",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "You’re the last pending sign-off for **approval-draft-29.xlsx**. Confirm directly via https://sim.fantazylabz.tech/t/4c5a6d168433 before 10:45 AM to keep the timeline intact.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/4c5a6d168433",
+        "button_label": "Review Summary"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "ministral-3:14b-instruct-2512-q8_0",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 202
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "7402b7289d7d692775a971b89f2a320a331f01c05263310bebb0797a112e7d6c",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

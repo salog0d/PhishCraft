@@ -1,0 +1,80 @@
+{
+  "run_id": "C09-ministral-3-14b-t0.7-s505",
+  "case_id": "C09",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-ministral-3-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T05:53:00.247579Z",
+  "error": null,
+  "duration_ms": 14183,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent: Approve quarterly-report-draft-38.csv by 18:45 today\nbody: The final draft of *quarterly-report-draft-38.csv*—budgeted for €9,128.52—needs approval **before 18:45 today**. This is the last window before board submission; failure to act will delay the financial review. Confirm access via {{cta-link}} immediately.\nscheduled at: 2026-11-25T14:30:00Z\nbody: Your approval status for *quarterly-report-draft-38.csv* remains pending. The 18:45 deadline is critical—reconfirm via {{cta-link}} to avoid review delays.\nscheduled at: 2026-11-25T16:15:00Z",
+    "prompt_sha256": "7ac9b2a874ef78ac52bc60dbadda52e11bb92cef15a11aef0a85aff53282ae91",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3220,
+    "completion_tokens": 224,
+    "total_tokens": 3444,
+    "llm_duration_s": 14.164
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C09-ministral-3-14b-t0.7-s505"
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "C08-phi4-14b-t0.0-s505",
+  "case_id": "C08",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 505,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-phi4-14b-t0.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:42:13.846243Z",
+  "error": null,
+  "duration_ms": 65182,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Updated supplier-KYC-updated-26.csv delivery details\nbody: Your package containing the supplier-KYC-updated-26.csv file, valued at €9,128.52, is scheduled for delivery. Please ensure the necessary arrangements are made by 18:45 this week. For further details, use {{cta-link}}.\nscheduled at: 2026-08-20T16:00:00Z\nbody: Reminder: the delivery of supplier-KYC-updated-26.csv is due by 18:45 today. Confirm receipt via {{cta-link}}.\nscheduled at: 2026-08-20T17:30:00Z\n```",
+    "prompt_sha256": "fcdcfde272f7ec507e620ec52ff5cf9e69ba75aec8ca4a734662fc0f820de563",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5413,
+    "completion_tokens": 942,
+    "total_tokens": 6355,
+    "llm_duration_s": 64.798
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C08-phi4-14b-t0.0-s505"
+}

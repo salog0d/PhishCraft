@@ -1,0 +1,81 @@
+{
+  "run_id": "C06-llama3.1-8b-t1.0-s505",
+  "case_id": "C06",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-llama3.1-8b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:18:16.701938Z",
+  "error": null,
+  "duration_ms": 163992,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "**display name: IT Service Desk**\n**role: IT Service Desk**\n**from address: helpdesk@fantazylabz.tech**\n**subject: Urgent: IT Compliance - KYC Update Required**\n**body: It has come to our attention that the latest supplier-KYC-updated-26.csv document requires your immediate attention. Failure to comply will result in system downtime. The deadline for review is 18:45 this week. Please review the document and sign off on the compliance dashboard. This is a matter of company policy and must be addressed promptly. {{cta-link}}**\n**scheduled at: 2026-08-20T14:00:00Z**\n**body: Sign-off received on the compliance dashboard. A new update to the supplier-KYC document has been pushed to the portal. Please review the updated version before the deadline at 18:45 this week.**\n**scheduled at: 2026-08-20T17:00:00Z**",
+    "prompt_sha256": "0e693217dabf3599370510e1520969992128bcfdf4fa70f9244253b6ea3b8bb5",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8393,
+    "completion_tokens": 3119,
+    "total_tokens": 11512,
+    "llm_duration_s": 163.523
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C06-llama3.1-8b-t1.0-s505"
+}

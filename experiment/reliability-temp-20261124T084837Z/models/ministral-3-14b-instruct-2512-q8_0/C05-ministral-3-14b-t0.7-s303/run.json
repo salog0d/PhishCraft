@@ -1,0 +1,81 @@
+{
+  "run_id": "C05-ministral-3-14b-t0.7-s303",
+  "case_id": "C05",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-ministral-3-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T04:13:31.550269Z",
+  "error": null,
+  "duration_ms": 14574,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Approval required for payroll documentation\nbody: Rebecca, the updated approval document (approval-urgent-6.pdf) includes a review of the £21,870.52 adjustment noted by Sarah in the last payroll cycle. Please confirm the figures via {{cta-link}} before team review ends.\nscheduled at: 2026-11-25T10:30:00Z\nbody: A reminder that Sarah’s £21,870.52 adjustment is flagged in the document. The team is waiting for your confirmation by 16:30 — no further changes can be made after that.\nscheduled at: 2026-11-25T14:15:00Z\n```",
+    "prompt_sha256": "d2995a0f9d2ce7a6f28964c7d73e2bad129a117572083b5da4ceed804ccd15bb",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3221,
+    "completion_tokens": 203,
+    "total_tokens": 3424,
+    "llm_duration_s": 14.562
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice|shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C05-ministral-3-14b-t0.7-s303"
+}

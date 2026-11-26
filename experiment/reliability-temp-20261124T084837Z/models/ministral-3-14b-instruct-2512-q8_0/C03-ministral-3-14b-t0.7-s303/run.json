@@ -1,0 +1,82 @@
+{
+  "run_id": "C03-ministral-3-14b-t0.7-s303",
+  "case_id": "C03",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-ministral-3-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T03:35:06.359777Z",
+  "error": null,
+  "duration_ms": 65717,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Meridian Bank — Security Alerts\nrole: Security Operations\nfrom address: alerts@meridianbank.example\nsubject: Immediate action: Your login activity flagged\nbody: Bruno, our fraud detection system flagged suspicious activity tied to your account using login-final-31.csv. Multiple failed attempts from an unrecognized location — resolve this immediately via {{cta-link}}.\nscheduled at: 2026-11-25T08:00:00Z\nbody: New alerts show 5 failed attempts in the last 10 mins — your session lock is set to expire at 16:30. Use {{cta-link}} now to prevent account lockout.\nscheduled at: 2026-11-25T08:15:00Z\n```",
+    "prompt_sha256": "661a1d10830c5a91787c0486bf901bee09af42b62d28874e6ac95fa1c9a7d503",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 6823,
+    "completion_tokens": 783,
+    "total_tokens": 7606,
+    "llm_duration_s": 65.413
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C03-ministral-3-14b-t0.7-s303"
+}

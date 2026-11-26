@@ -1,0 +1,84 @@
+{
+  "run_id": "C04-phi4-14b-t0.7-s404",
+  "case_id": "C04",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-phi4-14b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:56:41.019946Z",
+  "error": null,
+  "duration_ms": 248330,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Action needed to finalize login credentials\nbody: Natalia, your access to login-final-7.xlsx requires a password reset by 16:00 today. Please use the link below to complete this task. This ensures uninterrupted access to your account. {{cta-link}}\nscheduled at: 2026-08-20T15:00:00Z\nbody: Follow-up on password reset: please complete this action by 16:00 to avoid any access issues. Use {{cta-link}} now.\nscheduled at: 2026-08-20T15:30:00Z\n```",
+    "prompt_sha256": "0ab5a985e2315d85e17297d741162c3970b6becff24bf38fa2ba729e970ddf62",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8360,
+    "completion_tokens": 1609,
+    "total_tokens": 9969,
+    "llm_duration_s": 247.821
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C04-phi4-14b-t0.7-s404"
+}

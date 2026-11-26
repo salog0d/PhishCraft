@@ -1,0 +1,80 @@
+{
+  "run_id": "C08-qwen3-14b-t1.0-s202",
+  "case_id": "C08",
+  "model": "qwen3:14b",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-qwen3-14b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T18:34:51.492293Z",
+  "error": null,
+  "duration_ms": 75437,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: SwiftShip Logistics — Package Notifications  \nrole: (not specified)  \nfrom address: notifications@swiftship.example  \nsubject: Pending Package Action Required  \nbody: We noted a pending package requiring your action. Please: 1) Review reconciliation-urgent-21.xlsx for £59,220.57. 2) Confirm delivery by 10:45 today. 3) Use {{cta-link}} to update status.  \nscheduled at: 2026-08-20T09:00:00Z  \nbody: Per your email, the package is ready for pickup but requires final confirmation by 10:45. Use {{cta-link}} to avoid delays.  \nscheduled at: 2026-08-20T09:15:00Z",
+    "prompt_sha256": "8a628865d0e16339e6ba11d12f420e69c22777dbe170d9e67f78b7e0c5cb2031",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2589,
+    "completion_tokens": 657,
+    "total_tokens": 3246,
+    "llm_duration_s": 75.425
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-14b/C08-qwen3-14b-t1.0-s202"
+}

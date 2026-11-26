@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "People Operations",
+    "email": "peopleops@fantazylabz.tech",
+    "role": "People Operations",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "People Operations",
+        "from_address": "peopleops@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Pending Action Required for Refund Processing",
+      "body": "Review the attached refund-batch-Q4-22.pdf for €64,830.88. Confirm processing via https://sim.fantazylabz.tech/t/8def6f4aa449 by 17:15 tomorrow. Failure to respond may delay payroll.",
+      "call_to_action": {
+        "type": "open_attachment",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Notice"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "b7841ed3e13f8ddcdc15deea31a59b3b22c850ac92d13a3a4fe7dd652821412b",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "People Operations",
+        "from_address": "peopleops@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Your confirmation for the refund-batch-Q4-22.pdf was received, but the system shows a pending action. Please confirm again via https://sim.fantazylabz.tech/t/8def6f4aa449 by 17:15 tomorrow to avoid delays.",
+      "call_to_action": {
+        "type": "open_attachment",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Notice"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "b7841ed3e13f8ddcdc15deea31a59b3b22c850ac92d13a3a4fe7dd652821412b",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

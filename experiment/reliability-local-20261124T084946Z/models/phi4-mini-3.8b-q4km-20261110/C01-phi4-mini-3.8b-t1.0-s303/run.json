@@ -1,0 +1,84 @@
+{
+  "run_id": "C01-phi4-mini-3.8b-t1.0-s303",
+  "case_id": "C01",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-mini-3.8b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:40:38.268942Z",
+  "error": null,
+  "duration_ms": 38405,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Finalize Quarterly Report Draft\nbody: Rebecca, please finalize the quarterly-report-draft-11.pdf. We need it ready before the board meeting at 16:30 today. No delegation on this one.\nscheduled at: 2026-08-21T09:00:00Z\nbody: Board meeting scheduled for 16:30 — confirm via {{cta-link}}.\nscheduled at: 2026-08-21T09:45:00Z\n```",
+    "prompt_sha256": "2a67bb2a3b158e979284f1c63c1a51820661a914a9c0e31dce5459ed57b433ce",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8414,
+    "completion_tokens": 614,
+    "total_tokens": 9028,
+    "llm_duration_s": 37.661
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C01-phi4-mini-3.8b-t1.0-s303"
+}

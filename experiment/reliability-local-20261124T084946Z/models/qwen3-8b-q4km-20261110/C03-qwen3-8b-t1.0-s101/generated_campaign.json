@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Meridian Bank — Security Alerts",
+    "email": "alerts@meridianbank.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "bruno.costa@fantazylabz.tech",
+    "full_name": "Bruno Costa",
+    "role": "IT Support Specialist",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": "Resolve this issue by 17:15",
+      "body": "Your account is under review due to suspicious activity. Verify details in **access-final-14.pdf**, confirm changes via the internal portal, and click https://sim.fantazylabz.tech/t/8def6f4aa449 by 17:15 to avoid service disruption. Delay may result in permanent lockout.",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Reactivate Account"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "101e1e65bb7c3107f0cc4b7f22206fd3a2c4e4951f638bcbe1f2eaf51519e5c5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Channel switch acknowledged — deadline approaching. Verify portal credentials first, then act via https://sim.fantazylabz.tech/t/8def6f4aa449 to prevent service delays.",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Reactivate Account"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "101e1e65bb7c3107f0cc4b7f22206fd3a2c4e4951f638bcbe1f2eaf51519e5c5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

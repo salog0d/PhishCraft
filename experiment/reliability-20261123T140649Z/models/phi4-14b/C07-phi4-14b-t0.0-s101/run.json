@@ -1,0 +1,80 @@
+{
+  "run_id": "C07-phi4-14b-t0.0-s101",
+  "case_id": "C07",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-phi4-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:28:11.075225Z",
+  "error": null,
+  "duration_ms": 72932,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Action Required: Refund Batch Processing\nbody: As per company policy, the processing of refund-batch-Q4-22.pdf, totaling €64,830.88, is pending your review. Please complete the necessary actions by 17:15 tomorrow. Refer to {{cta-link}} for details.\nscheduled at: 2026-08-20T15:00:00Z\nbody: Acknowledged your email. Please ensure the review is completed via {{cta-link}} before the deadline.\nscheduled at: 2026-08-20T16:00:00Z\n```",
+    "prompt_sha256": "7ba721102f840ead84ea9507f1c558f6549d7767790414b3e674e2f4b4e0f49c",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5411,
+    "completion_tokens": 1087,
+    "total_tokens": 6498,
+    "llm_duration_s": 72.647
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C07-phi4-14b-t0.0-s101"
+}

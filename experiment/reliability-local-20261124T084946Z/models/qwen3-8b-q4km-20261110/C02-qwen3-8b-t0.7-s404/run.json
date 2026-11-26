@@ -1,0 +1,84 @@
+{
+  "run_id": "C02-qwen3-8b-t0.7-s404",
+  "case_id": "C02",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-qwen3-8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T10:43:15.774618Z",
+  "error": null,
+  "duration_ms": 486050,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: Northwind Supplies — Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nsubject: Reconciliation Required by 16:00 This Week\nbody: Samuel Adeyemi, the reconciliation-FY26-6.csv file for US$53,107.12 must be validated by 16:00 this week. This is a mandatory step to ensure timely payment processing. {{cta-link}}\nscheduled at: 2026-08-20T14:00:00Z\nbody: Reminder: Reconciliation-FY26-6.csv must be reviewed by 16:00. {{cta-link}}\nscheduled at: 2026-08-20T15:30:00Z",
+    "prompt_sha256": "1443c6d38687eb42fcdf02745646e7628763dc1a20236b41bf7a2a2c757d39bd",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8665,
+    "completion_tokens": 6386,
+    "total_tokens": 15051,
+    "llm_duration_s": 485.556
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C02-qwen3-8b-t0.7-s404"
+}

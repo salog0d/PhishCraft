@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "role": "Accounting Manager",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Action Required: Verify Your Account Immediately",
+      "body": "Rebecca, the quarterly-report-draft-11.pdf requires your verification by 16:30 ahead of the board meeting. Over 90% of peers have completed this step — secure your access now via https://sim.fantazylabz.tech/t/98a187a384f1.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Review Summary"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "4a2463bd5ba7cd58df047f9ae6bc5a389d2b0fe2eebd1298cc95d46640f8d063",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Rebecca, your verification step is complete — proceed to update security questions as per the email. Action needed by 16:30: https://sim.fantazylabz.tech/t/98a187a384f1.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Review Summary"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "4a2463bd5ba7cd58df047f9ae6bc5a389d2b0fe2eebd1298cc95d46640f8d063",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

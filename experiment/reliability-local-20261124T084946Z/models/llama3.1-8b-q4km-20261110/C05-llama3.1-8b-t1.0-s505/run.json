@@ -1,0 +1,83 @@
+{
+  "run_id": "C05-llama3.1-8b-t1.0-s505",
+  "case_id": "C05",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-llama3.1-8b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:01:33.776919Z",
+  "error": null,
+  "duration_ms": 51383,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "**display name:** Samuel Adeyemi\n**role:** Accounting Manager\n**from address:** samuel.adeyemi@fantazylabz.tech\n**subject:** Reminder: Q3 Quarterly Report Due This Week\n**body:** The quarterly report draft, quarterly-report-draft-38.csv, needs your review and sign-off by 18:45 this week. We've prepared a summary of the key financials, highlighting a minor discrepancy in the accounts payable. Please review the document attached to your account record for more details and submit your feedback via {{cta-link}}.\n**scheduled at:** 2026-08-20T09:00:00Z\n**body:** You've attached your review to the document, thank you! I'm now checking the discrepancy you mentioned. Just a reminder that the deadline for the report is 18:45 today, and the team is waiting for your final approval. Please confirm your sign-off via the link below to enable publication.\n**scheduled at:** 2026-08-20T17:45:00Z",
+    "prompt_sha256": "aca72107bd8184b46d7085533cbaa774226f38c17305aa1646fffa5e34d241a3",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5422,
+    "completion_tokens": 515,
+    "total_tokens": 5937,
+    "llm_duration_s": 51.111
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "executive_request|shared_document",
+      "tone": "friendly",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C05-llama3.1-8b-t1.0-s505"
+}

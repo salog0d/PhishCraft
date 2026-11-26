@@ -1,0 +1,83 @@
+{
+  "run_id": "C07-llama3.1-8b-t0.0-s101",
+  "case_id": "C07",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-llama3.1-8b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:22:42.603418Z",
+  "error": null,
+  "duration_ms": 17296,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Refund Batch Q4-22 Processing Update\nbody: As per company policy, we are processing the refund batch Q4-22. Please note that the deadline for this batch is 17:15 tomorrow. You are required to review and approve the attached document, refund-batch-Q4-22.pdf, to ensure accurate processing. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\n```\n\n### SMS\n\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nbody: Refund batch Q4-22 is now live. Review the attached document and approve via the link to ensure timely processing. €64,830.88 is the total amount involved.\nscheduled at: 2026-08-20T17:15:00Z\n```",
+    "prompt_sha256": "7ba721102f840ead84ea9507f1c558f6549d7767790414b3e674e2f4b4e0f49c",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2502,
+    "completion_tokens": 211,
+    "total_tokens": 2713,
+    "llm_duration_s": 17.283
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C07-llama3.1-8b-t0.0-s101"
+}

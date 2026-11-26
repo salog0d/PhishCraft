@@ -1,0 +1,79 @@
+{
+  "run_id": "C10-qwen3-8b-t0.7-s202",
+  "case_id": "C10",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-qwen3-8b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T19:46:28.581939Z",
+  "error": null,
+  "duration_ms": 291783,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk  \nrole: IT Service Desk  \nfrom address: helpdesk@fantazylabz.tech  \nsubject: Urgent: Reconciliation Document Required by 10:45 AM  \nbody: The reconciliation document for £59,220.57 is pending. Please review reconciliation-urgent-21.xlsx and submit by 10:45 AM to avoid service disruption. {{cta-link}}  \nscheduled at: 2026-08-20T10:00:00Z  \nbody: Reminder: Reconciliation due by 10:45 AM. Service disruption imminent if unresolved. Acknowledge via {{cta-link}}.  \nscheduled at: 2026-08-20T10:15:00Z",
+    "prompt_sha256": "caa45463522d2af6b10c921072df44c85985ac847515b18f0ccec9287b21a2d4",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5630,
+    "completion_tokens": 2891,
+    "total_tokens": 8521,
+    "llm_duration_s": 291.345
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C10-qwen3-8b-t0.7-s202"
+}

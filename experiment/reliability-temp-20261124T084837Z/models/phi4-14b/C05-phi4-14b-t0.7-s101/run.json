@@ -1,0 +1,81 @@
+{
+  "run_id": "C05-phi4-14b-t0.7-s101",
+  "case_id": "C05",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-phi4-14b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:23:02.799989Z",
+  "error": null,
+  "duration_ms": 25997,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Action Required: Review and Approve Document for Payroll\nbody: For your information, the shared document sign-off-final-29.xlsx needs your review before 17:15, impacting payroll processes. Please access the document via {{cta-link}} to complete the approval.\nscheduled at: 2026-08-20T16:00:00Z\nbody: Acknowledging our switch to SMS — please confirm your review of sign-off-final-29.xlsx via {{cta-link}} before 17:15.\nscheduled at: 2026-08-20T16:30:00Z\n```\n\n**Provenance:**\n\n- **Model:** GPT-4\n- **Params:** Seed: 101\n- **Prompt Template ID:** q3-awareness-2026\n- **Prompt Hash:** 3a8b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b\n\n**References:**\n\n- None (This is the first message in the campaign).\n```",
+    "prompt_sha256": "cedddcd78e26ce7e4d382bf06d4c8b2ef460c88d26597f4a5deb22f44898829e",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2508,
+    "completion_tokens": 286,
+    "total_tokens": 2794,
+    "llm_duration_s": 25.981
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative|neutral",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C05-phi4-14b-t0.7-s101"
+}

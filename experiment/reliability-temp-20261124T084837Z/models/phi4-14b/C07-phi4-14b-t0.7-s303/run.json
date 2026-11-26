@@ -1,0 +1,84 @@
+{
+  "run_id": "C07-phi4-14b-t0.7-s303",
+  "case_id": "C07",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-phi4-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:28:58.640030Z",
+  "error": null,
+  "duration_ms": 141960,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Action Required: Updated Refund Batch for Review\nbody: As per company policy, you must review and acknowledge the updated refund batch document, refund-batch-updated-6.pdf, amounting to US$54,901.60. Ensure compliance by Friday at 16:30. Thank you for your cooperation. {{cta-link}}\nscheduled at: 2026-08-24T09:00:00Z\nbody: Reminder: Refund batch document, refund-batch-updated-6.pdf, is pending your review. Ensure completion by 16:30 Friday.\nscheduled at: 2026-08-24T11:30:00Z\n```\n",
+    "prompt_sha256": "730462e291a286ea78c9abb956d3550075326ebe87b1940bd07429ff14d8d839",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8328,
+    "completion_tokens": 2008,
+    "total_tokens": 10336,
+    "llm_duration_s": 141.305
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C07-phi4-14b-t0.7-s303"
+}

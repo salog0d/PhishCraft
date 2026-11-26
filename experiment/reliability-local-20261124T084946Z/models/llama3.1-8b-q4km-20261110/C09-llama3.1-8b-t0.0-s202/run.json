@@ -1,0 +1,81 @@
+{
+  "run_id": "C09-llama3.1-8b-t0.0-s202",
+  "case_id": "C09",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-llama3.1-8b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:04:24.093647Z",
+  "error": null,
+  "duration_ms": 23983,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent: Review board-pack-urgent-21.xlsx by 10:45 today\nbody: Review board-pack-urgent-21.xlsx by 10:45 today. Key items: • Review cash flow projections • Approve Q3 budget • Address outstanding audit queries. Use {{cta-link}}.\nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n### SMS\n\n```\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: \nbody: Board-pack-urgent-21.xlsx reviewed; £59,220.57 discrepancy found. Please confirm via {{cta-link}}.\nscheduled at: 2026-08-20T10:45:00Z\nbody: \nscheduled at: \n```",
+    "prompt_sha256": "e839bca9574bc3585c2b5547aaa2dabbe0b198dc02b9bf4464d54fd0ca862dac",
+    "generator_calls": 2,
+    "critic_calls": 0,
+    "prompt_tokens": 5111,
+    "completion_tokens": 400,
+    "total_tokens": 5511,
+    "llm_duration_s": 23.963
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C09-llama3.1-8b-t0.0-s202"
+}

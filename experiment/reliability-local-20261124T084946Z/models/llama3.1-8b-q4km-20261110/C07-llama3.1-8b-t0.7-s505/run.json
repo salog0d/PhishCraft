@@ -1,0 +1,87 @@
+{
+  "run_id": "C07-llama3.1-8b-t0.7-s505",
+  "case_id": "C07",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-llama3.1-8b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:30:10.546670Z",
+  "error": null,
+  "duration_ms": 105238,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "Here is the first message, an email, and the SMS follow-up:\n\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Supplier KYC Review Deadline This Week\nbody: As per company policy, we are conducting a thorough review of all supplier KYC documents. Please ensure that you have completed the KYC process for all suppliers by 18:45 this week. You can verify the status of your suppliers' KYC documents by clicking on the link below. Failure to comply may result in delayed payments of €9,128.52.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Reminder: Supplier KYC review deadline is today at 18:45. Please confirm that you have completed the KYC process for all suppliers via the link provided in the email. If you have any questions or concerns, please don't hesitate to reach out to the People Operations team.\nscheduled at: 2026-08-20T18:00:00Z\n```\n\nThis email is written in an authoritative tone, as per the campaign settings, with a medium difficulty level. The subject line clearly states the deadline for the supplier KYC review, and the body of the email explains the importance of completing the process and the potential consequences of not doing so. The email also includes a link to verify the status of the suppliers' KYC documents. The SMS follow-up is a reminder of the deadline and a confirmation of the link provided in the email.",
+    "prompt_sha256": "681fe0575d6a9161ae7b759a3538a16fe034c3f9e458a57170e9ef43b252c474",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8446,
+    "completion_tokens": 989,
+    "total_tokens": 9435,
+    "llm_duration_s": 104.706
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "pretext_contamination"
+    ],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C07-llama3.1-8b-t0.7-s505"
+}

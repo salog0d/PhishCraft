@@ -1,0 +1,82 @@
+{
+  "run_id": "C04-llama3.1-8b-t0.7-s101",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:37:14.457213Z",
+  "error": null,
+  "duration_ms": 38673,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Synthetic Phishing Message\n\n**Email Message (First)**\n\n- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Scheduled Password Reset Deadline\n- body: A password reset has been initiated for your account. Please find the access-final-14.pdf document attached. To finalize the reset, follow the steps below:\n  • Click on the link below to access the password reset portal.\n  • Enter your new password and save your changes.\n  • If you encounter any issues, please contact the IT Service Desk.\nscheduled at: 2026-08-20T09:00:00Z\n\n**SMS Follow-up**\n\n- body: The password reset deadline is 17:15 today. To confirm your access, use the link provided in the email and save your new password immediately.\n- scheduled at: 2026-08-20T10:00:00Z",
+    "prompt_sha256": "3444e483e78ce4b00b19ceb50d23029ecac8ba9080c0987b48b539eec4be990c",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5455,
+    "completion_tokens": 471,
+    "total_tokens": 5926,
+    "llm_duration_s": 38.464
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t0.7-s101"
+}

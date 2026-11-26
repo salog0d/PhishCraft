@@ -1,0 +1,80 @@
+{
+  "run_id": "C04-phi4-mini-3.8b-t0.7-s101",
+  "case_id": "C04",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-phi4-mini-3.8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:12:31.881757Z",
+  "error": null,
+  "duration_ms": 4077,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset for Q3\nbody: A password reset link for the third quarter has been sent to your IT account. Please follow the instructions to ensure continued access.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Follow-up: Please confirm receipt of the password reset link for Q3 and let us know if you encounter any issues. We're here to help.\nscheduled at: 2026-08-20T09:05:00Z",
+    "prompt_sha256": "3444e483e78ce4b00b19ceb50d23029ecac8ba9080c0987b48b539eec4be990c",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2487,
+    "completion_tokens": 128,
+    "total_tokens": 2615,
+    "llm_duration_s": 4.066
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C04-phi4-mini-3.8b-t0.7-s101"
+}

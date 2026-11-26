@@ -1,0 +1,83 @@
+{
+  "run_id": "C08-ministral-3-14b-t0.7-s303",
+  "case_id": "C08",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-ministral-3-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T05:25:52.219224Z",
+  "error": null,
+  "duration_ms": 132603,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: Package Notifications\nfrom address: notifications@swiftship.example\nsubject: Your high-value shipment tracking update\nbody: Samuel, your shipment valued at US$54,901.60 has cleared customs and requires your digital signature to release the refund batch document (refund-batch-updated-6.pdf) by Friday’s 16:30 ET processing window. Verify via {{cta-link}}.\nscheduled at: 2026-11-25T14:00:00Z\nbody: A 5% late fee applies to undelivered refund batches after 16:30 ET Friday. Confirm via {{cta-link}} before processing closes.\nscheduled at: 2026-11-25T15:15:00Z\n```",
+    "prompt_sha256": "534d89ca6600901298143d013b866db7e7f8358d2c71549311fdb939de527a9f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10478,
+    "completion_tokens": 1783,
+    "total_tokens": 12261,
+    "llm_duration_s": 132.103
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C08-ministral-3-14b-t0.7-s303"
+}

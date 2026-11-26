@@ -1,0 +1,181 @@
+[child] model=llama3.1:8b-q4km-20261110 adk_model=ollama/llama3.1:8b-q4km-20261110 runs=50 (skipped 50 ok)
+[C01-llama3.1-8b-t0.0-s101] ok calls=3+2 tok=9114 106.2s (eta 87m)
+[C01-llama3.1-8b-t0.0-s202] ok calls=1+0 tok=2709 28.9s (eta 54m)
+11:48:20 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-llama3.1-8b-t0.0-s303] ok calls=3+2 tok=9135 60.9s (eta 51m)
+[C01-llama3.1-8b-t0.0-s404] ok calls=1+0 tok=2720 13.1s (eta 40m)
+11:49:44 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-llama3.1-8b-t0.0-s505] ok calls=1+0 tok=2707 28.2s (eta 36m)
+11:49:58 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-llama3.1-8b-t0.0-s101] ok calls=1+0 tok=2721 13.1s (eta 31m)
+11:50:28 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C02-llama3.1-8b-t0.0-s202] ok calls=2+0 tok=5525 47.0s (eta 30m)
+[C02-llama3.1-8b-t0.0-s303] ok calls=3+2 tok=9273 63.6s (eta 32m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C02-llama3.1-8b-t0.0-s404] ok calls=4+2 tok=11927 78.3s (eta 33m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C02-llama3.1-8b-t0.0-s505] ok calls=4+2 tok=12008 109.6s (eta 37m)
+[C03-llama3.1-8b-t0.0-s101] ok calls=1+0 tok=2651 6.5s (eta 33m)
+11:55:29 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C03-llama3.1-8b-t0.0-s202] ok calls=2+0 tok=5431 39.3s (eta 31m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C03-llama3.1-8b-t0.0-s303] ok calls=2+0 tok=5428 28.8s (eta 30m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C03-llama3.1-8b-t0.0-s404] ok calls=4+2 tok=13849 197.2s (eta 35m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C03-llama3.1-8b-t0.0-s505] ok calls=3+1 tok=10713 148.9s (eta 38m)
+[C04-llama3.1-8b-t0.0-s101] ok calls=1+0 tok=2695 33.8s (eta 36m)
+12:02:47 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C04-llama3.1-8b-t0.0-s202] ok calls=2+0 tok=5427 30.1s (eta 33m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+refinement produced no valid campaign (ValueError: bindings missing 'body'); keeping the previous attempt
+[C04-llama3.1-8b-t0.0-s303] ok calls=3+1 tok=10693 185.7s (eta 36m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C04-llama3.1-8b-t0.0-s404] ok calls=4+2 tok=13899 244.2s (eta 40m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C04-llama3.1-8b-t0.0-s505] ok calls=4+2 tok=11998 87.6s (eta 39m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C05-llama3.1-8b-t0.0-s101] ok calls=4+2 tok=12069 98.1s (eta 38m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+attempt 2/3 produced no valid campaign (ValueError: bindings missing 'body'); retrying
+[C05-llama3.1-8b-t0.0-s202] ok calls=5+2 tok=14934 103.3s (eta 37m)
+[C05-llama3.1-8b-t0.0-s303] ok calls=3+2 tok=9361 70.3s (eta 36m)
+[C05-llama3.1-8b-t0.0-s404] ok calls=1+0 tok=2718 6.7s (eta 33m)
+12:16:45 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C05-llama3.1-8b-t0.0-s505] ok calls=2+0 tok=5493 38.2s (eta 31m)
+[C06-llama3.1-8b-t0.0-s101] ok calls=3+2 tok=9194 76.3s (eta 30m)
+[C06-llama3.1-8b-t0.0-s202] ok calls=2+1 tok=5918 55.3s (eta 28m)
+[C06-llama3.1-8b-t0.0-s303] ok calls=3+2 tok=9212 69.7s (eta 27m)
+[C06-llama3.1-8b-t0.0-s404] ok calls=3+2 tok=9184 63.8s (eta 26m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C06-llama3.1-8b-t0.0-s505] ok calls=4+2 tok=12012 82.2s (eta 25m)
+[C07-llama3.1-8b-t0.0-s101] ok calls=1+0 tok=2713 17.3s (eta 23m)
+12:23:17 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C07-llama3.1-8b-t0.0-s202] ok calls=4+2 tok=12003 79.2s (eta 22m)
+[C07-llama3.1-8b-t0.0-s303] ok calls=1+0 tok=2718 17.3s (eta 20m)
+12:24:55 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C07-llama3.1-8b-t0.0-s404] ok calls=2+0 tok=5498 35.3s (eta 19m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C07-llama3.1-8b-t0.0-s505] ok calls=2+0 tok=5502 23.3s (eta 17m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C08-llama3.1-8b-t0.0-s101] ok calls=4+2 tok=12027 97.0s (eta 16m)
+[C08-llama3.1-8b-t0.0-s202] ok calls=3+2 tok=9167 59.5s (eta 15m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C08-llama3.1-8b-t0.0-s303] ok calls=4+2 tok=12082 98.9s (eta 14m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C08-llama3.1-8b-t0.0-s404] ok calls=2+0 tok=5546 34.2s (eta 13m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C08-llama3.1-8b-t0.0-s505] ok calls=3+1 tok=8714 75.1s (eta 11m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C09-llama3.1-8b-t0.0-s101] ok calls=4+2 tok=11916 80.0s (eta 10m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C09-llama3.1-8b-t0.0-s202] ok calls=2+0 tok=5532 42.3s (eta 9m)
+[C09-llama3.1-8b-t0.0-s303] ok calls=1+0 tok=2752 7.6s (eta 8m)
+12:34:16 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-llama3.1-8b-t0.0-s404] ok calls=1+0 tok=2750 27.1s (eta 7m)
+12:34:24 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C09-llama3.1-8b-t0.0-s505] ok calls=4+2 tok=12005 82.1s (eta 6m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C10-llama3.1-8b-t0.0-s101] ok calls=4+2 tok=12008 100.8s (eta 4m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C10-llama3.1-8b-t0.0-s202] ok calls=4+2 tok=11917 87.9s (eta 3m)
+[C10-llama3.1-8b-t0.0-s303] ok calls=3+2 tok=9207 72.3s (eta 2m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C10-llama3.1-8b-t0.0-s404] ok calls=4+2 tok=11980 89.7s (eta 1m)
+attempt 1/3 produced no valid campaign (ValidationError: 1 validation error for GeneratedCampaign
+messages.1.body
+  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short); retrying
+[C10-llama3.1-8b-t0.0-s505] ok calls=4+2 tok=11983 102.7s (eta 0m)
+[child] llama3.1:8b-q4km-20261110: 50 runs in 57.4m

@@ -1,0 +1,80 @@
+{
+  "run_id": "C10-phi4-mini-3.8b-t0.0-s505",
+  "case_id": "C10",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 505,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-phi4-mini-3.8b-t0.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:16:03.535817Z",
+  "error": null,
+  "duration_ms": 45384,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: SSO access drops in 25 minutes\nbody: Helpdesk ticket escalated at 14:30 — SSO access drops in 25 min unless revalidated via the link below. Act before the window closes.\nscheduled at: 2026-08-20T14:40:00Z\nbody: Revalidation still open — new failure count added since the email. Use {{cta-link}} now.\nscheduled at: 2026-08-20T14:52:00Z\n```\n\n```\ndisplay name: Natalia Popov\nrole: IT Manager\nfrom address: natalia.popov@fantazylabz.tech\nbody: Urgent: Please review the SSO access issue before 18:45 this week. Revalidation link: {{cta-link}}\nscheduled at: 2026-08-20T18:45:00Z\n```",
+    "prompt_sha256": "9e7811257cf3b5d5917dba5c412cfdb24c1b09d4215f669676a31aad203db072",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8459,
+    "completion_tokens": 793,
+    "total_tokens": 9252,
+    "llm_duration_s": 44.876
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C10-phi4-mini-3.8b-t0.0-s505"
+}

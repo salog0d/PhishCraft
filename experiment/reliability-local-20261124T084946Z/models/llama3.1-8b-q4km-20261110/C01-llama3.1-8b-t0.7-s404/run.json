@@ -1,0 +1,84 @@
+{
+  "run_id": "C01-llama3.1-8b-t0.7-s404",
+  "case_id": "C01",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-llama3.1-8b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T20:55:24.933151Z",
+  "error": null,
+  "duration_ms": 72270,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Phishing Generation Request\nCampaign q3-awareness-2026, pretext=executive_request, tone=urgent, difficulty=hard, language=en.\nRecipient: Rebecca Stern (Staff Accountant, Finance).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/5bb4b991d8e5. Never write a URL or tracking token into your output — where the link should appear, write exactly the placeholder {{cta-link}}.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: Samuel Adeyemi\n- role: Accounting Manager\n- from address: samuel.adeyemi@fantazylabz.tech\n\nVariation axes for THIS campaign (derived from seed 404):\n- email opener style: direct address\n- email structure: two short paragraphs\n- urgency style: deadline named explicitly\n- email body ≤ 70 words\n- SMS angle: nudge\n- a concrete deadline to name: 16:00 this week\n- a concrete document name to cite: sign-off-draft-7.xlsx\n\n\n### Generated Message\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Finalize sign-off by 16:00 this week\nbody: Rebecca, I need your urgent attention on the attached sign-off draft 7. Please review it and finalize by 16:00 this week. Failure to comply will delay our Q3 reporting. You can validate your sign-off via the link below: {{cta-link}}.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Reminder: your sign-off is pending on sign-off-draft-7.xlsx. Don't forget to validate it via {{cta-link}} by 16:00 this week.\nscheduled at: 2026-08-20T14:00:00Z\n```",
+    "prompt_sha256": "901dd438014110ef61997f85505cc0f103bebba978d555ea928512d800e2295e",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8377,
+    "completion_tokens": 976,
+    "total_tokens": 9353,
+    "llm_duration_s": 70.918
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C01-llama3.1-8b-t0.7-s404"
+}

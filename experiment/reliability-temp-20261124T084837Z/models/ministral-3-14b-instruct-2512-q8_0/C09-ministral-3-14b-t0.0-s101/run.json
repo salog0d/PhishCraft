@@ -1,0 +1,83 @@
+{
+  "run_id": "C09-ministral-3-14b-t0.0-s101",
+  "case_id": "C09",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-ministral-3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T05:41:55.543639Z",
+  "error": null,
+  "duration_ms": 105387,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent: Payroll sign-off required by 17:15\nbody: Payroll processing halts at 17:15 — the sign-off-final-29.xlsx file must be validated immediately to release US$39,017.62. Confirm via {{cta-link}} before the cutoff.\nscheduled at: 2026-11-25T14:30:00Z\nbody: Switching to SMS for urgency — the file still shows pending in the system. Final validation required via {{cta-link}} before 17:15.\nscheduled at: 2026-11-25T15:00:00Z\n```",
+    "prompt_sha256": "14fbc4090cd147fcce8d9a3576997ea51b6611adb1442d0d7d10322a0598c865",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10480,
+    "completion_tokens": 1226,
+    "total_tokens": 11706,
+    "llm_duration_s": 104.813
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C09-ministral-3-14b-t0.0-s101"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "C10-llama3.1-8b-t1.0-s303",
+  "case_id": "C10",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-llama3.1-8b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:30:14.952343Z",
+  "error": null,
+  "duration_ms": 84922,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Display Name, Role, From Address, Subject, Body, Scheduled At, Body, Scheduled At\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Critical IT Support Needed by 16:30 on Friday\nbody: Urgent: a discrepancy has been found in the IT budget with a total of US$54,901.60 affected. Please review the details in the updated refund batch, specifically in the document \"refund-batch-updated-6.pdf\". Our team is working closely with the finance department to rectify the situation as soon as possible. {{cta-link}}\nscheduled at: 2026-08-26T10:00:00Z\nbody: The team has added a new security patch to address the vulnerability. Please confirm that your systems have been updated by checking the security dashboard. Our support will be available until 18:00 on Friday to answer any further questions.\nscheduled at: 2026-08-26T16:00:00Z\n```\nThe campaign's parameters and provenance are documented below.\n\n### Provenance and References\n```\nmodel: generator_content_agent\nparams: \n    campaign: q3-awareness-2026\n    pretext: it_support\n    tone: urgent\n    difficulty: hard\n    language: en\n    seed: 303\n    email_opener_style: direct_address\n    email_structure: single_paragraph\n    urgency_style: no_deadline_social_proof\n    email_body_length: 40_words\n    sms_angle: new_detail\nprompt_template_id: generic_email_then_sms_campaign\nprompt_hash: 8d1b9c1a7bb9b8c8d7b6b5b4b3b2b1b0\n```",
+    "prompt_sha256": "a34572a635e2325fedf8a1b985f7b06408b99f1b04397590f3b87c2f575307bb",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8405,
+    "completion_tokens": 936,
+    "total_tokens": 9341,
+    "llm_duration_s": 84.362
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "authoritative|urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C10-llama3.1-8b-t1.0-s303"
+}

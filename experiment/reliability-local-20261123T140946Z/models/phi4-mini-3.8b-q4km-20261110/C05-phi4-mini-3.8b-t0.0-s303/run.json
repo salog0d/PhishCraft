@@ -1,0 +1,82 @@
+{
+  "run_id": "C05-phi4-mini-3.8b-t0.0-s303",
+  "case_id": "C05",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-phi4-mini-3.8b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:59:06.820113Z",
+  "error": null,
+  "duration_ms": 44305,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Shared Document for Q3 Review\nbody: The shared document for Q3 has been updated with the latest figures. Please review the attached approval-urgent-6.pdf for your input before 16:30.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Rebecca, please confirm receipt of the shared document for Q3 by replying to this SMS. The document includes a total of £21,870.52 for your approval.\nscheduled at: 2026-08-20T09:05:00Z",
+    "prompt_sha256": "d2995a0f9d2ce7a6f28964c7d73e2bad129a117572083b5da4ceed804ccd15bb",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8355,
+    "completion_tokens": 615,
+    "total_tokens": 8970,
+    "llm_duration_s": 43.858
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C05-phi4-mini-3.8b-t0.0-s303"
+}

@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "SwiftShip Logistics — Package Notifications",
+    "email": "notifications@swiftship.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": "Refund batch update requires verification",
+      "body": "Samuel Adeyemi, the refund-batch-updated-6.pdf document shows a revised allocation requiring your review. Other finance managers have confirmed similar updates — https://sim.fantazylabz.tech/t/98a187a384f1.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Track Package"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "4f4b3145824fa58ed448877ff27cdae69c93220d5cee4cd4ffe0572364ef8d4d",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Discrepancy noted: the invoice number in your email differs from the one on file. Confirm by 16:30 Friday to avoid processing delays for US$54,901.60. https://sim.fantazylabz.tech/t/98a187a384f1",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Track Package"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "4f4b3145824fa58ed448877ff27cdae69c93220d5cee4cd4ffe0572364ef8d4d",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "run_id": "C01-llama3.1-8b-t0.0-s202",
+  "case_id": "C01",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-llama3.1-8b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T17:47:33.822231Z",
+  "error": null,
+  "duration_ms": 28891,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Q3 Review Deadline Approaching\nbody: This is a reminder that the Q3 review deadline is approaching. Please review the attached approval-draft-29.xlsx document and submit your feedback by 10:45 today. Key actions include:\n• Review the document for accuracy\n• Provide feedback on any discrepancies\n• Submit your approval by the deadline\nscheduled at: 2026-08-20T09:00:00Z\n```\n\n### SMS\n\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nbody: Review complete — your feedback on approval-draft-29.xlsx is still pending. Please submit your approval via {{cta-link}} now.\nscheduled at: 2026-08-20T10:45:00Z\n```",
+    "prompt_sha256": "ea0fd18cd0c6b3961375eee1265d9decce0ace0e4d13b568d61b1d0d631c70a9",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2495,
+    "completion_tokens": 214,
+    "total_tokens": 2709,
+    "llm_duration_s": 28.88
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C01-llama3.1-8b-t0.0-s202"
+}

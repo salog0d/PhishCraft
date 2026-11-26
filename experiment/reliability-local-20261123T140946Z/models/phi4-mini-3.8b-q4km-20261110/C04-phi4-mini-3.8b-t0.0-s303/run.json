@@ -1,0 +1,85 @@
+{
+  "run_id": "C04-phi4-mini-3.8b-t0.0-s303",
+  "case_id": "C04",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-phi4-mini-3.8b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:55:09.846165Z",
+  "error": null,
+  "duration_ms": 34179,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset link for Natalia Popov\nbody: Natalia, please reset your password using the link below. The process is now complete. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Natalia, please reset your password using the link below. The process is now complete. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\n\ndisplay name: Natalia Popov\nrole: IT Manager\nfrom address: natalia.popov@fantazylabz.tech\nbody: Received the password reset link. Will complete the process.\nscheduled at: 2026-08-20T09:05:00Z",
+    "prompt_sha256": "8d6088c274da848d61cd26c66b7902e08f3627338a5626560711d2b3a429b357",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8355,
+    "completion_tokens": 622,
+    "total_tokens": 8977,
+    "llm_duration_s": 33.622
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C04-phi4-mini-3.8b-t0.0-s303"
+}

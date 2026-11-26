@@ -1,0 +1,82 @@
+{
+  "run_id": "C09-phi4-mini-3.8b-t0.7-s505",
+  "case_id": "C09",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-phi4-mini-3.8b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:03:38.459552Z",
+  "error": null,
+  "duration_ms": 45307,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent: Review Required for Shared Document\nbody: Please review the attached shared document for the Q3 draft, specifically quarterly-report-draft-38.csv, which contains an outstanding amount of €9,128.52. You must confirm your approval by 18:45 this week.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Confirm your review of the shared document by using the link below.\nscheduled at: 2026-08-20T09:05:00Z\n```\n\n```\nbody: Reminder: Samuel, please confirm your review of the quarterly report draft (€9,128.52) attached to your account by 18:45 today. Your prompt action is required.\nscheduled at: 2026-08-20T10:30:00Z\n```",
+    "prompt_sha256": "7ac9b2a874ef78ac52bc60dbadda52e11bb92cef15a11aef0a85aff53282ae91",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8407,
+    "completion_tokens": 734,
+    "total_tokens": 9141,
+    "llm_duration_s": 44.622
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "authoritative|urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C09-phi4-mini-3.8b-t0.7-s505"
+}

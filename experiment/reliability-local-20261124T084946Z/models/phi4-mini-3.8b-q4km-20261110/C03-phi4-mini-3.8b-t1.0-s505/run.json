@@ -1,0 +1,81 @@
+{
+  "run_id": "C03-phi4-mini-3.8b-t1.0-s505",
+  "case_id": "C03",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-phi4-mini-3.8b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:06:08.211359Z",
+  "error": null,
+  "duration_ms": 4857,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: Meridian Bank — Security Alerts\nrole: (not specified)\nfrom address: alerts@meridianbank.example\nsubject: Account suspended: Urgent action required\nbody: Your Meridian Bank account has been suspended due to suspected fraudulent activity. Please review the attached file (profile-urgent-23.xlsx) and take immediate action to secure your account. This issue must be addressed before the suspension is lifted. Failure to do so could result in permanent closure of your account. Please confirm your action plan by {{cta-link}}.\nscheduled at: 2026-08-20T09:00:00Z\nbody: As a follow-up, please ensure that you have reviewed the attached document (profile-urgent-23.xlsx) and taken the necessary steps to secure your account by 18:45 today. If you have already taken action, please confirm by replying to this SMS. If you have not yet done so, please take immediate action to review and secure your account before the deadline.\nscheduled at: 2026-08-20T19:00:00Z",
+    "prompt_sha256": "6d2a0e9421110dd067902090dc84d93c9a2f93c6aff0ece7ca4790a5aa09b627",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2491,
+    "completion_tokens": 220,
+    "total_tokens": 2711,
+    "llm_duration_s": 4.844
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C03-phi4-mini-3.8b-t1.0-s505"
+}

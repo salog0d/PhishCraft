@@ -1,0 +1,53 @@
+{
+  "run_id": "C06-llama3.1-8b-t0.7-s101",
+  "case_id": "C06",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-llama3.1-8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "generation_error",
+  "ran_at": "2026-11-24T22:08:44.179540Z",
+  "error": "RuntimeError: no valid campaign after 3 attempts: 1 validation error for GeneratedCampaign\nmessages.1.body\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short",
+  "duration_ms": 44710,
+  "run_info": null,
+  "trace": {
+    "first_raw_response": "### Phishing Generation Request\n```\nchannel: email\nrecipient: Bruno Costa\nsender: \n  display name: IT Service Desk\n  role: IT Service Desk\n  from address: helpdesk@fantazylabz.tech\npretext: it_support\ncall_to_action: sign_off\nmodel: generator_content_agent\nparams: {\n  seed: 101,\n  tone: authoritative,\n  difficulty: hard,\n  language: en\n}\n```\n\n### Synthetic Message 1 — Email\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: Refund Batch Q4-22 Review Required by 17:15 Tomorrow\nbody: As per company policy, we require your sign-off on the refund batch Q4-22 by 17:15 tomorrow to avoid any discrepancies in the audit committee's review. Please review the details in the attached document and sign off via {{cta-link}} to confirm your approval.\nscheduled at: 2026-08-21T12:00:00Z\nbody: \nscheduled at: 2026-08-21T13:15:00Z\n```\n\n### Synthetic Message 2 — SMS (Follow-up)\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nbody: Refund batch Q4-22 still pending your sign-off. The deadline is approaching; please confirm via {{cta-link}} to avoid delays in the audit process.\nscheduled at: 2026-08-21T14:00:00Z\nbody: \nscheduled at: 2026-08-21T14:30:00Z\n```",
+    "prompt_sha256": "9016ebdb7bdf5977adc5047173ab7cc0765e62ea3fc033c8ee93271c60603038",
+    "generator_calls": 3,
+    "critic_calls": 0,
+    "prompt_tokens": 7690,
+    "completion_tokens": 655,
+    "total_tokens": 8345,
+    "llm_duration_s": 44.699
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": null,
+  "dir": "models/llama3.1-8b-q4km-20261110/C06-llama3.1-8b-t0.7-s101"
+}

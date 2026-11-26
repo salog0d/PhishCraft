@@ -38,35 +38,40 @@ def _texts(campaign: GeneratedCampaign) -> list[str]:
     return texts
 
 
-def _argmax(scores: dict[str, int]) -> str | None:
-    """The argmax label; None when there is no signal or an ambiguous tie."""
+def _winners(scores: dict[str, int]) -> list[str]:
+    """Labels tied for the top non-zero score.
+
+    Empty list means *no signal* (no term from any class hit) — distinct from a
+    tie, where two or more classes share the top count. The old ``_argmax``
+    collapsed both into ``None``; separating them lets the audit report genuine
+    no-signal (``unverifiable``) apart from ambiguous-signal (``ambiguous``).
+    """
     if not scores:
-        return None
+        return []
     best = max(scores.values())
     if best == 0:
-        return None
-    winners = [label for label, score in scores.items() if score == best]
-    return winners[0] if len(winners) == 1 else None
+        return []
+    return [label for label, score in scores.items() if score == best]
 
 
-def predict_pretext(campaign: GeneratedCampaign) -> str | None:
+def predict_pretext(campaign: GeneratedCampaign) -> list[str]:
     scores: dict[str, int] = {}
     for pretext, terms in PRETEXT_TERMS.items():
         total = 0
         for text in _texts(campaign):
             total += sum(term_hits(text, terms).values())
         scores[pretext] = total
-    return _argmax(scores)
+    return _winners(scores)
 
 
-def predict_tone(campaign: GeneratedCampaign) -> str | None:
+def predict_tone(campaign: GeneratedCampaign) -> list[str]:
     scores: dict[str, int] = {}
     for tone, terms in TONE_MARKERS.items():
         total = 0
         for text in _texts(campaign):
             total += sum(term_hits(text, terms).values())
         scores[tone] = total
-    return _argmax(scores)
+    return _winners(scores)
 
 
 def predict_difficulty(campaign: GeneratedCampaign) -> str | None:
@@ -98,17 +103,27 @@ def audit_labels(
     if not spec:
         return LabelAudit(available=False)
     spec_labels = {key: spec.get(key) for key in LABEL_KEYS}
-    predicted = {
+    # pretext/tone yield a winners list ([] = no signal, >1 = tie); difficulty
+    # is a banded sum that always commits to one label.
+    winners = {
         "pretext": predict_pretext(campaign),
         "tone": predict_tone(campaign),
-        "difficulty": predict_difficulty(campaign),
+        "difficulty": [d] if (d := predict_difficulty(campaign)) else [],
     }
     statuses: dict[str, str] = {}
+    predicted_labels: dict[str, str] = {}
     mismatches: list[str] = []
     for key in LABEL_KEYS:
-        if predicted[key] is None:
-            statuses[key] = "unverifiable"
-        elif predicted[key] == spec_labels.get(key):
+        w = winners[key]
+        if not w:
+            statuses[key] = "unverifiable"          # genuine no signal
+            continue
+        # achieved label: the sole winner, or "a|b" for a tie — reported as-is
+        # so the achieved distribution shows the ambiguity instead of hiding it.
+        predicted_labels[key] = w[0] if len(w) == 1 else "|".join(sorted(w))
+        if len(w) > 1:
+            statuses[key] = "ambiguous"             # tie: labeler could not commit
+        elif w[0] == spec_labels.get(key):
             statuses[key] = "ok"
         else:
             statuses[key] = "mismatch"
@@ -116,7 +131,7 @@ def audit_labels(
     return LabelAudit(
         available=True,
         spec_labels={k: v for k, v in spec_labels.items() if v is not None},
-        predicted_labels={k: v for k, v in predicted.items() if v is not None},
+        predicted_labels=predicted_labels,
         statuses=statuses,
         mismatches=mismatches,
     )

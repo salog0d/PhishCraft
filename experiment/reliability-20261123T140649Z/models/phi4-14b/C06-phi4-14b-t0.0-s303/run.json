@@ -1,0 +1,83 @@
+{
+  "run_id": "C06-phi4-14b-t0.0-s303",
+  "case_id": "C06",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-phi4-14b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:22:48.389075Z",
+  "error": null,
+  "duration_ms": 97594,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Immediate action required for updated refund batch\nbody: IT Service Desk requires your review of the updated refund-batch-updated-6.pdf, reflecting a total of US$54,901.60. This action is crucial for compliance with company policy. Please proceed via {{cta-link}}.\nscheduled at: 2026-08-25T14:00:00Z\nbody: Reminder: Updated refund batch requires your attention. New compliance checks added since the email. Confirm via {{cta-link}} by 16:30 Friday.\nscheduled at: 2026-08-25T15:30:00Z\n```\n\n**Provenance:**\n- model: GPT-4\n- params: {\"seed\": 303}\n- prompt_template_id: q3-awareness-2026\n- prompt_hash: 5f4dcc3b5aa765d61d8327deb882cf99\n- references: []\n```",
+    "prompt_sha256": "af40611ffbbd3a15a0b02fe6f3e90a62998420a8efdf290ef1c5619413f3fc02",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8304,
+    "completion_tokens": 1205,
+    "total_tokens": 9509,
+    "llm_duration_s": 96.498
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C06-phi4-14b-t0.0-s303"
+}

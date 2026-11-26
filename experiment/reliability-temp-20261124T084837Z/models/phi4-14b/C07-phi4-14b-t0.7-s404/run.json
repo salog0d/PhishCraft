@@ -1,0 +1,80 @@
+{
+  "run_id": "C07-phi4-14b-t0.7-s404",
+  "case_id": "C07",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 404,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-phi4-14b-t0.7-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:31:20.601547Z",
+  "error": null,
+  "duration_ms": 19395,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Compliance Required: Reconcile FY26-6.csv by 16:00\nbody: Rebecca, your attention is needed for the reconciliation-FY26-6.csv file. Please ensure the $53,107.12 is accurately reconciled by 16:00 this week. This action is mandatory as per our financial policy. Confirm completion via {{cta-link}}.\nscheduled at: 2026-08-22T13:00:00Z\nbody: Reminder: The deadline for reconciling FY26-6.csv is this afternoon. Please verify the $53,107.12 entry and complete the task. Use {{cta-link}} to confirm.\nscheduled at: 2026-08-22T15:30:00Z\n```\n\n**Provenance:**\n- model: gpt-4\n- params: {\"temperature\": 0.7, \"max_tokens\": 150, \"seed\": 404}\n- prompt_template_id: q3-awareness-2026\n- prompt_hash: 3f8e6c1b9d2c3e4f5a6b7c8d9e0f1a2b3c4d5e6f7g8h9i0j1k2l3m4n5o6p7q8r9s0\n- references: []\n```",
+    "prompt_sha256": "6d9cfc0404ff08183182a6a1273f2c79831cfc84fdad06117364d29862f552a2",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2505,
+    "completion_tokens": 313,
+    "total_tokens": 2818,
+    "llm_duration_s": 19.382
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C07-phi4-14b-t0.7-s404"
+}

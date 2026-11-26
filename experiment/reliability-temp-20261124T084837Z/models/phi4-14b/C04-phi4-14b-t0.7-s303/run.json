@@ -1,0 +1,81 @@
+{
+  "run_id": "C04-phi4-14b-t0.7-s303",
+  "case_id": "C04",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-phi4-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:55:07.371095Z",
+  "error": null,
+  "duration_ms": 93647,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset required for recent activity\nbody: Natalia, we've noticed unusual login attempts to your account. For your security, please reset your password using the link below. Refer to login-final-31.csv for details.\nscheduled at: 2026-08-20T14:00:00Z\nbody: We've logged another login attempt since your email. Reset your password by 16:30 to secure your account.\nscheduled at: 2026-08-20T15:30:00Z\n```",
+    "prompt_sha256": "8d6088c274da848d61cd26c66b7902e08f3627338a5626560711d2b3a429b357",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5433,
+    "completion_tokens": 754,
+    "total_tokens": 6187,
+    "llm_duration_s": 93.304
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C04-phi4-14b-t0.7-s303"
+}

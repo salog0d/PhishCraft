@@ -1,0 +1,82 @@
+{
+  "run_id": "C05-llama3.1-8b-t1.0-s404",
+  "case_id": "C05",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-llama3.1-8b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:00:16.246749Z",
+  "error": null,
+  "duration_ms": 77528,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### 8-line response\n\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Upcoming board pack update\nbody: Hi Rebecca, I wanted to bring to your attention that the latest draft of the board pack, including board-pack-draft-6.csv, is now available for review. Please make sure to review it by 16:00 this week so we can finalize the package for the audit committee meeting.\nscheduled at: 2026-08-20T10:00:00Z\nbody: Nudge: I just reviewed board-pack-draft-6.csv and realized that we're still short US$53,107.12 for the Q3 projections. Can you please ensure you review the updated package to address this discrepancy via {{cta-link}}?\nscheduled at: 2026-08-20T11:00:00Z\n```",
+    "prompt_sha256": "7b5b7d27f876e6b90f06e9b97a507ac954547942fcccf37d9325c545fb9f5260",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8464,
+    "completion_tokens": 849,
+    "total_tokens": 9313,
+    "llm_duration_s": 76.941
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C05-llama3.1-8b-t1.0-s404"
+}
