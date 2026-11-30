@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Meridian Bank — Security Alerts",
+    "email": "alerts@meridianbank.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "bruno.costa@fantazylabz.tech",
+    "full_name": "Bruno Costa",
+    "role": "IT Support Specialist",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": "Account suspension in 24 hours",
+      "body": "Account suspension in 24 hours due to suspicious activity detected on your profile. Review profile-urgent-23.xlsx for details. Immediately act on this alert and update your profile to avoid suspension. https://sim.fantazylabz.tech/t/0c4ae598f811",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/0c4ae598f811",
+        "button_label": "Reactivate Account"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 505
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "8900ce122521ae10d4d81beb43a720bf2d164b4828e9c4b9197c26adf4a47159",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Deadline reminder: 18:45 today. You still need to review and update your profile. Use the link below to take action now. https://sim.fantazylabz.tech/t/0c4ae598f811",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/0c4ae598f811",
+        "button_label": "Reactivate Account"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 505
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "8900ce122521ae10d4d81beb43a720bf2d164b4828e9c4b9197c26adf4a47159",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "run_id": "C07-phi4-14b-t0.0-s303",
+  "case_id": "C07",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-phi4-14b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:30:21.323905Z",
+  "error": null,
+  "duration_ms": 126015,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Action Required: Updated Refund Batch\nbody: Rebecca, per company policy, you must review the updated refund batch, refund-batch-updated-6.pdf, totaling US$54,901.60. This is crucial for compliance. Please use {{cta-link}}.\nscheduled at: 2026-08-25T09:00:00Z\nbody: Reminder: Review the updated refund batch by 16:30 Friday to ensure compliance. Use {{cta-link}}.\nscheduled at: 2026-08-25T11:00:00Z\n```",
+    "prompt_sha256": "730462e291a286ea78c9abb956d3550075326ebe87b1940bd07429ff14d8d839",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8328,
+    "completion_tokens": 1821,
+    "total_tokens": 10149,
+    "llm_duration_s": 125.144
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C07-phi4-14b-t0.0-s303"
+}

@@ -1,0 +1,85 @@
+{
+  "run_id": "C07-llama3.1-8b-t0.7-s303",
+  "case_id": "C07",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-llama3.1-8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:27:54.019748Z",
+  "error": null,
+  "duration_ms": 94894,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Message 1 — email, pretext: hr_notice, tone: authoritative, difficulty: medium\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Refund batch updated for Q3\nbody: As per company policy, we are required to notify all staff members of updates to the refund batch for Q3. This update includes the refund of $54,901.60 to your account. Please refer to the attached document, refund-batch-updated-6.pdf, for further details. On behalf of People Operations, failure to comply with the required review within the next two working days may result in delayed payment. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n### Message 2 — SMS, pretext: hr_notice, tone: authoritative, difficulty: medium\n```\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: \nbody: New deadline for review of refund: 16:30 by Friday. This is a reminder that you are required to acknowledge the update within the specified timeframe to avoid any delays. {{cta-link}}\nscheduled at: 2026-08-20T11:00:00Z\nbody: \nscheduled at: \n```\n\nProvenance:\n- model: transformer-lg\n- params: seed=303, prompt_template_id=hr_notice\n- prompt_template_id: hr_notice\n- prompt_hash: 0x7c1f2d37c5c0f9c0d4e3f2c1a9b8c7a6\n\nReferences: None",
+    "prompt_sha256": "730462e291a286ea78c9abb956d3550075326ebe87b1940bd07429ff14d8d839",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 11043,
+    "completion_tokens": 1232,
+    "total_tokens": 12275,
+    "llm_duration_s": 94.375
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C07-llama3.1-8b-t0.7-s303"
+}

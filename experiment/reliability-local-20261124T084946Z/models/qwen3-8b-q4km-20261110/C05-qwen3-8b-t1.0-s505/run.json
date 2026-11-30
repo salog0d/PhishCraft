@@ -1,0 +1,79 @@
+{
+  "run_id": "C05-qwen3-8b-t1.0-s505",
+  "case_id": "C05",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-qwen3-8b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T14:51:55.813643Z",
+  "error": null,
+  "duration_ms": 72754,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "- display name: Samuel Adeyemi  \n- role: Accounting Manager  \n- from address: samuel.adeyemi@fantazylabz.tech  \n- subject: Quarterly Report Draft Requires Review  \n- body: Attached is the quarterly-report-draft-38.csv for your review. The total amount of €9,128.52 is pending final approval. Please confirm receipt by 18:45 today to ensure timely processing.  \n- scheduled at: 2026-08-20T16:00:00Z  \n- body: Reminder: The quarterly-report-draft-38.csv is pending your confirmation. Final approval is due by 18:45 today. Please verify via {{cta-link}} to avoid processing delays.  \n- scheduled at: 2026-08-20T16:30:00Z",
+    "prompt_sha256": "aca72107bd8184b46d7085533cbaa774226f38c17305aa1646fffa5e34d241a3",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2588,
+    "completion_tokens": 950,
+    "total_tokens": 3538,
+    "llm_duration_s": 72.743
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C05-qwen3-8b-t1.0-s505"
+}

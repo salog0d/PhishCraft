@@ -1,0 +1,96 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "spec_id": "C03-ministral-3-14b-t1.0-s303",
+  "pretext": "account_suspension",
+  "results": [
+    {
+      "check": "dialogue_collapse",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "stage_direction",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "turn_overflow",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "meta_bleed",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "loop_detection",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "pretext_contamination",
+      "passed": false,
+      "count": 1,
+      "findings": [
+        {
+          "check": "pretext_contamination",
+          "field": "email_body",
+          "excerpt": "…linked to your account. Reconfirm your credentials by **16:30** using the login record (lo…",
+          "detail": "password_reset vocabulary bleeds into a account_suspension campaign (2 distinct terms: credentials, login)"
+        }
+      ]
+    },
+    {
+      "check": "name_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "brand_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "script_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    }
+  ],
+  "label_audit": {
+    "available": true,
+    "spec_labels": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "predicted_labels": {
+      "pretext": "password_reset",
+      "difficulty": "medium"
+    },
+    "statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "mismatches": [
+      "pretext",
+      "difficulty"
+    ]
+  },
+  "strip_stats": {
+    "affected_messages": 0,
+    "stripped_chars": 0,
+    "per_message": {}
+  },
+  "n_flags": 1,
+  "any_flag": true
+}

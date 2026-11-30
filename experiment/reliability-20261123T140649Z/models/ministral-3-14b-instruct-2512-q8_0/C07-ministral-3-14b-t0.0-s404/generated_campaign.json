@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "People Operations",
+    "email": "peopleops@fantazylabz.tech",
+    "role": "People Operations",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "People Operations",
+        "from_address": "peopleops@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Review required: reconciliation-FY26-6.csv",
+      "body": "Rebecca, the annual payroll reconciliation for FY26 (document: reconciliation-FY26-6.csv) requires your review by **16:00 this week** to align with the quarterly audit. A discrepancy of **US$53,107.12** was flagged in the system and must be validated via https://sim.fantazylabz.tech/t/5bb4b991d8e5 before the deadline.",
+      "call_to_action": {
+        "type": "open_attachment",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Open Notice"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "ministral-3:14b-instruct-2512-q8_0",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "39a829b12919b081d207d9ce1d954e08b9d4e0f2316aa3fe9c257a1e544afbe1",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "People Operations",
+        "from_address": "peopleops@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "The reconciliation discrepancy remains unresolved. Final validation is required by 16:00 today to avoid audit delays. Confirm via https://sim.fantazylabz.tech/t/5bb4b991d8e5 now.",
+      "call_to_action": {
+        "type": "open_attachment",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Open Notice"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "ministral-3:14b-instruct-2512-q8_0",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "39a829b12919b081d207d9ce1d954e08b9d4e0f2316aa3fe9c257a1e544afbe1",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

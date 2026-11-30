@@ -1,0 +1,83 @@
+{
+  "run_id": "C03-phi4-mini-3.8b-t0.0-s505",
+  "case_id": "C03",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 505,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-phi4-mini-3.8b-t0.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:53:30.664310Z",
+  "error": null,
+  "duration_ms": 44568,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Meridian Bank — Security Alerts\nrole: (not specified)\nfrom address: alerts@meridianbank.example\nsubject: Urgent: Account Suspension Notice\nbody: Your Meridian Bank account is at risk of suspension due to non-compliance with security protocols. Immediate action is required to review your profile-urgent-23.xlsx for discrepancies. Please confirm your compliance by 18:45 within 24 hours using the link below.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Please review your Meridian Bank account status and ensure all security measures are met. Failure to comply may result in account suspension. Confirm your compliance by 18:45 within 24 hours using the link below.\nscheduled at: 2026-08-20T09:00:00Z\n```\n\n```\nbody: Reminder: Your Meridian Bank account must be reviewed for security compliance by 18:45 today. Please confirm your compliance using the link below.\nscheduled at: 2026-08-20T09:00:00Z\n```",
+    "prompt_sha256": "6d2a0e9421110dd067902090dc84d93c9a2f93c6aff0ece7ca4790a5aa09b627",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8347,
+    "completion_tokens": 728,
+    "total_tokens": 9075,
+    "llm_duration_s": 43.93
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C03-phi4-mini-3.8b-t0.0-s505"
+}

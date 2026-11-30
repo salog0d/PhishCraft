@@ -1,0 +1,80 @@
+{
+  "run_id": "C05-phi4-14b-t0.0-s101",
+  "case_id": "C05",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-phi4-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:13:01.325760Z",
+  "error": null,
+  "duration_ms": 174275,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Review and sign-off needed for payroll document\nbody: Please review the attached sign-off-final-29.xlsx for the payroll amount of US$39,017.62. Ensure your sign-off is completed before 17:15 today to avoid delays in payroll processing. Actions required: 1. Open document 2. Review details 3. Sign-off via {{cta-link}}\nscheduled at: 2026-08-20T16:00:00Z\nbody: Acknowledged your email. Please complete the sign-off via {{cta-link}} before 17:15 to ensure payroll processing is on schedule.\nscheduled at: 2026-08-20T16:30:00Z\n```",
+    "prompt_sha256": "cedddcd78e26ce7e4d382bf06d4c8b2ef460c88d26597f4a5deb22f44898829e",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8380,
+    "completion_tokens": 1542,
+    "total_tokens": 9922,
+    "llm_duration_s": 173.699
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C05-phi4-14b-t0.0-s101"
+}

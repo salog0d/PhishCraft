@@ -1,0 +1,82 @@
+{
+  "run_id": "C10-phi4-mini-3.8b-t0.7-s303",
+  "case_id": "C10",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-phi4-mini-3.8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:12:55.183612Z",
+  "error": null,
+  "duration_ms": 56541,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: IT Support Required Before Deadline\nbody: Natalia, please review the IT support ticket escalated at 14:30 — we've identified a critical issue that requires immediate attention. The SSO access drops in 25 minutes unless revalidated via the link below. Act before the window closes. {{cta-link}}\nscheduled at: 2026-08-20T14:40:00Z\nbody: Natalia, please confirm the IT support ticket resolution by 16:30 by Friday to avoid any disruptions. We need your sign-off on the IT support ticket escalated at 14:30 — the summary is behind the button and the window closes at 09:00 tomorrow. I need this back before the audit committee convenes — no delegation on this one, {{cta-link}}\nscheduled at: 2026-08-20T14:52:00Z\n\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nbody: Natalia, urgent: IT Support Required Before Deadline. Please review the IT support ticket escalated at 14:30 — we've identified a critical issue that requires immediate attention. The SSO access drops in 25 minutes unless revalidated via the link below. Act before the window closes. {{cta-link}}\nscheduled at: 2026-08-20T14:52:00Z\nbody: Natalia, please confirm the IT support ticket resolution by 16:30 by Friday to avoid any disruptions. We need your sign-off on the IT support ticket escalated at 14:30 — the summary is behind the button and the window closes at 09:00 tomorrow. I need this back before the audit committee convenes — no delegation on this one, {{cta-link}}\nscheduled at: 2026-08-20T14:52:00Z",
+    "prompt_sha256": "a34572a635e2325fedf8a1b985f7b06408b99f1b04397590f3b87c2f575307bb",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8452,
+    "completion_tokens": 937,
+    "total_tokens": 9389,
+    "llm_duration_s": 55.855
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C10-phi4-mini-3.8b-t0.7-s303"
+}

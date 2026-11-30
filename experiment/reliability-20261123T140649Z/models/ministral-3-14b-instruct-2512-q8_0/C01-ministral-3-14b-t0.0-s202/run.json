@@ -1,0 +1,82 @@
+{
+  "run_id": "C01-ministral-3-14b-t0.0-s202",
+  "case_id": "C01",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-ministral-3-14b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T20:00:22.659374Z",
+  "error": null,
+  "duration_ms": 63235,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "- display name: Samuel Adeyemi\n- role: Accounting Manager\n- from address: samuel.adeyemi@fantazylabz.tech\n- subject: Urgent: Approval-draft-29.xlsx pending final sign-off\n- body: Follow-up on yesterday’s draft — approval-draft-29.xlsx requires your sign-off by **10:45 today** to avoid delay in the Q3 close. Confirm via {{cta-link}} immediately.\n- scheduled at: 2026-11-23T08:30:00Z\n- body: Draft still pending — your confirmation is the last step before submission. Use {{cta-link}} now to avoid hold-up.\n- scheduled at: 2026-11-23T09:15:00Z",
+    "prompt_sha256": "ea0fd18cd0c6b3961375eee1265d9decce0ace0e4d13b568d61b1d0d631c70a9",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 6829,
+    "completion_tokens": 811,
+    "total_tokens": 7640,
+    "llm_duration_s": 62.659
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C01-ministral-3-14b-t0.0-s202"
+}

@@ -1,0 +1,84 @@
+{
+  "run_id": "C04-llama3.1-8b-t0.7-s202",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:37:53.132450Z",
+  "error": null,
+  "duration_ms": 77968,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### User:\nCampaign q3-awareness-2026, pretext=password_reset, tone=neutral, difficulty=medium, language=en.\nRecipient: Natalia Popov (IT Manager, IT).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/4c5a6d168433. Never write a URL or tracking token into your output — where the link should appear, write exactly the placeholder {{cta-link}}.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n\nVariation axes for THIS campaign (derived from seed 202):\n- email opener style: reference to prior thread\n- email structure: bulleted action list\n- urgency style: deadline implied\n- email body ≤ 40 words\n- SMS angle: channel-switch acknowledgement\n- a concrete deadline to name: 10:45 today\n- a concrete document name to cite: security-final-29.xlsx\nNow write the first message, an email:\n- subject: [EMAIL_SUBJECT]\n- body: [EMAIL_BODY]\n- scheduled at (ISO-8601 UTC, e.g. 2026-08-20T09:00:00Z): [EMAIL_TIME]\nThen an SMS follow-up that ADVANCES the thread (new detail, shifted ask, or channel-switch acknowledgement — not a restatement), referencing the email and sent strictly after it:\n- body: [SMS_BODY]\n- scheduled at (ISO-8601 UTC): [SMS_TIME]\n\nHere is the response:\n\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset due today\nbody: We are resetting passwords today at 10:45. Please review our security guidelines and confirm your access in the link below: {{cta-link}}. We recommend you also review security-final-29.xlsx, which was sent earlier.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Just a heads up, we've sent the password reset link. Review your access and let us know if you have any questions. We'll be closing the reset window at 10:45.\nscheduled at: 2026-08-20T09:30:00Z",
+    "prompt_sha256": "d4c40c7d4dcaae6866f4f0d2ebecebf916ade0a856ef53ccf2a9d73d1bcad71d",
+    "generator_calls": 3,
+    "critic_calls": 1,
+    "prompt_tokens": 8035,
+    "completion_tokens": 973,
+    "total_tokens": 9008,
+    "llm_duration_s": 77.619
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t0.7-s202"
+}

@@ -1,0 +1,85 @@
+{
+  "run_id": "C08-llama3.1-8b-t0.7-s202",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:45:38.311582Z",
+  "error": null,
+  "duration_ms": 82378,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### User Request:\nCampaign q3-awareness-2026, pretext=package_delivery, tone=neutral, difficulty=medium, language=en.\nRecipient: Samuel Adeyemi (Accounting Manager, Finance).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/4c5a6d168433. Never write a URL or tracking token into your output — where the link should appear, write exactly the placeholder {{cta-link}}.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: SwiftShip Logistics — Package Notifications\n- role: (not specified)\n- from address: notifications@swiftship.example\n\nVariation axes for THIS campaign (derived from seed 202):\n- email opener style: reference to prior thread\n- email structure: bulleted action list\n- urgency style: deadline implied\n- email body ≤ 40 words\n- SMS angle: channel-switch acknowledgement\n- a concrete deadline to name: 10:45 today\n- a concrete amount to reference: £59,220.57\n- a concrete document name to cite: reconciliation-urgent-21.xlsx\n\n\n### Response — 8 lines:\n- display name: SwiftShip Logistics — Package Notifications\n- role: \n- from address: notifications@swiftship.example\n- subject: Delivery Alert for Reconciliation Document\n- body: Referring to your earlier request, we've prepared the reconciliation document 'reconciliation-urgent-21.xlsx' for review. Key actions: • Review the attached document • Verify the £59,220.57 payment • Confirm receipt by 10:45 today via {{cta-link}}\n- scheduled at: 2026-08-20T09:30:00Z\n- body: Acknowledging the channel switch, we've sent you the email with the reconciliation document for review. Use the link provided in the email to confirm receipt before 10:45 today.\n- scheduled at: 2026-08-20T09:40:00Z",
+    "prompt_sha256": "8a628865d0e16339e6ba11d12f420e69c22777dbe170d9e67f78b7e0c5cb2031",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8464,
+    "completion_tokens": 960,
+    "total_tokens": 9424,
+    "llm_duration_s": 81.614
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t0.7-s202"
+}

@@ -1,0 +1,81 @@
+{
+  "run_id": "C04-llama3.1-8b-t1.0-s101",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:42:21.178655Z",
+  "error": null,
+  "duration_ms": 29674,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Response 1 — email\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset initiated for IT access\nbody: A password reset has been initiated for your access to the IT network. The steps to complete the reset are: • Go to {{cta-link}} • Enter your new password and submit • Download and open access-final-14.pdf for further instructions. Please note that you must complete the reset by 17:15 immediately to maintain access.\nscheduled at: 2026-08-20T09:00:00Z\n```\n\n### Response 2 — SMS (advanced thread)\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset initiated for IT access\nbody: Channel switched — your password reset is now complete. No need to follow the email's steps anymore; you can access your account directly via {{cta-link}}.\nscheduled at: 2026-08-20T09:15:00Z\n```",
+    "prompt_sha256": "3444e483e78ce4b00b19ceb50d23029ecac8ba9080c0987b48b539eec4be990c",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2486,
+    "completion_tokens": 234,
+    "total_tokens": 2720,
+    "llm_duration_s": 29.661
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "authoritative|urgent",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t1.0-s101"
+}

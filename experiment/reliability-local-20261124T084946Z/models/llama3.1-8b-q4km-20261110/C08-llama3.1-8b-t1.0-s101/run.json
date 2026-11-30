@@ -1,0 +1,83 @@
+{
+  "run_id": "C08-llama3.1-8b-t1.0-s101",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:55:46.369380Z",
+  "error": null,
+  "duration_ms": 48763,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Response for the Campaign q3-awareness-2026\n\nThe impersonated persona has been copied byte-for-byte. The campaign's single landing URL and the variation axes have been considered.\n\n### Email 1\n\n```markdown\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nsubject: Delivery Schedule for Q4 Batch\nbody: A delivery batch has been assigned to your facility. Review the attached refund-batch-Q4-22.pdf for details. Action items include checking against the delivery schedule. This deadline implied, please ensure all items are verified and confirmed before 17:15 tomorrow. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n### SMS Follow-up\n\n```markdown\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nsubject: \nbody: Your facility's Q4 batch delivery has been processed. €64,830.88 has been allocated for your review. As a next step, verify the details in the delivery schedule and confirm via {{cta-link}}. \nscheduled at: 2026-08-20T16:15:00Z\nbody: \nscheduled at: \n```\n\n### Full Provenance\n\n*   `model`: `generator_content_agent`\n*   `params`: `seed=101`, `tone=neutral`, `difficulty=medium`, `language=en`, `campaign=q3-awareness-2026`\n*   `prompt_template_id`: `context-first`, `bulleted-action-list`, `deadline-implied`\n*   `prompt_hash`: `sha256-rendered-prompt`",
+    "prompt_sha256": "aa5d9321d2fa50c6cb8db4ec8859a8a7af59ec925328f15100589795eba0c7db",
+    "generator_calls": 2,
+    "critic_calls": 0,
+    "prompt_tokens": 5097,
+    "completion_tokens": 564,
+    "total_tokens": 5661,
+    "llm_duration_s": 48.744
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t1.0-s101"
+}

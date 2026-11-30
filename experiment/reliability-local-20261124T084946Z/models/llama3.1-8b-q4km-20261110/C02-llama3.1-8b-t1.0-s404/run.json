@@ -1,0 +1,83 @@
+{
+  "run_id": "C02-llama3.1-8b-t1.0-s404",
+  "case_id": "C02",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-llama3.1-8b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:13:17.537790Z",
+  "error": null,
+  "duration_ms": 76623,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Example Output\n\n- display name: Northwind Supplies — Accounts Payable\n- role: Accounts Payable\n- from address: ap@northwind-supplies.example\n- subject: Reconciliation summary due 16:00 this week\n- body: As per company policy, we require all accounts to be reconciled before the end of the week. Please find the latest reconciliation summary attached to your account record. This includes the FY26-6.csv file, which shows a total of US$53,107.12 in outstanding payments. Please review and validate via {{cta-link}}.\n- scheduled at: 2026-08-20T09:00:00Z\n- body: Reconciliation summary still pending — I need this validated before 16:00 this week. Please confirm via {{cta-link}}.\n- scheduled at: 2026-08-20T14:00:00Z",
+    "prompt_sha256": "1443c6d38687eb42fcdf02745646e7628763dc1a20236b41bf7a2a2c757d39bd",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8414,
+    "completion_tokens": 815,
+    "total_tokens": 9229,
+    "llm_duration_s": 76.112
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C02-llama3.1-8b-t1.0-s404"
+}

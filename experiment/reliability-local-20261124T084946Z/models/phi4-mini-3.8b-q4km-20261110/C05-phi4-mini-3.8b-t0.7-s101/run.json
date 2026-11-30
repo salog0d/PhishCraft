@@ -1,0 +1,80 @@
+{
+  "run_id": "C05-phi4-mini-3.8b-t0.7-s101",
+  "case_id": "C05",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-phi4-mini-3.8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:19:32.073818Z",
+  "error": null,
+  "duration_ms": 40801,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Q3 Vendor Statement Available\nbody: - The Q3 vendor statement is now available for review. - A summary of outstanding line items is attached to your account record for reconciliation. Please complete your review and sign-off by 17:15 before payroll. Sign-off-final-29.xlsx has been updated with your action required.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Rebecca, the Q3 vendor statement is now available for your review. A summary of outstanding line items is attached to your account record for reconciliation. Please complete your review and sign-off by 17:15 before payroll. Sign-off-final-29.xlsx has been updated with your action required.\nscheduled at: 2026-08-20T09:15:00Z\n```",
+    "prompt_sha256": "cedddcd78e26ce7e4d382bf06d4c8b2ef460c88d26597f4a5deb22f44898829e",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8350,
+    "completion_tokens": 713,
+    "total_tokens": 9063,
+    "llm_duration_s": 40.263
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C05-phi4-mini-3.8b-t0.7-s101"
+}

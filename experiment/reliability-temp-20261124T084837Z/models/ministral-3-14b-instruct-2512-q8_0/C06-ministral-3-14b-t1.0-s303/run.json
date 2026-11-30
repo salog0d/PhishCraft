@@ -1,0 +1,84 @@
+{
+  "run_id": "C06-ministral-3-14b-t1.0-s303",
+  "case_id": "C06",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-ministral-3-14b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T04:48:28.913528Z",
+  "error": null,
+  "duration_ms": 119644,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Bruno, refund processing review required\n- body: Bruno, per security protocols, the refund batch update document (refund-batch-updated-6.pdf) has been flagged for review due to a detected anomaly totaling US$54,901.60. Address this immediately—your access controls have been noted by 17 peers in similar roles—via {{cta-link}}.\n- scheduled at: 2026-11-27T11:30:00Z\n- body: The anomaly persists; audit logs show 5 failed access attempts tied to your account since 15:00. Confirm resolution via {{cta-link}} now or lockout occurs.\n- scheduled at: 2026-11-27T12:45:00Z",
+    "prompt_sha256": "af40611ffbbd3a15a0b02fe6f3e90a62998420a8efdf290ef1c5619413f3fc02",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10504,
+    "completion_tokens": 1482,
+    "total_tokens": 11986,
+    "llm_duration_s": 118.77
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C06-ministral-3-14b-t1.0-s303"
+}

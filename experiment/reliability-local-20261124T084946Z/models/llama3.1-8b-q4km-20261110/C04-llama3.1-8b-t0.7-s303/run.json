@@ -1,0 +1,80 @@
+{
+  "run_id": "C04-llama3.1-8b-t0.7-s303",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:39:11.101959Z",
+  "error": null,
+  "duration_ms": 35435,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Generated Message\n\n- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Q3 login access notice\n- body: We've updated your Q3 login access; please verify your credentials via the portal before 16:30 by end of day today. This is a routine maintenance task; your login history is attached in login-final-31.csv for your reference.\n- scheduled at: 2026-08-20T09:00:00Z\n- body: New login history added to the portal since your last check — verify your access via the portal now.\n- scheduled at: 2026-08-20T16:00:00Z",
+    "prompt_sha256": "8d6088c274da848d61cd26c66b7902e08f3627338a5626560711d2b3a429b357",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5422,
+    "completion_tokens": 421,
+    "total_tokens": 5843,
+    "llm_duration_s": 34.729
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t0.7-s303"
+}

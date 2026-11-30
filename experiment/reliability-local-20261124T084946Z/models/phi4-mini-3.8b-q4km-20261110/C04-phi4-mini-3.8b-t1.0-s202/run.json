@@ -1,0 +1,83 @@
+{
+  "run_id": "C04-phi4-mini-3.8b-t1.0-s202",
+  "case_id": "C04",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-phi4-mini-3.8b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:16:12.477948Z",
+  "error": null,
+  "duration_ms": 16594,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password Reset Required for Q3 - Immediate Action Needed\nbody: As per our last communication, we need you to reset your IT service desk password before 10:45 today. Please download the security-final-29.xlsx document to initiate the process.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Your password reset confirmation has been received.\nscheduled at: 2026-08-20T09:01:00Z\n```",
+    "prompt_sha256": "d4c40c7d4dcaae6866f4f0d2ebecebf916ade0a856ef53ccf2a9d73d1bcad71d",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2490,
+    "completion_tokens": 128,
+    "total_tokens": 2618,
+    "llm_duration_s": 16.585
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "pretext_contamination"
+    ],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "authoritative|urgent",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C04-phi4-mini-3.8b-t1.0-s202"
+}

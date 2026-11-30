@@ -1,0 +1,84 @@
+{
+  "run_id": "C10-ministral-3-14b-t1.0-s202",
+  "case_id": "C10",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-ministral-3-14b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T06:14:30.006085Z",
+  "error": null,
+  "duration_ms": 112941,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Security lockout escalation: account pending review\n- body: Following up on your recent ticket—security has flagged £59,220.57 in pending transactions on your manager account (reconciliation-urgent-21.xlsx). Unlock the account via {{cta-link}} by **10:45 today** or the block will persist.\n- scheduled at: 2026-11-25T09:00:00Z\n- body: Confirmed your ticket in our log—new flags added since the email. Access {{cta-link}} now or the block escalates to payroll review.\n- scheduled at: 2026-11-25T09:20:00Z",
+    "prompt_sha256": "caa45463522d2af6b10c921072df44c85985ac847515b18f0ccec9287b21a2d4",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10501,
+    "completion_tokens": 1405,
+    "total_tokens": 11906,
+    "llm_duration_s": 112.497
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C10-ministral-3-14b-t1.0-s202"
+}

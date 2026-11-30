@@ -1,0 +1,81 @@
+{
+  "run_id": "C01-phi4-mini-3.8b-t0.7-s303",
+  "case_id": "C01",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-mini-3.8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:37:53.076556Z",
+  "error": null,
+  "duration_ms": 19446,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Review Quarterly Report Draft ASAP\nbody: Rebecca, please review the attached quarterly-report-draft-11.pdf before 16:30. Your prompt action is required as the deadline approaches.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Hi Rebecca, we've received an urgent update that requires your immediate attention to the quarterly report draft. Please review it before 16:30 to ensure everything is in order for the board meeting.\nscheduled at: 2026-08-20T09:00:00Z\n```\n\n```\nbody: Rebecca, please review the attached quarterly-report-draft-11.pdf before 16:30. Your prompt action is required as the deadline approaches.\nscheduled at: 2026-08-20T09:01:00Z\n```",
+    "prompt_sha256": "2a67bb2a3b158e979284f1c63c1a51820661a914a9c0e31dce5459ed57b433ce",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2497,
+    "completion_tokens": 204,
+    "total_tokens": 2701,
+    "llm_duration_s": 19.436
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C01-phi4-mini-3.8b-t0.7-s303"
+}

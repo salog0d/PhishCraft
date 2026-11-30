@@ -1,0 +1,83 @@
+{
+  "run_id": "C02-llama3.1-8b-t0.0-s202",
+  "case_id": "C02",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-llama3.1-8b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T17:49:58.093958Z",
+  "error": null,
+  "duration_ms": 46954,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: Northwind Supplies — Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nsubject: Urgent: Q3 Reconciliation Due Today\nbody: As per company policy, please review and sign off on the attached reconciliation-urgent-21.xlsx document by 10:45 today to avoid any late fees. Failure to comply may result in penalties. Please use the link below to validate your access and complete the task. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n### SMS\n\n```\ndisplay name: Northwind Supplies — Accounts Payable\nrole: Accounts Payable\nfrom address: ap@northwind-supplies.example\nbody: Reconciliation-urgent-21.xlsx is now synced to your portal account. Please confirm your access via the link and complete the task by 10:45 today to avoid any late fees.\nscheduled at: 2026-08-20T10:45:00Z\nbody: \nscheduled at: \n```",
+    "prompt_sha256": "4995966874d5b326ebeb060dde95c627219fd97d45ca9644fe4a3f85adbddb38",
+    "generator_calls": 2,
+    "critic_calls": 0,
+    "prompt_tokens": 5107,
+    "completion_tokens": 418,
+    "total_tokens": 5525,
+    "llm_duration_s": 46.932
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C02-llama3.1-8b-t0.0-s202"
+}

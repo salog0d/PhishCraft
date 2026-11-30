@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "IT Service Desk",
+    "email": "helpdesk@fantazylabz.tech",
+    "role": "IT Service Desk",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "natalia.popov@fantazylabz.tech",
+    "full_name": "Natalia Popov",
+    "role": "IT Manager",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "IT Service Desk",
+        "from_address": "helpdesk@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Reminder: Upcoming Password Reset",
+      "body": "Natalia, please review the updated credentials for your IT account. The new login details are available for download. Kindly ensure to secure your account before the end of the business day. You can download the updated credentials at the following link: https://sim.fantazylabz.tech/t/5bb4b991d8e5. It's important to have these details for your upcoming IT-related tasks. Thank you for your attention to this matter.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Reset Password"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4-mini:3.8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "f2aeee57310bbaac3df89ed76883866b253be5e9088da0562a303b46a69dee4a",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "IT Service Desk",
+        "from_address": "helpdesk@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Hi Natalia, I've noticed you've logged in successfully after our last session. As we approach the scheduled password reset for your IT account, could you please confirm that you've received and will download the new credentials for your account? Here's the link for your convenience: https://sim.fantazylabz.tech/t/5bb4b991d8e5. Let me know if you need any assistance.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Reset Password"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4-mini:3.8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "f2aeee57310bbaac3df89ed76883866b253be5e9088da0562a303b46a69dee4a",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

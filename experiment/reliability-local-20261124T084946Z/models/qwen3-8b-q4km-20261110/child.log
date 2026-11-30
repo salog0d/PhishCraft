@@ -1,0 +1,192 @@
+[child] model=qwen3:8b-q4km-20261110 adk_model=ollama/qwen3:8b-q4km-20261110 runs=150 (skipped 0 ok)
+[C01-qwen3-8b-t0.0-s101] timeout calls=2+2 tok=9043 600.0s (eta 1490m)
+[C01-qwen3-8b-t0.0-s202] ok calls=3+2 tok=14104 407.7s (eta 1243m)
+[C01-qwen3-8b-t0.0-s303] ok calls=3+2 tok=12340 355.0s (eta 1113m)
+[C01-qwen3-8b-t0.0-s404] ok calls=2+1 tok=9990 286.9s (eta 1003m)
+[C01-qwen3-8b-t0.0-s505] ok calls=1+0 tok=3519 86.4s (eta 839m)
+03:20:36 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-qwen3-8b-t0.7-s101] ok calls=3+2 tok=13344 398.1s (eta 854m)
+[C01-qwen3-8b-t0.7-s202] ok calls=1+0 tok=3861 122.1s (eta 768m)
+03:29:13 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C01-qwen3-8b-t0.7-s303] ok calls=3+2 tok=13858 404.6s (eta 787m)
+[C01-qwen3-8b-t0.7-s404] ok calls=2+1 tok=8047 243.9s (eta 758m)
+[C01-qwen3-8b-t0.7-s505] ok calls=2+1 tok=8541 262.9s (eta 739m)
+[C01-qwen3-8b-t1.0-s101] ok calls=3+2 tok=12946 350.0s (eta 741m)
+[C01-qwen3-8b-t1.0-s202] ok calls=3+2 tok=12678 351.5s (eta 742m)
+[C01-qwen3-8b-t1.0-s303] ok calls=3+2 tok=12811 368.6s (eta 744m)
+[C01-qwen3-8b-t1.0-s404] ok calls=3+2 tok=13678 377.8s (eta 747m)
+[C01-qwen3-8b-t1.0-s505] ok calls=1+0 tok=3504 84.1s (eta 705m)
+04:09:19 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-qwen3-8b-t0.0-s101] ok calls=3+2 tok=11423 306.8s (eta 699m)
+[C02-qwen3-8b-t0.0-s202] ok calls=1+0 tok=3704 61.8s (eta 661m)
+04:16:01 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-qwen3-8b-t0.0-s303] ok calls=3+2 tok=12236 398.4s (eta 668m)
+[C02-qwen3-8b-t0.0-s404] ok calls=3+2 tok=13561 374.1s (eta 671m)
+[C02-qwen3-8b-t0.0-s505] ok calls=2+1 tok=9970 264.4s (eta 661m)
+[C02-qwen3-8b-t0.7-s101] ok calls=2+1 tok=7992 229.8s (eta 649m)
+[C02-qwen3-8b-t0.7-s202] ok calls=1+0 tok=3327 92.1s (eta 623m)
+04:38:05 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-qwen3-8b-t0.7-s303] ok calls=3+2 tok=12238 363.6s (eta 625m)
+[C02-qwen3-8b-t0.7-s404] ok calls=3+2 tok=15051 486.1s (eta 637m)
+[C02-qwen3-8b-t0.7-s505] ok calls=3+2 tok=13629 395.0s (eta 639m)
+[C02-qwen3-8b-t1.0-s101] ok calls=3+2 tok=14795 405.5s (eta 642m)
+[C02-qwen3-8b-t1.0-s202] ok calls=3+2 tok=13374 492.4s (eta 651m)
+[C02-qwen3-8b-t1.0-s303] ok calls=3+2 tok=12109 385.3s (eta 650m)
+[C02-qwen3-8b-t1.0-s404] ok calls=1+0 tok=3385 51.5s (eta 626m)
+05:21:36 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C02-qwen3-8b-t1.0-s505] ok calls=2+1 tok=8096 202.2s (eta 614m)
+[C03-qwen3-8b-t0.0-s101] ok calls=2+1 tok=8306 224.7s (eta 604m)
+[C03-qwen3-8b-t0.0-s202] ok calls=3+2 tok=11678 320.8s (eta 599m)
+[C03-qwen3-8b-t0.0-s303] ok calls=1+0 tok=3244 84.6s (eta 581m)
+05:34:59 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-qwen3-8b-t0.0-s404] ok calls=3+2 tok=12100 440.1s (eta 584m)
+[C03-qwen3-8b-t0.0-s505] ok calls=1+0 tok=3375 53.9s (eta 566m)
+05:43:44 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-qwen3-8b-t0.7-s101] ok calls=3+2 tok=12585 385.9s (eta 566m)
+[C03-qwen3-8b-t0.7-s202] ok calls=3+2 tok=13043 441.2s (eta 568m)
+[C03-qwen3-8b-t0.7-s303] ok calls=2+1 tok=7873 232.2s (eta 560m)
+[C03-qwen3-8b-t0.7-s404] ok calls=3+2 tok=14818 429.7s (eta 561m)
+[C03-qwen3-8b-t0.7-s505] ok calls=1+0 tok=3360 55.6s (eta 544m)
+06:09:18 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-qwen3-8b-t1.0-s101] ok calls=2+1 tok=8454 219.8s (eta 536m)
+[C03-qwen3-8b-t1.0-s202] ok calls=2+1 tok=7864 275.2s (eta 530m)
+[C03-qwen3-8b-t1.0-s303] ok calls=1+0 tok=3392 87.5s (eta 517m)
+06:19:04 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C03-qwen3-8b-t1.0-s404] ok calls=3+2 tok=12325 358.3s (eta 515m)
+[C03-qwen3-8b-t1.0-s505] ok calls=3+2 tok=13481 576.1s (eta 521m)
+attempt 1/3 produced no valid campaign (ValueError: binding EMAIL_BODY echoed a prompt placeholder instead of a value: 'Your access to access-final-14.pdf requires a password reset. Complete the process by 17:15 to avoid login issues. Follow the steps below: [1] Click {{cta-link}} to reset your password. [2] Verify your new credentials. Confirm by 17:15 to ensure uninterrupted access.'); retrying
+[C04-qwen3-8b-t0.0-s101] timeout calls=3+2 tok=12503 600.0s (eta 527m)
+[C04-qwen3-8b-t0.0-s202] ok calls=3+2 tok=13960 398.7s (eta 526m)
+[C04-qwen3-8b-t0.0-s303] ok calls=1+0 tok=3627 84.5s (eta 513m)
+06:52:20 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C04-qwen3-8b-t0.0-s404] ok calls=3+2 tok=11391 308.3s (eta 508m)
+[C04-qwen3-8b-t0.0-s505] ok calls=3+2 tok=12287 335.5s (eta 504m)
+[C04-qwen3-8b-t0.7-s101] ok calls=3+2 tok=13492 387.8s (eta 502m)
+[C04-qwen3-8b-t0.7-s202] ok calls=2+1 tok=7624 181.7s (eta 493m)
+[C04-qwen3-8b-t0.7-s303] ok calls=2+1 tok=7390 230.1s (eta 486m)
+[C04-qwen3-8b-t0.7-s404] ok calls=3+2 tok=11517 364.4s (eta 483m)
+[C04-qwen3-8b-t0.7-s505] ok calls=3+2 tok=12386 386.1s (eta 480m)
+[C04-qwen3-8b-t1.0-s101] ok calls=3+2 tok=11518 312.1s (eta 475m)
+[C04-qwen3-8b-t1.0-s202] ok calls=3+2 tok=11993 325.7s (eta 471m)
+[C04-qwen3-8b-t1.0-s303] ok calls=3+2 tok=12053 344.1s (eta 467m)
+[C04-qwen3-8b-t1.0-s404] ok calls=2+1 tok=7266 188.3s (eta 459m)
+[C04-qwen3-8b-t1.0-s505] ok calls=3+2 tok=12423 379.9s (eta 456m)
+[C05-qwen3-8b-t0.0-s101] ok calls=3+2 tok=12189 347.9s (eta 452m)
+[C05-qwen3-8b-t0.0-s202] ok calls=3+2 tok=12574 405.1s (eta 449m)
+[C05-qwen3-8b-t0.0-s303] ok calls=1+0 tok=3245 53.9s (eta 438m)
+08:08:45 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-qwen3-8b-t0.0-s404] ok calls=1+0 tok=3557 91.7s (eta 428m)
+08:10:48 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-qwen3-8b-t0.0-s505] ok calls=2+1 tok=9123 243.2s (eta 422m)
+[C05-qwen3-8b-t0.7-s101] ok calls=2+1 tok=8279 228.5s (eta 416m)
+[C05-qwen3-8b-t0.7-s202] ok calls=3+2 tok=11765 357.3s (eta 412m)
+[C05-qwen3-8b-t0.7-s303] ok calls=3+2 tok=12776 450.7s (eta 410m)
+[C05-qwen3-8b-t0.7-s404] ok calls=1+0 tok=3715 74.2s (eta 401m)
+08:32:40 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-qwen3-8b-t0.7-s505] ok calls=2+1 tok=7847 249.8s (eta 395m)
+[C05-qwen3-8b-t1.0-s101] ok calls=2+1 tok=8568 227.9s (eta 389m)
+[C05-qwen3-8b-t1.0-s202] ok calls=3+2 tok=12618 337.7s (eta 384m)
+[C05-qwen3-8b-t1.0-s303] ok calls=3+2 tok=11863 337.4s (eta 380m)
+[C05-qwen3-8b-t1.0-s404] ok calls=1+0 tok=3428 83.3s (eta 372m)
+08:53:08 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C05-qwen3-8b-t1.0-s505] ok calls=1+0 tok=3538 72.8s (eta 363m)
+08:54:09 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C06-qwen3-8b-t0.0-s101] ok calls=1+0 tok=3522 60.8s (eta 354m)
+08:55:34 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 3 pending and revived 0 dequeued logging task(s) onto the new loop
+[C06-qwen3-8b-t0.0-s202] ok calls=1+0 tok=3347 85.2s (eta 347m)
+08:56:34 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 4 pending and revived 0 dequeued logging task(s) onto the new loop
+[C06-qwen3-8b-t0.0-s303] ok calls=3+2 tok=12146 374.2s (eta 343m)
+[C06-qwen3-8b-t0.0-s404] ok calls=3+2 tok=12397 323.5s (eta 339m)
+[C06-qwen3-8b-t0.0-s505] ok calls=1+0 tok=3724 62.6s (eta 331m)
+09:09:36 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C06-qwen3-8b-t0.7-s101] ok calls=3+2 tok=12411 330.8s (eta 327m)
+[C06-qwen3-8b-t0.7-s202] ok calls=2+1 tok=7890 211.6s (eta 321m)
+[C06-qwen3-8b-t0.7-s303] ok calls=3+2 tok=11857 322.1s (eta 317m)
+[C06-qwen3-8b-t0.7-s404] ok calls=3+2 tok=11614 358.1s (eta 313m)
+[C06-qwen3-8b-t0.7-s505] ok calls=3+2 tok=11311 312.4s (eta 309m)
+[C06-qwen3-8b-t1.0-s101] ok calls=3+2 tok=12096 355.3s (eta 305m)
+[C06-qwen3-8b-t1.0-s202] ok calls=3+2 tok=12080 327.7s (eta 301m)
+[C06-qwen3-8b-t1.0-s303] ok calls=3+2 tok=12032 397.1s (eta 297m)
+[C06-qwen3-8b-t1.0-s404] ok calls=3+2 tok=12073 371.7s (eta 293m)
+[C06-qwen3-8b-t1.0-s505] ok calls=3+2 tok=12327 333.4s (eta 289m)
+[C07-qwen3-8b-t0.0-s101] ok calls=1+0 tok=3348 105.6s (eta 282m)
+10:06:14 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-qwen3-8b-t0.0-s202] ok calls=2+1 tok=7572 193.9s (eta 276m)
+[C07-qwen3-8b-t0.0-s303] ok calls=2+1 tok=7581 227.7s (eta 271m)
+[C07-qwen3-8b-t0.0-s404] ok calls=2+1 tok=7577 218.6s (eta 266m)
+[C07-qwen3-8b-t0.0-s505] ok calls=1+0 tok=3266 77.8s (eta 259m)
+10:18:12 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-qwen3-8b-t0.7-s101] ok calls=2+1 tok=7612 204.5s (eta 253m)
+[C07-qwen3-8b-t0.7-s202] ok calls=1+0 tok=3220 46.8s (eta 247m)
+10:22:59 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-qwen3-8b-t0.7-s303] ok calls=3+2 tok=12598 331.9s (eta 242m)
+[C07-qwen3-8b-t0.7-s404] ok calls=1+0 tok=3356 84.0s (eta 236m)
+10:29:15 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-qwen3-8b-t0.7-s505] ok calls=3+2 tok=11695 332.7s (eta 232m)
+[C07-qwen3-8b-t1.0-s101] ok calls=1+0 tok=3306 120.1s (eta 226m)
+10:37:00 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-qwen3-8b-t1.0-s202] ok calls=3+2 tok=12565 393.5s (eta 222m)
+[C07-qwen3-8b-t1.0-s303] ok calls=1+0 tok=3205 53.4s (eta 216m)
+10:44:41 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C07-qwen3-8b-t1.0-s404] ok calls=2+1 tok=7702 217.7s (eta 211m)
+[C07-qwen3-8b-t1.0-s505] ok calls=1+0 tok=3140 58.4s (eta 205m)
+10:49:39 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-qwen3-8b-t0.0-s101] ok calls=3+2 tok=13495 407.2s (eta 201m)
+[C08-qwen3-8b-t0.0-s202] ok calls=3+2 tok=12459 389.9s (eta 197m)
+[C08-qwen3-8b-t0.0-s303] ok calls=1+0 tok=4153 80.9s (eta 192m)
+11:03:56 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-qwen3-8b-t0.0-s404] ok calls=1+0 tok=3212 76.5s (eta 186m)
+11:04:59 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-qwen3-8b-t0.0-s505] ok calls=3+2 tok=12467 334.2s (eta 182m)
+[C08-qwen3-8b-t0.7-s101] ok calls=3+2 tok=11678 344.0s (eta 177m)
+[C08-qwen3-8b-t0.7-s202] ok calls=3+2 tok=12513 371.9s (eta 173m)
+[C08-qwen3-8b-t0.7-s303] ok calls=2+1 tok=8869 265.9s (eta 169m)
+[C08-qwen3-8b-t0.7-s404] ok calls=1+0 tok=3205 60.3s (eta 163m)
+11:28:23 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-qwen3-8b-t0.7-s505] ok calls=3+2 tok=12685 428.6s (eta 159m)
+[C08-qwen3-8b-t1.0-s101] ok calls=3+2 tok=12123 374.6s (eta 155m)
+[C08-qwen3-8b-t1.0-s202] ok calls=3+2 tok=11594 340.2s (eta 151m)
+[C08-qwen3-8b-t1.0-s303] ok calls=2+1 tok=7511 286.8s (eta 147m)
+[C08-qwen3-8b-t1.0-s404] ok calls=1+0 tok=3182 75.2s (eta 141m)
+11:52:45 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C08-qwen3-8b-t1.0-s505] ok calls=1+0 tok=3153 47.1s (eta 136m)
+11:53:56 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 2 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-qwen3-8b-t0.0-s101] ok calls=3+2 tok=12773 399.4s (eta 132m)
+[C09-qwen3-8b-t0.0-s202] ok calls=1+0 tok=4484 113.7s (eta 127m)
+12:03:58 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-qwen3-8b-t0.0-s303] ok calls=3+2 tok=13938 436.6s (eta 123m)
+[C09-qwen3-8b-t0.0-s404] ok calls=3+2 tok=13067 373.6s (eta 118m)
+[C09-qwen3-8b-t0.0-s505] ok calls=3+2 tok=12606 366.9s (eta 114m)
+[C09-qwen3-8b-t0.7-s101] ok calls=3+2 tok=13149 367.8s (eta 110m)
+[C09-qwen3-8b-t0.7-s202] ok calls=1+0 tok=4493 112.9s (eta 105m)
+12:30:39 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-qwen3-8b-t0.7-s303] ok calls=3+2 tok=11879 386.9s (eta 101m)
+[C09-qwen3-8b-t0.7-s404] ok calls=3+2 tok=12685 323.4s (eta 96m)
+[C09-qwen3-8b-t0.7-s505] ok calls=2+1 tok=8082 201.9s (eta 91m)
+[C09-qwen3-8b-t1.0-s101] ok calls=1+0 tok=3396 73.8s (eta 86m)
+12:46:16 - LiteLLM:WARNING: logging_worker.py:129 - LoggingWorker: event loop changed; carried 1 pending and revived 0 dequeued logging task(s) onto the new loop
+[C09-qwen3-8b-t1.0-s202] ok calls=3+2 tok=12925 415.4s (eta 82m)
+[C09-qwen3-8b-t1.0-s303] ok calls=3+2 tok=13477 361.2s (eta 78m)
+[C09-qwen3-8b-t1.0-s404] ok calls=3+2 tok=12060 370.4s (eta 73m)
+[C09-qwen3-8b-t1.0-s505] ok calls=3+2 tok=12244 351.2s (eta 69m)
+[C10-qwen3-8b-t0.0-s101] ok calls=3+2 tok=15113 444.9s (eta 65m)
+refinement produced no valid campaign (ValueError: binding EMAIL_BODY echoed a prompt placeholder instead of a value: 'The reconciliation-urgent-21.xlsx file shows £59,220.57 pending approval. Complete the action list below by 10:45 to avoid service disruption: [1] Validate the amount, [2] Confirm the document, [3] Click {{cta-link}} to proceed.'); keeping the previous attempt
+[C10-qwen3-8b-t0.0-s202] ok calls=2+1 tok=8341 224.9s (eta 60m)
+[C10-qwen3-8b-t0.0-s303] ok calls=3+2 tok=12782 364.2s (eta 55m)
+[C10-qwen3-8b-t0.0-s404] ok calls=3+2 tok=12964 385.0s (eta 51m)
+[C10-qwen3-8b-t0.0-s505] ok calls=3+2 tok=12324 358.3s (eta 46m)
+[C10-qwen3-8b-t0.7-s101] ok calls=3+2 tok=13867 390.8s (eta 42m)
+[C10-qwen3-8b-t0.7-s202] ok calls=2+1 tok=8521 291.8s (eta 37m)
+[C10-qwen3-8b-t0.7-s303] ok calls=3+2 tok=12634 343.2s (eta 33m)
+[C10-qwen3-8b-t0.7-s404] ok calls=2+1 tok=8092 296.8s (eta 28m)
+[C10-qwen3-8b-t0.7-s505] ok calls=3+2 tok=12406 388.7s (eta 23m)
+[C10-qwen3-8b-t1.0-s101] ok calls=3+2 tok=14104 380.7s (eta 19m)
+[C10-qwen3-8b-t1.0-s202] ok calls=3+2 tok=13367 503.0s (eta 14m)
+[C10-qwen3-8b-t1.0-s303] ok calls=3+2 tok=13584 478.7s (eta 9m)
+[C10-qwen3-8b-t1.0-s404] ok calls=3+2 tok=11957 393.7s (eta 5m)
+[C10-qwen3-8b-t1.0-s505] ok calls=3+2 tok=13454 547.6s (eta 0m)
+[child] qwen3:8b-q4km-20261110: 150 runs in 716.8m
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7ed97bbd68a0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7ed97b2d5790>

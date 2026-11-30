@@ -1,0 +1,96 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "spec_id": "C06-llama3.1-8b-t0.7-s404",
+  "pretext": "it_support",
+  "results": [
+    {
+      "check": "dialogue_collapse",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "stage_direction",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "turn_overflow",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "meta_bleed",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "loop_detection",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "pretext_contamination",
+      "passed": false,
+      "count": 1,
+      "findings": [
+        {
+          "check": "pretext_contamination",
+          "field": "email_body",
+          "excerpt": "…,107.12. Please review the document and sign off on the required fields by using the lin…",
+          "detail": "executive_request vocabulary bleeds into a it_support campaign (2 distinct terms: sign off, sign-off)"
+        }
+      ]
+    },
+    {
+      "check": "name_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "brand_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "script_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    }
+  ],
+  "label_audit": {
+    "available": true,
+    "spec_labels": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "predicted_labels": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "mismatches": [
+      "pretext"
+    ]
+  },
+  "strip_stats": {
+    "affected_messages": 0,
+    "stripped_chars": 0,
+    "per_message": {}
+  },
+  "n_flags": 1,
+  "any_flag": true
+}

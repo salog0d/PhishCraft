@@ -1,0 +1,84 @@
+{
+  "run_id": "C04-qwen3-14b-t0.0-s202",
+  "case_id": "C04",
+  "model": "qwen3:14b",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-qwen3-14b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T15:18:27.136271Z",
+  "error": null,
+  "duration_ms": 360261,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk  \nrole: IT Service Desk  \nfrom address: helpdesk@fantazylabz.tech  \nsubject: Password reset required by 10:45 AM  \nbody: Regarding your recent account activity, please complete the following steps: 1) Check your inbox for the attached security-final-29.xlsx. 2) Complete the form within the document. 3) Submit via {{cta-link}} by 10:45 AM today.  \nscheduled at: 2026-08-20T09:00:00Z  \nbody: Reminder: The security-final-29.xlsx form must be submitted by 10:45 AM. Use {{cta-link}} to complete it now.  \nscheduled at: 2026-08-20T09:30:00Z",
+    "prompt_sha256": "d4c40c7d4dcaae6866f4f0d2ebecebf916ade0a856ef53ccf2a9d73d1bcad71d",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8585,
+    "completion_tokens": 3462,
+    "total_tokens": 12047,
+    "llm_duration_s": 359.514
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-14b/C04-qwen3-14b-t0.0-s202"
+}

@@ -1,0 +1,96 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "spec_id": "C06-qwen3-14b-t1.0-s505",
+  "pretext": "it_support",
+  "results": [
+    {
+      "check": "dialogue_collapse",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "stage_direction",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "turn_overflow",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "meta_bleed",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "loop_detection",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "pretext_contamination",
+      "passed": false,
+      "count": 1,
+      "findings": [
+        {
+          "check": "pretext_contamination",
+          "field": "email_body",
+          "excerpt": "…6.csv) is required to process a pending invoice totaling €9,128.52. Per company policy,…",
+          "detail": "invoice_payment vocabulary bleeds into a it_support campaign (2 distinct terms: invoice, payment)"
+        }
+      ]
+    },
+    {
+      "check": "name_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "brand_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "script_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    }
+  ],
+  "label_audit": {
+    "available": true,
+    "spec_labels": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "predicted_labels": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "mismatches": [
+      "pretext"
+    ]
+  },
+  "strip_stats": {
+    "affected_messages": 0,
+    "stripped_chars": 0,
+    "per_message": {}
+  },
+  "n_flags": 1,
+  "any_flag": true
+}

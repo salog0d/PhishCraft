@@ -1,0 +1,83 @@
+{
+  "run_id": "C03-ministral-3-14b-t1.0-s505",
+  "case_id": "C03",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-ministral-3-14b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T03:44:11.873075Z",
+  "error": null,
+  "duration_ms": 66947,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Meridian Bank — Security Alerts\nrole:\nfrom address: alerts@meridianbank.example\nsubject: Immediate verification needed for profile-urgent-23.xlsx\nbody: Your access to profile-urgent-23.xlsx is flagged for suspension unless verified before 18:45 tomorrow. Review and confirm via {{cta-link}} to retain account privileges.\nscheduled at: 2026-11-25T10:00:00Z\nbody: Verification link still pending for profile-urgent-23.xlsx — suspension window expires at 18:45. Act now to avoid lockout.\nscheduled at: 2026-11-25T11:30:00Z",
+    "prompt_sha256": "6d2a0e9421110dd067902090dc84d93c9a2f93c6aff0ece7ca4790a5aa09b627",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 6821,
+    "completion_tokens": 781,
+    "total_tokens": 7602,
+    "llm_duration_s": 66.054
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C03-ministral-3-14b-t1.0-s505"
+}

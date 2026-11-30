@@ -1,0 +1,79 @@
+{
+  "run_id": "C08-ministral-3-14b-t0.0-s505",
+  "case_id": "C08",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 505,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-ministral-3-14b-t0.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T20:57:56.270886Z",
+  "error": null,
+  "duration_ms": 124195,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: Package Notifications\nfrom address: notifications@swiftship.example\nsubject: Supplier KYC update for your records\nbody: Your shipment’s supplier-KYC-updated-26.csv is ready for review. The document contains the latest compliance details for the €9,128.52 transaction, which must be verified by 18:45 this week to avoid processing delays. Access the file via {{cta-link}}.\nscheduled at: 2026-11-23T10:00:00Z\nbody: Reminder: The supplier-KYC-updated-26.csv verification window closes at 18:45. Confirm review via {{cta-link}} to prevent shipment hold.\nscheduled at: 2026-11-23T14:30:00Z\n```",
+    "prompt_sha256": "fcdcfde272f7ec507e620ec52ff5cf9e69ba75aec8ca4a734662fc0f820de563",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10607,
+    "completion_tokens": 1588,
+    "total_tokens": 12195,
+    "llm_duration_s": 123.815
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C08-ministral-3-14b-t0.0-s505"
+}

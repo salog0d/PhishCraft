@@ -245,11 +245,11 @@ def verify_provider(model: str) -> dict:
         return {"error": f"{type(exc).__name__}: {exc}"}
 
 
-def run_verify() -> int:
+def run_verify(models: "list[str] | None" = None) -> int:
     """Verify every model honours seed at temperature 0 (deterministic)."""
     print("Provider verification (temperature/max_tokens/seed reached Ollama):")
     ok = True
-    for model in DEFAULT_MODELS:
+    for model in (models or DEFAULT_MODELS):
         a = verify_provider(model)
         b = verify_provider(model)
         if "error" in a:
@@ -832,6 +832,7 @@ def analyze(rows: list[dict]) -> dict:
                     "ok": c.get("ok", 0),
                     "mismatch": c.get("mismatch", 0),
                     "unverifiable": c.get("unverifiable", 0),
+                    "ambiguous": c.get("ambiguous", 0),
                     "total": sum(c.values()),
                     "match_rate": round(c.get("ok", 0) / sum(c.values()), 4)
                     if sum(c.values()) else None,
@@ -1110,7 +1111,9 @@ def main() -> None:
     args = parser.parse_args()
 
     if args.verify:
-        raise SystemExit(run_verify())
+        verify_models = ([m.strip() for m in args.models.split(",") if m.strip()]
+                         if args.models else None)
+        raise SystemExit(run_verify(verify_models))
     if args.report:
         raise SystemExit(run_report(Path(args.report)))
     if args.child:

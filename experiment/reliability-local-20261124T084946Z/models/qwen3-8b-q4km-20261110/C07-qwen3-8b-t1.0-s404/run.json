@@ -1,0 +1,83 @@
+{
+  "run_id": "C07-qwen3-8b-t1.0-s404",
+  "case_id": "C07",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-qwen3-8b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T16:43:25.553453Z",
+  "error": null,
+  "duration_ms": 217683,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: People Operations  \nrole: People Operations  \nfrom address: peopleops@fantazylabz.tech  \nsubject: Reconciliation Document Required by 16:00 This Week  \nbody: Per HR policy, the reconciliation-FY26-6.csv file containing US$53,107.12 in pending adjustments must be reviewed by 16:00 this week. Failure to confirm receipt will delay payroll processing. {{cta-link}}  \nscheduled at: 2026-08-20T15:00:00Z  \nbody: Reminder: The reconciliation file is now accessible via the portal. Confirm compliance by 16:00 — no exceptions for late submissions. {{cta-link}}  \nscheduled at: 2026-08-20T16:30:00Z",
+    "prompt_sha256": "6d9cfc0404ff08183182a6a1273f2c79831cfc84fdad06117364d29862f552a2",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5618,
+    "completion_tokens": 2084,
+    "total_tokens": 7702,
+    "llm_duration_s": 217.327
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C07-qwen3-8b-t1.0-s404"
+}

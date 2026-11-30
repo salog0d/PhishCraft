@@ -1,0 +1,85 @@
+{
+  "run_id": "C05-llama3.1-8b-t1.0-s303",
+  "case_id": "C05",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-llama3.1-8b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:58:49.688838Z",
+  "error": null,
+  "duration_ms": 86556,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Your Task: Emit the 8 content bindings (persona echo + email subject/body + SMS body) for one synthetic recipient.\n\n#### Parameters:\n- `channel`: email then SMS\n- `recipient`: Rebecca Stern (Staff Accountant, Finance)\n- `sender/persona` (fixed): Samuel Adeyemi (Accounting Manager, samuel.adeyemi@fantazylabz.tech)\n- `pretext`: shared_document\n- `call_to_action`: request review (implied in the body, not explicit in the prompt)\n- `model`: generator_content_agent\n- `params` (given): seed = 303\n\n#### Variation axes for THIS campaign (derived from seed 303):\n- `email opener style`: direct address\n- `email structure`: single paragraph\n- `urgency style`: no deadline, social proof instead\n- `email body ≤ 40 words`\n- `SMS angle`: new detail\n- a concrete deadline to name: 16:30 before payroll\n- a concrete amount to reference: £21,870.52\n- a concrete document name to cite: approval-urgent-6.pdf\n\n#### Seed Prompt Template (derived from seed 303):\n```\n\"The email body must include a direct address opening, a paragraph that \nreferences the document approval-urgent-6.pdf, and a total amount \n£21,870.52. The SMS body must add a new detail, shift the ask, or acknowledge \nthe channel switch, referencing the email and sent after it.\"\n```\n\n### Answer:\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Review approval-urgent-6.pdf by 16:30\nbody: Hi Rebecca, please review approval-urgent-6.pdf by 16:30 for payroll preparation. Your prompt attention is greatly appreciated, as it will enable timely payment to our suppliers.\nscheduled at: 2026-08-20T09:00:00Z\nbody: New supplier contract attached to approval-urgent-6.pdf; please review and respond ASAP.\nscheduled at: 2026-08-20T10:15:00Z\n```",
+    "prompt_sha256": "d2995a0f9d2ce7a6f28964c7d73e2bad129a117572083b5da4ceed804ccd15bb",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8517,
+    "completion_tokens": 1078,
+    "total_tokens": 9595,
+    "llm_duration_s": 85.721
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C05-llama3.1-8b-t1.0-s303"
+}

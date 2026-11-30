@@ -1,0 +1,83 @@
+{
+  "run_id": "C10-ministral-3-14b-t0.0-s202",
+  "case_id": "C10",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-ministral-3-14b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T06:00:55.499316Z",
+  "error": null,
+  "duration_ms": 12769,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Critical system access update: reconciliation-urgent-21.xlsx\n- body: Your pending review for reconciliation-urgent-21.xlsx blocks £59,220.57 in pending transactions. Resolve by **10:45 today** or access will be suspended. Confirm via {{cta-link}}.\n- scheduled at: 2026-11-25T09:30:00Z\n- body: Follow-up via SMS — the £59,220.57 hold is now escalated. Final window closes at 10:45. Use {{cta-link}} immediately.\n- scheduled at: 2026-11-25T09:45:00Z",
+    "prompt_sha256": "caa45463522d2af6b10c921072df44c85985ac847515b18f0ccec9287b21a2d4",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3221,
+    "completion_tokens": 201,
+    "total_tokens": 3422,
+    "llm_duration_s": 12.758
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C10-ministral-3-14b-t0.0-s202"
+}

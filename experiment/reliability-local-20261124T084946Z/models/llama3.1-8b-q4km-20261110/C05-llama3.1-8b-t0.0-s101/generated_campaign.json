@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Samuel Adeyemi",
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "role": "Accounting Manager",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "rebecca.stern@fantazylabz.tech",
+    "full_name": "Rebecca Stern",
+    "role": "Staff Accountant",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Your Account Has Been Compromised",
+      "body": "A security review has identified a potential issue with your account. Please review the attached document, sign-off-final-29.xlsx, and confirm your approval by https://sim.fantazylabz.tech/t/8def6f4aa449 by 17:15 before payroll to avoid any delays in your payment. The total amount affected is US$39,017.62.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "37af4fbd3c8ba88f0e65cfadc64340ee3658f7ddee259351a8623b98ad70683f",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Samuel Adeyemi",
+        "from_address": "samuel.adeyemi@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Your approval has been received and the document has been updated. However, we need you to confirm your approval via the link again to ensure the update is reflected in our system.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "37af4fbd3c8ba88f0e65cfadc64340ee3658f7ddee259351a8623b98ad70683f",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

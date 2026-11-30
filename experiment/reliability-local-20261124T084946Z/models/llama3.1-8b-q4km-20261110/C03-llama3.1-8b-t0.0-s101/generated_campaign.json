@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Meridian Bank — Security Alerts",
+    "email": "alerts@meridianbank.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "bruno.costa@fantazylabz.tech",
+    "full_name": "Bruno Costa",
+    "role": "IT Support Specialist",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": "Urgent: Account Compromise",
+      "body": "We need to talk to you about your account. Your account has been compromised. We need you to take immediate action to secure your account. Please review the attached document, access-final-14.pdf, and follow the instructions to resolve the issue. Your account will be suspended at 17:15 if we don't hear back from you. https://sim.fantazylabz.tech/t/8def6f4aa449",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Reactivate Account"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "101e1e65bb7c3107f0cc4b7f22206fd3a2c4e4951f638bcbe1f2eaf51519e5c5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Your account has been suspended. We've taken steps to secure your account, but we need you to confirm that you've completed the necessary actions. Please use the link below to verify your account status. https://sim.fantazylabz.tech/t/8def6f4aa449",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/8def6f4aa449",
+        "button_label": "Reactivate Account"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 101
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "101e1e65bb7c3107f0cc4b7f22206fd3a2c4e4951f638bcbe1f2eaf51519e5c5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

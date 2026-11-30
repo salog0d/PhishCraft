@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Gregory Whitfield",
+    "email": "gregory.whitfield@fantazylabz.tech",
+    "role": "Director of Finance",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Immediate Attention Required for Document Approval",
+      "body": "Samuel, the approval-urgent-6.pdf requires your signature before 16:30 to process the £21,870.52 payroll adjustment. Several directors have already reviewed and approved similar documents; prompt action is necessary to avoid delays. https://sim.fantazylabz.tech/t/98a187a384f1",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "8ac2f9e4f66811068f007dc3a580803d5dcb0dcd8c961af17d5c0e0b6b53168e",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Reminder: approval-urgent-6.pdf needs your sign-off by 16:30. Failure to comply may delay payroll processing. https://sim.fantazylabz.tech/t/98a187a384f1",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "8ac2f9e4f66811068f007dc3a580803d5dcb0dcd8c961af17d5c0e0b6b53168e",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "run_id": "C02-phi4-14b-t1.0-s101",
+  "case_id": "C02",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-phi4-14b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:45:27.669314Z",
+  "error": null,
+  "duration_ms": 20197,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```  \ndisplay name: Northwind Supplies — Accounts Payable  \nrole: (not specified)  \nfrom address: ap@northwind-supplies.example  \nsubject: Urgent: Confirm Q4 Tax Payment Document Submission by 17:15  \nbody: Attention required: Finalize submission of tax-payment-Q4-22.pdf before payroll processing at 17:15 to avoid penalties. The outstanding amount is US$39,017.62.  \n- Confirm submission via {{cta-link}}.  \n- Ensure all attachments are correctly aligned in your records.  \nscheduled at: 2026-08-20T16:00:00Z  \nbody: Acknowledged your email. Ensure to review and submit tax-payment-Q4-22.pdf before the 17:15 deadline to prevent payroll issues.  \nscheduled at: 2026-08-20T16:30:00Z  \n```",
+    "prompt_sha256": "fac9d548ce31ea421f5ad4169d08d415319b5d0a08604c4b8ad471311beeac45",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2510,
+    "completion_tokens": 183,
+    "total_tokens": 2693,
+    "llm_duration_s": 20.176
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C02-phi4-14b-t1.0-s101"
+}

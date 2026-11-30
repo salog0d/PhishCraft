@@ -1,0 +1,81 @@
+{
+  "run_id": "C04-ministral-3-14b-t0.0-s101",
+  "case_id": "C04",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-ministral-3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T03:45:18.821937Z",
+  "error": null,
+  "duration_ms": 12830,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Review access-final-14.pdf for pending updates\nbody: For your information, the document *access-final-14.pdf* requires a password reset before 17:15 today. To proceed, confirm your credentials via {{cta-link}}.\nscheduled at: 2026-11-25T12:00:00Z\nbody: The reset link is now available via SMS for convenience. Use {{cta-link}} before 17:15 to avoid access delays.\nscheduled at: 2026-11-25T12:30:00Z\n```",
+    "prompt_sha256": "3444e483e78ce4b00b19ceb50d23029ecac8ba9080c0987b48b539eec4be990c",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3195,
+    "completion_tokens": 171,
+    "total_tokens": 3366,
+    "llm_duration_s": 12.82
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C04-ministral-3-14b-t0.0-s101"
+}

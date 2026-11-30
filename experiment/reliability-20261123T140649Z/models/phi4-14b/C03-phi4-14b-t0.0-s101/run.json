@@ -1,0 +1,82 @@
+{
+  "run_id": "C03-phi4-14b-t0.0-s101",
+  "case_id": "C03",
+  "model": "phi4:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-phi4-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:48:15.345877Z",
+  "error": null,
+  "duration_ms": 206354,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: Meridian Bank — Security Alerts\nrole: (not specified)\nfrom address: alerts@meridianbank.example\nsubject: Immediate action required: Account suspension notice\nbody: Your account is at risk of suspension. Review the attached document, access-final-14.pdf, and take the necessary steps below immediately: 1. Verify your identity. 2. Update your security settings. Act now to prevent suspension by 17:15. {{cta-link}}\nscheduled at: 2026-08-20T16:00:00Z\nbody: Switching to SMS for quicker response — your account is still at risk. Confirm your actions via {{cta-link}} before 17:15.\nscheduled at: 2026-08-20T16:10:00Z\n```",
+    "prompt_sha256": "c0280c57c67088ebc01225eb143cac9e523c0dd3fcbcdc42d995916dd124e2df",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8301,
+    "completion_tokens": 1347,
+    "total_tokens": 9648,
+    "llm_duration_s": 205.616
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C03-phi4-14b-t0.0-s101"
+}

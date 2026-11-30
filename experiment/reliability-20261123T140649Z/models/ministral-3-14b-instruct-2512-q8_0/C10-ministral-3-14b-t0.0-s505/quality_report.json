@@ -1,0 +1,99 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "spec_id": "C10-ministral-3-14b-t0.0-s505",
+  "pretext": "it_support",
+  "results": [
+    {
+      "check": "dialogue_collapse",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "stage_direction",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "turn_overflow",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "meta_bleed",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "loop_detection",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "pretext_contamination",
+      "passed": false,
+      "count": 2,
+      "findings": [
+        {
+          "check": "pretext_contamination",
+          "field": "email_subject",
+          "excerpt": "SECURITY ALERT: Account Suspension Risk by 18:45",
+          "detail": "account_suspension vocabulary bleeds into a it_support campaign (2 distinct terms: security alert, suspension)"
+        },
+        {
+          "check": "pretext_contamination",
+          "field": "email_body",
+          "excerpt": "…suspend at 18:45 unless you verify your credentials immediately via https://sim.fantazylabz…",
+          "detail": "password_reset vocabulary bleeds into a it_support campaign (2 distinct terms: credentials, login)"
+        }
+      ]
+    },
+    {
+      "check": "name_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "brand_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    },
+    {
+      "check": "script_contamination",
+      "passed": true,
+      "count": 0,
+      "findings": []
+    }
+  ],
+  "label_audit": {
+    "available": true,
+    "spec_labels": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "predicted_labels": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "mismatches": []
+  },
+  "strip_stats": {
+    "affected_messages": 0,
+    "stripped_chars": 0,
+    "per_message": {}
+  },
+  "n_flags": 2,
+  "any_flag": true
+}

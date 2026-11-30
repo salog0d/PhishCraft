@@ -1,0 +1,84 @@
+{
+  "run_id": "C08-phi4-mini-3.8b-t0.0-s404",
+  "case_id": "C08",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-phi4-mini-3.8b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:49:11.519287Z",
+  "error": null,
+  "duration_ms": 39928,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Package Delivery Update for Samuel Adeyemi\nbody: Your package delivery for the third quarter has been processed and is now available for pickup. Please review the attached reconciliation file for your records.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Samuel, please confirm receipt of the reconciliation-FY26-6.csv file by 16:00 this week to ensure timely processing of your package.\nscheduled at: 2026-08-20T09:30:00Z\n",
+    "prompt_sha256": "690f97ec575f95fdd4ad731f1d6869663e92db375aa7088246139b4ecdf2676f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8381,
+    "completion_tokens": 625,
+    "total_tokens": 9006,
+    "llm_duration_s": 38.995
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C08-phi4-mini-3.8b-t0.0-s404"
+}

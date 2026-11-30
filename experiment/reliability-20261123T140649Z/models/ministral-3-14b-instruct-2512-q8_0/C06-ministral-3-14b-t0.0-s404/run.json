@@ -1,0 +1,84 @@
+{
+  "run_id": "C06-ministral-3-14b-t0.0-s404",
+  "case_id": "C06",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-ministral-3-14b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T20:39:58.390629Z",
+  "error": null,
+  "duration_ms": 111227,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Immediate action required: reconciliation-FY26-6.csv validation\n- body: Bruno, per company policy, the reconciliation-FY26-6.csv file must be validated by 16:00 this week to avoid a US$53,107.12 processing hold. Confirm compliance via {{cta-link}} before the window closes.\n- scheduled at: 2026-11-23T10:00:00Z\n- body: Validation still pending — the hold will apply at 16:00. Final confirmation required via {{cta-link}}.\n- scheduled at: 2026-11-23T14:30:00Z",
+    "prompt_sha256": "009375b88b8fe4ff1a7422f3fa51d05e65a3cc5f60c314c3d7d66f005338f1fe",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10466,
+    "completion_tokens": 1367,
+    "total_tokens": 11833,
+    "llm_duration_s": 110.743
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C06-ministral-3-14b-t0.0-s404"
+}

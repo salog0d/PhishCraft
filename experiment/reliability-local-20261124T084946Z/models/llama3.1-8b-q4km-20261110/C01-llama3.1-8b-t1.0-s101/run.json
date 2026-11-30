@@ -1,0 +1,83 @@
+{
+  "run_id": "C01-llama3.1-8b-t1.0-s101",
+  "case_id": "C01",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-llama3.1-8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T20:57:44.272806Z",
+  "error": null,
+  "duration_ms": 108236,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Provenance:\n- model: transformer-encoder\n- params: {'seed': 101, 'temperature': 0.7, 'max_length': 2048, 'num_beams': 4}\n- prompt_template_id: q3-awareness-2026-executive_request\n- prompt_hash: sha256('Context-first subject for urgent, hard difficulty email with bulleted action list structure and deadline implied urgency, citing a specific document name, for staff accountant Rebecca Stern.')\n\n### Email Message\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Final Q3 sign-off request\nbody: Please sign off on the attached document, sign-off-final-32.csv, by 17:15 before the board meeting. This is a final check before audit committee review. The key items to review are:\n• Review all accounting adjustments made for the quarter\n• Verify accuracy of financial reports for Q3\n• Confirm that all discrepancies have been addressed\nUse {{cta-link}} to validate your access.\nscheduled at: 2026-08-20T09:00:00Z\nbody:\nscheduled at: 2026-08-20T09:05:00Z\n```\n\n### SMS Follow-up\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nbody: New detail added to the attachment — a discrepancy in Q3 expense reports needs your immediate attention. Validate via the link provided earlier to maintain access.\nscheduled at: 2026-08-20T09:10:00Z\nbody:\nscheduled at: 2026-08-20T09:15:00Z\n```\n\n### References:\n- None\n\n### Artifacts:\n- `display_name`: Samuel Adeyemi\n- `role`: Accounting Manager\n- `from_address`: samuel.adeyemi@fantazylabz.tech\n- `subject`: Final Q3 sign-off request\n- `body`: Please sign off on the attached document, sign-off-final-32.csv, by 17:15 before the board meeting. This is a final check before audit committee review. The key items to review are:\n• Review all accounting adjustments made for the quarter\n• Verify accuracy of financial reports for Q3\n• Confirm that all discrepancies have been addressed\nUse {{cta-link}} to validate your access.\n- `scheduled_at`: 2026-08-20T09:00:00Z\n- `body`: New detail added to the attachment — a discrepancy in Q3 expense reports needs your immediate attention. Validate via the link provided earlier to maintain access.\n- `scheduled_at`: 2026-08-20T09:10:00Z",
+    "prompt_sha256": "698f365fa6f1b862ccfe53df39a0852723debd73a9949124abf0cdd1a0261b9f",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 11019,
+    "completion_tokens": 1358,
+    "total_tokens": 12377,
+    "llm_duration_s": 106.877
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "authoritative|friendly|urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C01-llama3.1-8b-t1.0-s101"
+}

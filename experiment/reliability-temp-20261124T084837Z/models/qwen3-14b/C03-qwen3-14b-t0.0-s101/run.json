@@ -1,0 +1,81 @@
+{
+  "run_id": "C03-qwen3-14b-t0.0-s101",
+  "case_id": "C03",
+  "model": "qwen3:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-qwen3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T11:32:13.373676Z",
+  "error": null,
+  "duration_ms": 236078,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Meridian Bank — Security Alerts  \nrole: (not specified)  \nfrom address: alerts@meridianbank.example  \nsubject: Immediate Action Required: Account Suspension Pending  \nbody: Your account will be suspended at 17:15 unless you: 1) Review access-final-14.pdf 2) Complete verification via {{cta-link}}. Failure to act will result in immediate suspension. Act now.  \nscheduled at: 2026-08-20T16:30:00Z  \nbody: Verification pending — access-final-14.pdf requires a 6-digit code sent to your mobile. Confirm via {{cta-link}} before 17:15 to avoid suspension.  \nscheduled at: 2026-08-20T16:45:00Z",
+    "prompt_sha256": "c0280c57c67088ebc01225eb143cac9e523c0dd3fcbcdc42d995916dd124e2df",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5575,
+    "completion_tokens": 2519,
+    "total_tokens": 8094,
+    "llm_duration_s": 235.869
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-14b/C03-qwen3-14b-t0.0-s101"
+}

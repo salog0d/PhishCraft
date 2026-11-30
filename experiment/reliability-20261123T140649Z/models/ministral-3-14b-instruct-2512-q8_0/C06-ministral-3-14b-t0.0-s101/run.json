@@ -1,0 +1,84 @@
+{
+  "run_id": "C06-ministral-3-14b-t0.0-s101",
+  "case_id": "C06",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-ministral-3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T20:34:17.704560Z",
+  "error": null,
+  "duration_ms": 106931,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "- display name: IT Service Desk\n- role: IT Service Desk\n- from address: helpdesk@fantazylabz.tech\n- subject: Mandatory review: refund-batch-Q4-22.pdf\n- body: Per company policy, the refund batch totaling **€64,830.88** must be reviewed and approved by **17:15 tomorrow**. Failure to comply will trigger an automatic system lockout. Confirm via {{cta-link}}.\n- scheduled at: 2026-11-23T14:00:00Z\n- body: Review window still open — your approval is pending on the batch. Final confirmation required before 17:15 via {{cta-link}}.\n- scheduled at: 2026-11-23T15:30:00Z",
+    "prompt_sha256": "9016ebdb7bdf5977adc5047173ab7cc0765e62ea3fc033c8ee93271c60603038",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10431,
+    "completion_tokens": 1250,
+    "total_tokens": 11681,
+    "llm_duration_s": 106.216
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C06-ministral-3-14b-t0.0-s101"
+}

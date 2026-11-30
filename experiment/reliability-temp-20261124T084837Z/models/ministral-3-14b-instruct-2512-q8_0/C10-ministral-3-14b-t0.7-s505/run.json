@@ -1,0 +1,82 @@
+{
+  "run_id": "C10-ministral-3-14b-t0.7-s505",
+  "case_id": "C10",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-ministral-3-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T06:12:32.334914Z",
+  "error": null,
+  "duration_ms": 105278,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Critical system access validation pending\nbody: Your pending system access validation for €9,128.52 of supplier-KYC-updated-26.csv entries expires at 18:45 this week. Secure your credentials immediately via {{cta-link}} to prevent service disruption.\nscheduled at: 2026-11-25T14:30:00Z\nbody: Validation window closes in 3h — 2 attempts remain before auto-lockout. Confirm via {{cta-link}} now.\nscheduled at: 2026-11-25T17:30:00Z",
+    "prompt_sha256": "9e7811257cf3b5d5917dba5c412cfdb24c1b09d4215f669676a31aad203db072",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10434,
+    "completion_tokens": 1241,
+    "total_tokens": 11675,
+    "llm_duration_s": 104.726
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C10-ministral-3-14b-t0.7-s505"
+}

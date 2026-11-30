@@ -1,0 +1,83 @@
+{
+  "run_id": "C08-phi4-14b-t0.7-s101",
+  "case_id": "C08",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-phi4-14b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:46:52.483866Z",
+  "error": null,
+  "duration_ms": 123402,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Important Update on Refund Batch Processing\nbody: Package tracking update: Refund-batch-Q4-22.pdf processing delayed. Action required by 17:15 tomorrow to process €64,830.88. View details {{cta-link}}.\nscheduled at: 2026-08-21T09:00:00Z\nbody: Acknowledged email switch to SMS; please finalize refund by 17:15 using {{cta-link}}.\nscheduled at: 2026-08-21T10:00:00Z\n```\n",
+    "prompt_sha256": "aa5d9321d2fa50c6cb8db4ec8859a8a7af59ec925328f15100589795eba0c7db",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8360,
+    "completion_tokens": 1640,
+    "total_tokens": 10000,
+    "llm_duration_s": 122.128
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-14b/C08-phi4-14b-t0.7-s101"
+}

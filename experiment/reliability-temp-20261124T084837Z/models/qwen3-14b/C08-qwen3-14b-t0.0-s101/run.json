@@ -1,0 +1,80 @@
+{
+  "run_id": "C08-qwen3-14b-t0.0-s101",
+  "case_id": "C08",
+  "model": "qwen3:14b",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-qwen3-14b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T17:36:36.934248Z",
+  "error": null,
+  "duration_ms": 71713,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: SwiftShip Logistics — Package Notifications  \nrole: (not specified)  \nfrom address: notifications@swiftship.example  \nsubject: Pending Package Requires Attention  \nbody: A pending package requires your attention. Please: Verify delivery details for €64,830.88. Review attached refund-batch-Q4-22.pdf. Confirm receipt by 17:15 tomorrow via {{cta-link}}.  \nscheduled at: 2026-08-20T09:00:00Z  \nbody: As per your email, tracking #SW123456 shows a delay. Confirm receipt via {{cta-link}} by 17:15 to avoid hold.  \nscheduled at: 2026-08-20T10:15:00Z",
+    "prompt_sha256": "aa5d9321d2fa50c6cb8db4ec8859a8a7af59ec925328f15100589795eba0c7db",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2586,
+    "completion_tokens": 849,
+    "total_tokens": 3435,
+    "llm_duration_s": 71.702
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-14b/C08-qwen3-14b-t0.0-s101"
+}

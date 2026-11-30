@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "SwiftShip Logistics — Package Notifications",
+    "email": "notifications@swiftship.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": "Pending Package Requires Action by 16:00 Today",
+      "body": "A package requiring your attention is pending verification. The reconciliation-FY26-6.csv document shows a discrepancy of US$53,107.12. Please review the details and confirm resolution by 16:00 today via https://sim.fantazylabz.tech/t/5bb4b991d8e5.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Track Package"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "777210e7196afda96b0caa1190993f8b4abb29c8ab4f0546578970b3e84a38b2",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "A minor inconsistency was noted in the package tracking — the delivery address differs from the one on file. Confirm the correct location via https://sim.fantazylabz.tech/t/5bb4b991d8e5 before the 16:00 deadline.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Track Package"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "777210e7196afda96b0caa1190993f8b4abb29c8ab4f0546578970b3e84a38b2",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

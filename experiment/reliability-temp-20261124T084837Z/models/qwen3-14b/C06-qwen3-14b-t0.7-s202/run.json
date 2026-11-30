@@ -1,0 +1,79 @@
+{
+  "run_id": "C06-qwen3-14b-t0.7-s202",
+  "case_id": "C06",
+  "model": "qwen3:14b",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-qwen3-14b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T15:50:17.163657Z",
+  "error": null,
+  "duration_ms": 63874,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: IT Service Desk  \nrole: IT Service Desk  \nfrom address: helpdesk@fantazylabz.tech  \nsubject: Immediate Action Required: Reconciliation Deadline at 10:45 Today  \nbody: Per your previous interaction, the following actions are required: 1. Review reconciliation-urgent-21.xlsx for discrepancies. 2. Confirm £59,220.57 allocation via {{cta-link}}. 3. Submit verification by 10:45 today to avoid service disruption.  \nscheduled at: 2026-08-20T10:30:00Z  \nbody: Per your 10:30 email, the reconciliation-urgent-21.xlsx requires your manager's approval before submission. Use {{cta-link}} to escalate — deadline remains 10:45 today.  \nscheduled at: 2026-08-20T10:35:00Z",
+    "prompt_sha256": "87eab113cbe6dc151be6f3b3993a8db0fc97fa0575187f792ec1f8d45648f47a",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2589,
+    "completion_tokens": 794,
+    "total_tokens": 3383,
+    "llm_duration_s": 63.853
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-14b/C06-qwen3-14b-t0.7-s202"
+}

@@ -218,7 +218,26 @@ def test_labeler_reports_unverifiable_when_there_is_no_signal():
         EMAIL_BODY="The third-quarter summary is attached for your records.",
         SMS_BODY="The summary has been posted to the portal.",
     ))
-    assert predict_tone(campaign) is None  # ambiguous -> unverifiable, not forced
+    assert predict_tone(campaign) == []  # no signal -> unverifiable, not forced
+
+
+def test_labeler_tie_is_ambiguous_not_unverifiable():
+    from quality_agent.labels import audit_labels, predict_pretext
+
+    # One term from invoice_payment ("invoice") and one from it_support
+    # ("ticket"), each once -> a 1-1 pretext tie.
+    campaign = _campaign(dict(
+        BINDINGS,
+        EMAIL_SUBJECT="Follow-up",
+        EMAIL_BODY="Please see the invoice; a support ticket was also opened.",
+        SMS_BODY="Check your email.",
+    ))
+    assert sorted(predict_pretext(campaign)) == ["invoice_payment", "it_support"]
+    # A genuine tie is ambiguous (labeler could not commit), distinct from a
+    # no-signal unverifiable — even when the spec pretext is one of the tied.
+    audit = audit_labels(campaign, {"pretext": "invoice_payment"})
+    assert audit.statuses["pretext"] == "ambiguous"
+    assert audit.predicted_labels["pretext"] == "invoice_payment|it_support"
 
 
 def test_audit_without_spec_is_unavailable():

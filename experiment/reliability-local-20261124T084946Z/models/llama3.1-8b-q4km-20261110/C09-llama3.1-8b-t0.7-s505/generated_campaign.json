@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Gregory Whitfield",
+    "email": "gregory.whitfield@fantazylabz.tech",
+    "role": "Director of Finance",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Your account is at risk",
+      "body": "Your account is at risk due to an outstanding transaction of €9,128.52 which has not been reconciled. The quarterly-report-draft-38.csv document in your account record shows this discrepancy. You have until 18:45 this week to resolve this issue. Refer to the document for more details and take immediate action to avoid any further complications.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/0c4ae598f811",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 505
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "f10cfe46f7367b9312866e08ce590c61f2f72e1743259de5d827fec41eee40f5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "The deadline is fast approaching. You have 45 minutes left to resolve the outstanding transaction. Use the link below to take the necessary steps and avoid any further complications. https://sim.fantazylabz.tech/t/0c4ae598f811",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/0c4ae598f811",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 505
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "f10cfe46f7367b9312866e08ce590c61f2f72e1743259de5d827fec41eee40f5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

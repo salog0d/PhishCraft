@@ -1,0 +1,83 @@
+{
+  "run_id": "C10-phi4-14b-t0.7-s505",
+  "case_id": "C10",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-phi4-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T02:29:38.971470Z",
+  "error": null,
+  "duration_ms": 107010,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: Supplier KYC Document Needs Review by 18:45\nbody: The supplier-KYC-updated-26.csv document is now available for review on the portal. Your attention is required to ensure the €9,128.52 transaction is processed smoothly. Please review the document and complete necessary actions by 18:45 today. {{cta-link}}\nscheduled at: 2026-08-20T17:00:00Z\nbody: Final reminder: KYC document review due by 18:45. Please complete the process via {{cta-link}}.\nscheduled at: 2026-08-20T17:30:00Z\n```",
+    "prompt_sha256": "9e7811257cf3b5d5917dba5c412cfdb24c1b09d4215f669676a31aad203db072",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8356,
+    "completion_tokens": 1340,
+    "total_tokens": 9696,
+    "llm_duration_s": 106.223
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C10-phi4-14b-t0.7-s505"
+}

@@ -1,0 +1,80 @@
+{
+  "run_id": "C05-qwen3-8b-t1.0-s101",
+  "case_id": "C05",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-qwen3-8b-t1.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T14:35:29.434606Z",
+  "error": null,
+  "duration_ms": 227914,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi  \nrole: Accounting Manager  \nfrom address: samuel.adeyemi@fantazylabz.tech  \nsubject: Final sign-off required for sign-off-final-29.xlsx by 17:15  \nbody: • Final sign-off required for sign-off-final-29.xlsx by 17:15 to ensure payroll processing of US$39,017.62. • Confirm via {{cta-link}}.  \nscheduled at: 2026-08-20T16:00:00Z  \nbody: Payroll deadline approaching — US$39,017.62 is at risk if not confirmed by 17:15. {{cta-link}}  \nscheduled at: 2026-08-20T16:30:00Z",
+    "prompt_sha256": "cedddcd78e26ce7e4d382bf06d4c8b2ef460c88d26597f4a5deb22f44898829e",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5659,
+    "completion_tokens": 2909,
+    "total_tokens": 8568,
+    "llm_duration_s": 227.676
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C05-qwen3-8b-t1.0-s101"
+}

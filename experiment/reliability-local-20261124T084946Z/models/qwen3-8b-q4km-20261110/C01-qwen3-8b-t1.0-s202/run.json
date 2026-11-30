@@ -1,0 +1,84 @@
+{
+  "run_id": "C01-qwen3-8b-t1.0-s202",
+  "case_id": "C01",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-qwen3-8b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T09:48:42.659083Z",
+  "error": null,
+  "duration_ms": 351530,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi  \nrole: Accounting Manager  \nfrom address: samuel.adeyemi@fantazylabz.tech  \nsubject: Approval Required by 10:45 AM – approval-draft-29.xlsx  \nbody: Re: Final Approval Needed for Q3 Budget. Review the attached document, confirm compliance, and click {{cta-link}} by 10:45 AM. Non-compliance may delay quarterly reporting.  \nscheduled at: 2026-08-20T10:00:00Z  \nbody: SMS follow-up: Deadline approaching — approval-draft-29.xlsx requires final sign-off via {{cta-link}} before 10:45 AM.  \nscheduled at: 2026-08-20T10:15:00Z",
+    "prompt_sha256": "ea0fd18cd0c6b3961375eee1265d9decce0ace0e4d13b568d61b1d0d631c70a9",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8673,
+    "completion_tokens": 4005,
+    "total_tokens": 12678,
+    "llm_duration_s": 351.014
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C01-qwen3-8b-t1.0-s202"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "C08-llama3.1-8b-t1.0-s303",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:58:41.257896Z",
+  "error": null,
+  "duration_ms": 83944,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Campaign: q3-awareness-2026\n### Pretext: package_delivery\n### Tone: neutral\n### Difficulty: medium\n### Language: en\n\n### Message 1: Email\n\n- display name: SwiftShip Logistics — Package Notifications\n- role: (not specified)\n- from address: notifications@swiftship.example\n- subject: Package Update for Refund Batch 6\n- body: The package delivery for the refund batch updated 6.pdf has been rescheduled. Please find the new details below. This is a routine update for your review, and we appreciate your cooperation. You can track your package status online.\nscheduled at: 2026-08-20T09:00:00Z\n\n### Message 2: SMS\n\n- body: New package tracking information added; a US$54,901.60 refund batch update is still processing at the warehouse and needs a review before 16:30 by Friday; you can verify the status of your delivery via {{cta-link}}.\nscheduled at: 2026-08-20T14:00:00Z",
+    "prompt_sha256": "534d89ca6600901298143d013b866db7e7f8358d2c71549311fdb939de527a9f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8464,
+    "completion_tokens": 834,
+    "total_tokens": 9298,
+    "llm_duration_s": 82.718
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t1.0-s303"
+}

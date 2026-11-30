@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Meridian Bank — Security Alerts",
+    "email": "alerts@meridianbank.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "bruno.costa@fantazylabz.tech",
+    "full_name": "Bruno Costa",
+    "role": "IT Support Specialist",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": "Urgent: Account Suspension Imminent",
+      "body": "Bruno Costa, your account is at risk of suspension due to suspicious activity. Immediate action is required to review the login-final-7.xlsx document. Please secure your account by following the steps outlined in the message before 16:00 today. Visit https://sim.fantazylabz.tech/t/5bb4b991d8e5 to proceed.",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Reactivate Account"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "461939ea8b5c4231cb7d032f36b8f3ccadfc734b5bffbfb3db688c959cb9c1a3",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Bruno, your prompt action is needed to prevent account suspension. Access login-final-7.xlsx to verify transactions. Use https://sim.fantazylabz.tech/t/5bb4b991d8e5 immediately.",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/5bb4b991d8e5",
+        "button_label": "Reactivate Account"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "phi4:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 404
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "461939ea8b5c4231cb7d032f36b8f3ccadfc734b5bffbfb3db688c959cb9c1a3",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

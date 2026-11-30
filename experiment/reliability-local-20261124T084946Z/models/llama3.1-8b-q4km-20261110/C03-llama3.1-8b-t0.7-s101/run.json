@@ -1,0 +1,83 @@
+{
+  "run_id": "C03-llama3.1-8b-t0.7-s101",
+  "case_id": "C03",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "account_suspension",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C03-llama3.1-8b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "account_suspension",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:20:22.432362Z",
+  "error": null,
+  "duration_ms": 99645,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### System: \nCampaign q3-awareness-2026, pretext=account_suspension, tone=urgent, difficulty=hard, language=en.\n\n### User:\nRecipient: Bruno Costa (IT Support Specialist, IT).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/8def6f4aa449.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: Meridian Bank — Security Alerts\n- role: (not specified)\n- from address: alerts@meridianbank.example\n\nVariation axes for THIS campaign (derived from seed 101):\n- email opener style: context-first\n- email structure: bulleted action list\n- urgency style: deadline implied\n- email body ≤ 40 words\n- SMS angle: channel-switch acknowledgement\n- a concrete deadline to name: 17:15 immediately\n- a concrete document name to cite: access-final-14.pdf\n\n### System:\nHere is the requested message in the exact 8-line format:\n\ndisplay name: Meridian Bank — Security Alerts\nrole: (not specified)\nfrom address: alerts@meridianbank.example\nsubject: Immediate Action Required: Account Suspension\nbody: Your account has been flagged for suspicious activity. Please take the following actions immediately to avoid suspension:\n• Review access-final-14.pdf for more information\n• Use {{cta-link}} to resolve the issue\nscheduled at: 2026-08-20T14:00:00Z\nbody: We've received your request to resolve the issue. Please note that you still have 1 hour and 15 minutes to resolve this before the suspension takes effect.\nscheduled at: 2026-08-20T15:00:00Z",
+    "prompt_sha256": "c0280c57c67088ebc01225eb143cac9e523c0dd3fcbcdc42d995916dd124e2df",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8353,
+    "completion_tokens": 924,
+    "total_tokens": 9277,
+    "llm_duration_s": 98.634
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "account_suspension",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "account_suspension|shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C03-llama3.1-8b-t0.7-s101"
+}

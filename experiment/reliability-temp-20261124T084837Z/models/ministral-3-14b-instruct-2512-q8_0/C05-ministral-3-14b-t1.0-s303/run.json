@@ -1,0 +1,81 @@
+{
+  "run_id": "C05-ministral-3-14b-t1.0-s303",
+  "case_id": "C05",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-ministral-3-14b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T04:20:28.177140Z",
+  "error": null,
+  "duration_ms": 65099,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Payroll update: approval-urgent-6.pdf pending\nbody: Rebecca, the latest payroll review references approval-urgent-6.pdf — the draft reflects a total gross adjustment of £21,870.52 for Q3 reconciliation, and the team is cross-referencing with your team’s ledger. Confirm alignment via {{cta-link}} for finalization before payroll.\nscheduled at: 2026-11-25T11:00:00Z\nbody: Cross-check complete — a £340.20 variance was noted in section 4B against your team’s records. Verify via {{cta-link}} before we submit at 16:30.\nscheduled at: 2026-11-25T13:00:00Z\n```",
+    "prompt_sha256": "d2995a0f9d2ce7a6f28964c7d73e2bad129a117572083b5da4ceed804ccd15bb",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 6830,
+    "completion_tokens": 794,
+    "total_tokens": 7624,
+    "llm_duration_s": 64.79
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C05-ministral-3-14b-t1.0-s303"
+}

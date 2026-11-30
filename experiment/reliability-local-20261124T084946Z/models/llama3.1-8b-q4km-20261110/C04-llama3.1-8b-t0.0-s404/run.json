@@ -1,0 +1,84 @@
+{
+  "run_id": "C04-llama3.1-8b-t0.0-s404",
+  "case_id": "C04",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-llama3.1-8b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:32:19.721642Z",
+  "error": null,
+  "duration_ms": 202493,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Password reset deadline: 16:00 tomorrow\nbody: Dear Natalia, we have initiated a password reset for your account. Please find the login-final-7.xlsx document attached for reference. You have until 16:00 tomorrow to complete the reset. If you have any issues, please reach out to us.\nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: \n```\n\n### SMS\n\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: \nbody: Reminder: login-final-7.xlsx is still pending your review. Please use the link to complete the reset before the deadline.\nscheduled at: 2026-08-20T15:00:00Z\nbody: \nscheduled at: \n```",
+    "prompt_sha256": "0ab5a985e2315d85e17297d741162c3970b6becff24bf38fa2ba729e970ddf62",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 10949,
+    "completion_tokens": 2945,
+    "total_tokens": 13894,
+    "llm_duration_s": 202.011
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "loop_detection"
+    ],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C04-llama3.1-8b-t0.0-s404"
+}

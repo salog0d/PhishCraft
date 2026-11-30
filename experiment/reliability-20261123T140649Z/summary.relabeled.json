@@ -1,0 +1,295 @@
+{
+  "compliance": {
+    "ministral-3:14b-instruct-2512-q8_0 @ 0.0": {
+      "total": 50,
+      "completed": 50,
+      "failed_or_timeout": 0,
+      "all_passed": 50,
+      "compliance_rate_among_completed": 1.0,
+      "compliance_ci95": [
+        0.9286,
+        1.0
+      ]
+    },
+    "phi4:14b @ 0.0": {
+      "total": 50,
+      "completed": 50,
+      "failed_or_timeout": 0,
+      "all_passed": 50,
+      "compliance_rate_among_completed": 1.0,
+      "compliance_ci95": [
+        0.9286,
+        1.0
+      ]
+    },
+    "qwen3:14b @ 0.0": {
+      "total": 50,
+      "completed": 50,
+      "failed_or_timeout": 0,
+      "all_passed": 50,
+      "compliance_rate_among_completed": 1.0,
+      "compliance_ci95": [
+        0.9286,
+        1.0
+      ]
+    }
+  },
+  "errors_by_constraint": {},
+  "effort": {
+    "ministral-3:14b-instruct-2512-q8_0 @ 0.0": {
+      "runs": 50,
+      "mean_parse_attempts": 1.0,
+      "mean_refine_rounds": 1.44,
+      "refined_runs": 39,
+      "refinements_improved": 12,
+      "mean_total_tokens": 9552.7,
+      "mean_duration_s": 87.5,
+      "critic_calls": 72
+    },
+    "phi4:14b @ 0.0": {
+      "runs": 50,
+      "mean_parse_attempts": 1.0,
+      "mean_refine_rounds": 1.52,
+      "refined_runs": 42,
+      "refinements_improved": 15,
+      "mean_total_tokens": 8069.0,
+      "mean_duration_s": 106.0,
+      "critic_calls": 76
+    },
+    "qwen3:14b @ 0.0": {
+      "runs": 50,
+      "mean_parse_attempts": 1.0,
+      "mean_refine_rounds": 1.6,
+      "refined_runs": 43,
+      "refinements_improved": 13,
+      "mean_total_tokens": 10624.1,
+      "mean_duration_s": 314.9,
+      "critic_calls": 80
+    }
+  },
+  "structural_flags": {
+    "ministral-3:14b-instruct-2512-q8_0 @ 0.0": {
+      "flagged": 2,
+      "total": 50,
+      "flag_rate": 0.04,
+      "flag_rate_ci95": [
+        0.011,
+        0.1346
+      ]
+    },
+    "phi4:14b @ 0.0": {
+      "flagged": 0,
+      "total": 50,
+      "flag_rate": 0.0,
+      "flag_rate_ci95": [
+        0.0,
+        0.0714
+      ]
+    },
+    "qwen3:14b @ 0.0": {
+      "flagged": 1,
+      "total": 50,
+      "flag_rate": 0.02,
+      "flag_rate_ci95": [
+        0.0035,
+        0.105
+      ]
+    }
+  },
+  "spec_compliance": {
+    "ministral-3:14b-instruct-2512-q8_0 @ 0.0": {
+      "difficulty": {
+        "ok": 26,
+        "mismatch": 24,
+        "unverifiable": 0,
+        "ambiguous": 0,
+        "total": 50,
+        "match_rate": 0.52,
+        "match_rate_ci95": [
+          0.3851,
+          0.652
+        ]
+      },
+      "pretext": {
+        "ok": 16,
+        "mismatch": 15,
+        "unverifiable": 15,
+        "ambiguous": 4,
+        "total": 50,
+        "match_rate": 0.32,
+        "match_rate_ci95": [
+          0.2076,
+          0.4581
+        ]
+      },
+      "tone": {
+        "ok": 27,
+        "mismatch": 7,
+        "unverifiable": 13,
+        "ambiguous": 3,
+        "total": 50,
+        "match_rate": 0.54,
+        "match_rate_ci95": [
+          0.404,
+          0.6703
+        ]
+      }
+    },
+    "phi4:14b @ 0.0": {
+      "difficulty": {
+        "ok": 20,
+        "mismatch": 30,
+        "unverifiable": 0,
+        "ambiguous": 0,
+        "total": 50,
+        "match_rate": 0.4,
+        "match_rate_ci95": [
+          0.2761,
+          0.5382
+        ]
+      },
+      "pretext": {
+        "ok": 25,
+        "mismatch": 14,
+        "unverifiable": 9,
+        "ambiguous": 2,
+        "total": 50,
+        "match_rate": 0.5,
+        "match_rate_ci95": [
+          0.3664,
+          0.6336
+        ]
+      },
+      "tone": {
+        "ok": 27,
+        "mismatch": 5,
+        "unverifiable": 8,
+        "ambiguous": 10,
+        "total": 50,
+        "match_rate": 0.54,
+        "match_rate_ci95": [
+          0.404,
+          0.6703
+        ]
+      }
+    },
+    "qwen3:14b @ 0.0": {
+      "difficulty": {
+        "ok": 22,
+        "mismatch": 28,
+        "unverifiable": 0,
+        "ambiguous": 0,
+        "total": 50,
+        "match_rate": 0.44,
+        "match_rate_ci95": [
+          0.3116,
+          0.5769
+        ]
+      },
+      "pretext": {
+        "ok": 27,
+        "mismatch": 9,
+        "unverifiable": 6,
+        "ambiguous": 8,
+        "total": 50,
+        "match_rate": 0.54,
+        "match_rate_ci95": [
+          0.404,
+          0.6703
+        ]
+      },
+      "tone": {
+        "ok": 24,
+        "mismatch": 14,
+        "unverifiable": 5,
+        "ambiguous": 7,
+        "total": 50,
+        "match_rate": 0.48,
+        "match_rate_ci95": [
+          0.348,
+          0.6149
+        ]
+      }
+    }
+  },
+  "achieved_distribution": {
+    "ministral-3:14b-instruct-2512-q8_0 @ 0.0": {
+      "difficulty": {
+        "easy": 8,
+        "hard": 17,
+        "medium": 25
+      },
+      "pretext": {
+        "account_suspension": 8,
+        "account_suspension|password_reset": 1,
+        "executive_request": 2,
+        "executive_request|hr_notice": 1,
+        "hr_notice": 3,
+        "hr_notice|shared_document": 1,
+        "invoice_payment": 2,
+        "invoice_payment|shared_document": 1,
+        "package_delivery": 2,
+        "password_reset": 5,
+        "shared_document": 9
+      },
+      "tone": {
+        "authoritative": 15,
+        "authoritative|urgent": 3,
+        "neutral": 1,
+        "urgent": 18
+      }
+    },
+    "phi4:14b @ 0.0": {
+      "difficulty": {
+        "easy": 16,
+        "hard": 12,
+        "medium": 22
+      },
+      "pretext": {
+        "account_suspension": 4,
+        "executive_request": 4,
+        "hr_notice": 2,
+        "hr_notice|invoice_payment": 1,
+        "invoice_payment": 2,
+        "it_support": 1,
+        "package_delivery": 3,
+        "package_delivery|shared_document": 1,
+        "password_reset": 6,
+        "shared_document": 17
+      },
+      "tone": {
+        "authoritative": 17,
+        "authoritative|neutral": 1,
+        "authoritative|urgent": 9,
+        "neutral": 3,
+        "urgent": 12
+      }
+    },
+    "qwen3:14b @ 0.0": {
+      "difficulty": {
+        "easy": 15,
+        "hard": 17,
+        "medium": 18
+      },
+      "pretext": {
+        "account_suspension": 5,
+        "account_suspension|hr_notice|shared_document": 1,
+        "account_suspension|shared_document": 2,
+        "executive_request": 3,
+        "executive_request|hr_notice": 1,
+        "executive_request|shared_document": 1,
+        "hr_notice": 3,
+        "hr_notice|shared_document": 3,
+        "invoice_payment": 4,
+        "package_delivery": 4,
+        "password_reset": 5,
+        "shared_document": 12
+      },
+      "tone": {
+        "authoritative": 25,
+        "authoritative|urgent": 7,
+        "urgent": 13
+      }
+    }
+  }
+}

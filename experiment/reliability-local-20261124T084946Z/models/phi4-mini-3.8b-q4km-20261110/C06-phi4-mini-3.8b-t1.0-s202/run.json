@@ -1,0 +1,82 @@
+{
+  "run_id": "C06-phi4-mini-3.8b-t1.0-s202",
+  "case_id": "C06",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-phi4-mini-3.8b-t1.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:33:09.510522Z",
+  "error": null,
+  "duration_ms": 51771,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Re: SSO access confirmation\nbody: Thank you for your prompt action on the SSO issue. Please confirm the sign-off as requested via {{cta-link}} to ensure your credentials are up-to-date.\nscheduled at: 2026-08-21T09:00:00Z\nbody: Re: Your SSO sign-off request for today. Please confirm via {{cta-link}} before 10:45 to avoid any disruptions.\nscheduled at: 2026-08-21T09:05:00Z\n```",
+    "prompt_sha256": "87eab113cbe6dc151be6f3b3993a8db0fc97fa0575187f792ec1f8d45648f47a",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8482,
+    "completion_tokens": 736,
+    "total_tokens": 9218,
+    "llm_duration_s": 51.222
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C06-phi4-mini-3.8b-t1.0-s202"
+}

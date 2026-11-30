@@ -1,0 +1,85 @@
+{
+  "run_id": "C04-ministral-3-14b-t0.0-s505",
+  "case_id": "C04",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.0,
+  "seed": 505,
+  "pretext": "password_reset",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C04-ministral-3-14b-t0.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "password_reset",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T20:27:38.232696Z",
+  "error": null,
+  "duration_ms": 123664,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Profile update required for access\nbody: Your profile-urgent-23.xlsx record shows pending updates to maintain system access. To avoid disruption, complete the verification process by 18:45 tomorrow via {{cta-link}}. This ensures uninterrupted access to shared resources.\nscheduled at: 2026-11-23T10:00:00Z\nbody: Reminder: The verification window closes at 18:45. Unverified profiles will lose access to the shared drive starting tomorrow.\nscheduled at: 2026-11-23T17:30:00Z\n```",
+    "prompt_sha256": "0dc5cbf6955e920425e5a54f9388e445364870794a204287340bcf4975f38345",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 10519,
+    "completion_tokens": 1642,
+    "total_tokens": 12161,
+    "llm_duration_s": 122.765
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "password_reset",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C04-ministral-3-14b-t0.0-s505"
+}

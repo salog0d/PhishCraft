@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Gregory Whitfield",
+    "email": "gregory.whitfield@fantazylabz.tech",
+    "role": "Director of Finance",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Urgent: Immediate Action Needed",
+      "body": "Reference: prior discussion on board-pack-urgent-21.xlsx. Verify £59,220.57 allocation by 10:45 today: 1) Open attached document 2) Confirm figures 3) Submit via https://sim.fantazylabz.tech/t/4c5a6d168433. Failure to act will delay Q3 reporting.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/4c5a6d168433",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 202
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "f4023bbcd725277664c0e2451716ded1ab0de9857f955f8eb778b4dba10a7ebc",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Document verification window closes in 45 minutes. Confirm £59,220.57 allocation now — unresolved discrepancies will trigger manual audit per finance policy. https://sim.fantazylabz.tech/t/4c5a6d168433",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/4c5a6d168433",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 202
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "f4023bbcd725277664c0e2451716ded1ab0de9857f955f8eb778b4dba10a7ebc",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

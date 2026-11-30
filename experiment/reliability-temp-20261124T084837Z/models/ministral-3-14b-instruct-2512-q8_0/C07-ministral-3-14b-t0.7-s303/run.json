@@ -1,0 +1,82 @@
+{
+  "run_id": "C07-ministral-3-14b-t0.7-s303",
+  "case_id": "C07",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-ministral-3-14b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T05:05:14.668701Z",
+  "error": null,
+  "duration_ms": 13921,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "- display name: People Operations\n- role: People Operations\n- from address: peopleops@fantazylabz.tech\n- subject: Review: Updated refund batch details\n- body: Rebecca, the updated refund batch totaling US$54,901.60 is ready for your review. Attached is the updated document, *refund-batch-updated-6.pdf*, per the team lead’s request. Confirm approval by 16:30 this Friday to proceed with processing. {{cta-link}}\n- scheduled at: 2026-11-25T10:00:00Z\n- body: Batch approval still pending—let me know if you’ve reviewed the updated *refund-batch-updated-6.pdf*. Deadline remains 16:30.\n- scheduled at: 2026-11-25T11:30:00Z",
+    "prompt_sha256": "730462e291a286ea78c9abb956d3550075326ebe87b1940bd07429ff14d8d839",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3218,
+    "completion_tokens": 202,
+    "total_tokens": 3420,
+    "llm_duration_s": 13.897
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C07-ministral-3-14b-t0.7-s303"
+}

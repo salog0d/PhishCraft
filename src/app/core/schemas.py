@@ -662,7 +662,12 @@ class QualityReport(BaseModel):
     PERSISTENCE: ClassVar["PersistencePolicy"]
 
     campaign_id: CampaignId
-    spec_id: Optional[str] = Field(default=None, max_length=40)
+    # ponytail: 80 fits the full frozen model tag in the spec_id (e.g.
+    # C01-ministral-3:14b-instruct-2512-q8_0-t0.0-s101 = 48 chars). The old
+    # cap of 40 rejected any long-tag model, so every run failed at the quality
+    # scan with a generation_error. spec_id is an internal run id, not a trust
+    # boundary — raise the cap higher if tags ever grow past this.
+    spec_id: Optional[str] = Field(default=None, max_length=80)
     pretext: Optional[str] = Field(default=None, max_length=40)
     results: list[QualityCheckResult] = Field(..., min_length=1)
     label_audit: LabelAudit = Field(default_factory=LabelAudit)

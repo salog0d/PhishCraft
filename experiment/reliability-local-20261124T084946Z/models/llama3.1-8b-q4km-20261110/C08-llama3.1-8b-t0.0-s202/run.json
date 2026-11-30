@@ -1,0 +1,84 @@
+{
+  "run_id": "C08-llama3.1-8b-t0.0-s202",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T22:39:33.682095Z",
+  "error": null,
+  "duration_ms": 66031,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Package delivery update for reconciliation-urgent-21.xlsx\nbody: A package containing reconciliation-urgent-21.xlsx has been dispatched to your location. The estimated delivery time is before 10:45 today. Please review the attached document and let us know if you have any questions. You can track the package status via {{cta-link}}.\nscheduled at: 2026-08-20T09:00:00Z\n```\n\n### SMS\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nbody: Package delivered. Please review reconciliation-urgent-21.xlsx and confirm receipt via the link provided earlier.\nscheduled at: 2026-08-20T10:45:00Z\n```",
+    "prompt_sha256": "8a628865d0e16339e6ba11d12f420e69c22777dbe170d9e67f78b7e0c5cb2031",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8437,
+    "completion_tokens": 730,
+    "total_tokens": 9167,
+    "llm_duration_s": 65.569
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "invoice_payment|shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t0.0-s202"
+}

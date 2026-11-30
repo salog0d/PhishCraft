@@ -1,0 +1,81 @@
+{
+  "run_id": "C10-llama3.1-8b-t0.0-s202",
+  "case_id": "C10",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-llama3.1-8b-t0.0-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:20:07.631438Z",
+  "error": null,
+  "duration_ms": 87519,
+  "run_info": {
+    "n_attempts": 4,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: IT Support Required\nbody: Urgent: IT Support Required. Reconciliation-urgent-21.xlsx attached. Deadline 10:45 today. Action list: \n• Review attached document for discrepancies\n• Resolve all outstanding issues by deadline\n• Use {{cta-link}} to validate SSO access\nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: 2026-08-20T09:15:00Z\n```\n\n### SMS\n\n```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: \nbody: Urgent: IT Support Required. Reconciliation-urgent-21.xlsx attached. Deadline 10:45 today. Action list: \n• Review attached document for discrepancies\n• Resolve all outstanding issues by deadline\n• Use {{cta-link}} to validate SSO access. £59,220.57 discrepancy found in attached document.\nscheduled at: 2026-08-20T09:30:00Z\nbody: \nscheduled at: 2026-08-20T09:45:00Z\n```",
+    "prompt_sha256": "caa45463522d2af6b10c921072df44c85985ac847515b18f0ccec9287b21a2d4",
+    "generator_calls": 4,
+    "critic_calls": 2,
+    "prompt_tokens": 10993,
+    "completion_tokens": 982,
+    "total_tokens": 11975,
+    "llm_duration_s": 86.894
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C10-llama3.1-8b-t0.0-s202"
+}

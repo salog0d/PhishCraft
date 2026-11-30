@@ -1,0 +1,80 @@
+{
+  "run_id": "C07-qwen3-8b-t1.0-s505",
+  "case_id": "C07",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-qwen3-8b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T16:47:03.237954Z",
+  "error": null,
+  "duration_ms": 58424,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: People Operations  \nrole: People Operations  \nfrom address: peopleops@fantazylabz.tech  \nsubject: Urgent Action Required: Supplier KYC Update  \nbody: The supplier-KYC-updated-26.csv file contains €9,128.52 in pending payments. Final review is due by 18:45 today to avoid processing delays. {{cta-link}}  \nscheduled at: 2026-08-20T16:30:00Z  \nbody: Payment suspension confirmed — unresolved discrepancies in the file could delay settlement. Confirm compliance via {{cta-link}} before 18:45.  \nscheduled at: 2026-08-20T17:00:00Z",
+    "prompt_sha256": "681fe0575d6a9161ae7b759a3538a16fe034c3f9e458a57170e9ef43b252c474",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2584,
+    "completion_tokens": 556,
+    "total_tokens": 3140,
+    "llm_duration_s": 58.413
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C07-qwen3-8b-t1.0-s505"
+}

@@ -1,0 +1,80 @@
+{
+  "run_id": "C05-phi4-14b-t1.0-s505",
+  "case_id": "C05",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-phi4-14b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:41:30.978884Z",
+  "error": null,
+  "duration_ms": 15552,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Review of Quarterly-Report-Draft-38.csv Needed\nbody: Dear Rebecca, the quarterly-report-draft-38.csv, totaling €9,128.52, requires your review. Your insights are valuable to finalize it. Please access the document via {{cta-link}}.\nscheduled at: 2026-08-20T17:00:00Z\nbody: Reminder: your review of quarterly-report-draft-38.csv is needed by 18:45 today. Please proceed via {{cta-link}}.\nscheduled at: 2026-08-20T18:30:00Z\n```",
+    "prompt_sha256": "aca72107bd8184b46d7085533cbaa774226f38c17305aa1646fffa5e34d241a3",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2506,
+    "completion_tokens": 159,
+    "total_tokens": 2665,
+    "llm_duration_s": 15.533
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C05-phi4-14b-t1.0-s505"
+}

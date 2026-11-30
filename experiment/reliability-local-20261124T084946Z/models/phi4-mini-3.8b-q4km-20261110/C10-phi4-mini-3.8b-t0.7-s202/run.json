@@ -1,0 +1,80 @@
+{
+  "run_id": "C10-phi4-mini-3.8b-t0.7-s202",
+  "case_id": "C10",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 202,
+  "pretext": "it_support",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 25,
+  "config": {
+    "spec_id": "C10-phi4-mini-3.8b-t0.7-s202",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 202,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 25,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 202
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:12:28.046564Z",
+  "error": null,
+  "duration_ms": 27135,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Urgent: Reconciliation Needed Before 10:45\nbody: Natalia, please review the attached reconciliation-urgent-21.xlsx and confirm completion before 10:45 today. Your timely action is required to avoid penalties.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Natalia, I've just sent you an urgent email about the reconciliation-urgent-21.xlsx. Please confirm your action before 10:45 today.\nscheduled at: 2026-08-20T09:05:00Z\n```\n\n```\ndisplay name: Natalia Popov\nrole: IT Manager\nfrom address: natalia.popov@fantazylabz.tech\nbody: Thanks for the heads-up. I'll review the reconciliation-urgent-21.xlsx as soon as possible and confirm completion before 10:45 today.\nscheduled at: 2026-08-20T09:10:00Z\n```",
+    "prompt_sha256": "caa45463522d2af6b10c921072df44c85985ac847515b18f0ccec9287b21a2d4",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2506,
+    "completion_tokens": 224,
+    "total_tokens": 2730,
+    "llm_duration_s": 27.123
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C10-phi4-mini-3.8b-t0.7-s202"
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "C08-phi4-14b-t0.7-s505",
+  "case_id": "C08",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-phi4-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:53:14.296606Z",
+  "error": null,
+  "duration_ms": 9361,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\nsubject: Updated Supplier KYC Document Available\nbody: The latest supplier-KYC-updated-26.csv is now available for review. Ensure your records match the details within the attached document. A timely review is essential for continued seamless operations.\nscheduled at: 2026-08-20T16:00:00Z\nbody: Reminder: The review deadline is 18:45 today. Please use {{cta-link}} to complete this task.\nscheduled at: 2026-08-20T17:30:00Z\n```",
+    "prompt_sha256": "fcdcfde272f7ec507e620ec52ff5cf9e69ba75aec8ca4a734662fc0f820de563",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2504,
+    "completion_tokens": 138,
+    "total_tokens": 2642,
+    "llm_duration_s": 9.351
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C08-phi4-14b-t0.7-s505"
+}

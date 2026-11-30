@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Meridian Bank — Security Alerts",
+    "email": "alerts@meridianbank.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "bruno.costa@fantazylabz.tech",
+    "full_name": "Bruno Costa",
+    "role": "IT Support Specialist",
+    "department": "IT"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": "Urgent: Immediate Action Needed – Account Suspension Imminent",
+      "body": "Your account has been flagged for suspicious activity. Review the steps below immediately: 1. Download security-final-29.xlsx. 2. Complete verification. 3. Submit via https://sim.fantazylabz.tech/t/4c5a6d168433 before 10:45 today.",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/4c5a6d168433",
+        "button_label": "Reactivate Account"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 202
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "3ebb3d808391a92cc53704003bfe96b1edf5d180d9b51844e70f58eae1ae9b4a",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Meridian Bank — Security Alerts",
+        "from_address": "alerts@meridianbank.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Bruno, your verification is pending. The security-final-29.xlsx requires your immediate submission. Failure to comply by 10:45 today will result in account suspension. Use https://sim.fantazylabz.tech/t/4c5a6d168433 now.",
+      "call_to_action": {
+        "type": "enter_credentials",
+        "landing_url": "https://sim.fantazylabz.tech/t/4c5a6d168433",
+        "button_label": "Reactivate Account"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 202
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "3ebb3d808391a92cc53704003bfe96b1edf5d180d9b51844e70f58eae1ae9b4a",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

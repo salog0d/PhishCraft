@@ -1,0 +1,79 @@
+{
+  "run_id": "C05-ministral-3-14b-t0.7-s505",
+  "case_id": "C05",
+  "model": "ministral-3:14b-instruct-2512-q8_0",
+  "temperature": 0.7,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-ministral-3-14b-t0.7-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "ministral-3:14b-instruct-2512-q8_0",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T04:16:08.752461Z",
+  "error": null,
+  "duration_ms": 16194,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Review of quarterly-report-draft-38.csv by end-of-week\nbody: The quarterly report draft (€9,128.52 discrepancy noted) requires your review to finalize the week’s consolidated submission. The file is available via the secure link for reconciliation by **18:45 this week** — no further updates to this version will be made after that time. Your input is needed to avoid delays in final approval. {{cta-link}}\nscheduled at: 2026-11-25T10:00:00Z\nbody: The draft has been flagged for review by Finance Ops; the €9,128.52 adjustment is pending your confirmation before the 18:45 deadline to clear approvals.\nscheduled at: 2026-11-25T11:30:00Z",
+    "prompt_sha256": "aca72107bd8184b46d7085533cbaa774226f38c17305aa1646fffa5e34d241a3",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 3217,
+    "completion_tokens": 227,
+    "total_tokens": 3444,
+    "llm_duration_s": 16.172
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/ministral-3-14b-instruct-2512-q8_0/C05-ministral-3-14b-t0.7-s505"
+}

@@ -1,0 +1,83 @@
+{
+  "run_id": "C09-qwen3-14b-t1.0-s505",
+  "case_id": "C09",
+  "model": "qwen3:14b",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-qwen3-14b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T20:12:02.601406Z",
+  "error": null,
+  "duration_ms": 243966,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 1,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Gregory Whitfield  \nrole: Director of Finance  \nfrom address: gregory.whitfield@fantazylabz.tech  \nsubject: Final Action Required: Missing Document for Review by 18:45  \nbody: The quarterly-report-draft-38.csv requires your approval before the 18:45 deadline. This document includes a pending adjustment of €9,128.52 that must be validated immediately.  \nscheduled at: 2026-08-20T10:00:00Z  \nbody: Per your email, the report requires your input by 18:45. Failure to confirm will trigger a follow-up meeting with the CFO. Act now: {{cta-link}}  \nscheduled at: 2026-08-20T10:15:00Z",
+    "prompt_sha256": "7ac9b2a874ef78ac52bc60dbadda52e11bb92cef15a11aef0a85aff53282ae91",
+    "generator_calls": 2,
+    "critic_calls": 1,
+    "prompt_tokens": 5623,
+    "completion_tokens": 2414,
+    "total_tokens": 8037,
+    "llm_duration_s": 243.53
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-14b/C09-qwen3-14b-t1.0-s505"
+}

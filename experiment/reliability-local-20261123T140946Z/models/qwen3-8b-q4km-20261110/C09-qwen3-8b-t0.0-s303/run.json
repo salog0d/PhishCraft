@@ -1,0 +1,81 @@
+{
+  "run_id": "C09-qwen3-8b-t0.0-s303",
+  "case_id": "C09",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-qwen3-8b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T16:57:46.853663Z",
+  "error": null,
+  "duration_ms": 403799,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "- display name: Gregory Whitfield  \n- role: Director of Finance  \n- from address: gregory.whitfield@fantazylabz.tech  \n- subject: Urgent: Approval Required for £21,870.52  \n- body: Samuel, the document approval-urgent-6.pdf requires your sign-off for £21,870.52. Several colleagues have already approved, but your confirmation is needed to proceed. Please act promptly to avoid delays.  \n- scheduled at: 2026-08-20T10:00:00Z  \n- body: Samuel, the approval for approval-urgent-6.pdf is pending. To ensure timely processing, please confirm by 16:30 before payroll. Failure to act may result in payment delays.  \n- scheduled at: 2026-08-20T11:00:00Z",
+    "prompt_sha256": "3fcf1401afeff1e88af1b28a27fa27ffc50f4ad695d389f2366323d5e63da2aa",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8668,
+    "completion_tokens": 5270,
+    "total_tokens": 13938,
+    "llm_duration_s": 402.942
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C09-qwen3-8b-t0.0-s303"
+}

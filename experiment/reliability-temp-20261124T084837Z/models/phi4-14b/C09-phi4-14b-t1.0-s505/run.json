@@ -1,0 +1,81 @@
+{
+  "run_id": "C09-phi4-14b-t1.0-s505",
+  "case_id": "C09",
+  "model": "phi4:14b",
+  "temperature": 1.0,
+  "seed": 505,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-phi4-14b-t1.0-s505",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 505,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 505
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T02:13:42.850406Z",
+  "error": null,
+  "duration_ms": 11166,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Immediate review of quarterly-report-draft-38.csv needed\nbody: Urgent: The quarterly-report-draft-38.csv needs your review today. The file, containing the €9,128.52 balance adjustments, requires immediate attention. Please access it through {{cta-link}} and complete your review by 18:45.\nscheduled at: 2026-08-20T15:00:00Z\nbody: Reminder: The document review must be done by 18:45 today. Use {{cta-link}} now to ensure timely submission.\nscheduled at: 2026-08-20T16:30:00Z\n```",
+    "prompt_sha256": "7ac9b2a874ef78ac52bc60dbadda52e11bb92cef15a11aef0a85aff53282ae91",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2508,
+    "completion_tokens": 166,
+    "total_tokens": 2674,
+    "llm_duration_s": 11.149
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "ambiguous",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative|urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-14b/C09-phi4-14b-t1.0-s505"
+}

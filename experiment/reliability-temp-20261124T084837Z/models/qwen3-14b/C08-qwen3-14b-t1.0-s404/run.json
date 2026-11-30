@@ -1,0 +1,84 @@
+{
+  "run_id": "C08-qwen3-14b-t1.0-s404",
+  "case_id": "C08",
+  "model": "qwen3:14b",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-qwen3-14b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "qwen3:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T18:41:30.605135Z",
+  "error": null,
+  "duration_ms": 347921,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: SwiftShip Logistics — Package Notifications  \nrole:  \nfrom address: notifications@swiftship.example  \nsubject: Pending Shipment Requires Your Attention by 16:00 This Week  \nbody: A shipment valued at US$53,107.12 requires verification before 16:00 this week. The attached reconciliation-FY26-6.csv outlines details for your review. Action is required to avoid delays.  \nscheduled at: 2026-08-20T13:00:00Z  \nbody: The reconciliation-FY26-6.csv is ready for review — confirm by 16:00 today via {{cta-link}} to prevent processing hold.  \nscheduled at: 2026-08-20T14:30:00Z",
+    "prompt_sha256": "690f97ec575f95fdd4ad731f1d6869663e92db375aa7088246139b4ecdf2676f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8655,
+    "completion_tokens": 3075,
+    "total_tokens": 11730,
+    "llm_duration_s": 347.419
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/qwen3-14b/C08-qwen3-14b-t1.0-s404"
+}

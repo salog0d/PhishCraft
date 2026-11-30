@@ -1,0 +1,81 @@
+{
+  "run_id": "C07-phi4-14b-t0.7-s101",
+  "case_id": "C07",
+  "model": "phi4:14b",
+  "temperature": 0.7,
+  "seed": 101,
+  "pretext": "hr_notice",
+  "tone": "authoritative",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C07-phi4-14b-t0.7-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "hr_notice",
+    "tone": "authoritative",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4:14b",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T01:27:40.322687Z",
+  "error": null,
+  "duration_ms": 11722,
+  "run_info": {
+    "n_attempts": 1,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "```plaintext\ndisplay name: People Operations\nrole: People Operations\nfrom address: peopleops@fantazylabz.tech\nsubject: Urgent: Review and Action Required on Refund-Batch-Q4-22.pdf\nbody: Immediate attention needed for refund-batch-Q4-22.pdf: - Review the document by 17:15 tomorrow - Take necessary actions as per company policy - Non-compliance may impact your financial records - Further details at {{cta-link}}\nscheduled at: 2026-08-21T09:00:00Z\nbody: Acknowledged your email — please ensure review of refund-batch-Q4-22.pdf by 17:15 using {{cta-link}}. Any queries, contact People Operations.\nscheduled at: 2026-08-21T09:30:00Z\n```",
+    "prompt_sha256": "7ba721102f840ead84ea9507f1c558f6549d7767790414b3e674e2f4b4e0f49c",
+    "generator_calls": 1,
+    "critic_calls": 0,
+    "prompt_tokens": 2503,
+    "completion_tokens": 173,
+    "total_tokens": 2676,
+    "llm_duration_s": 11.699
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [],
+    "label_statuses": {
+      "pretext": "ambiguous",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice|shared_document",
+      "tone": "authoritative",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/phi4-14b/C07-phi4-14b-t0.7-s101"
+}

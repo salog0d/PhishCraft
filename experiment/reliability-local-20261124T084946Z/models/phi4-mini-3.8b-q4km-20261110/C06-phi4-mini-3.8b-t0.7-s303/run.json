@@ -1,0 +1,84 @@
+{
+  "run_id": "C06-phi4-mini-3.8b-t0.7-s303",
+  "case_id": "C06",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "it_support",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 41,
+  "config": {
+    "spec_id": "C06-phi4-mini-3.8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "it_support",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 41,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-25T00:30:02.686378Z",
+  "error": null,
+  "duration_ms": 54157,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "```\ndisplay name: IT Service Desk\nrole: IT Service Desk\nfrom address: helpdesk@fantazylabz.tech\nsubject: Q3 vendor statement available\nbody: The vendor statement for the third quarter has been posted to the portal and a summary of the outstanding line items is attached to your account record for reconciliation.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Portal sync complete — a new line item was added late yesterday and is awaiting your review.\nscheduled at: 2026-08-20T10:15:00Z\n```",
+    "prompt_sha256": "af40611ffbbd3a15a0b02fe6f3e90a62998420a8efdf290ef1c5619413f3fc02",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8465,
+    "completion_tokens": 875,
+    "total_tokens": 9340,
+    "llm_duration_s": 53.475
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "it_support",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C06-phi4-mini-3.8b-t0.7-s303"
+}

@@ -1,0 +1,81 @@
+{
+  "run_id": "C01-phi4-mini-3.8b-t0.0-s303",
+  "case_id": "C01",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 303,
+  "pretext": "executive_request",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C01-phi4-mini-3.8b-t0.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "executive_request",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:44:21.083953Z",
+  "error": null,
+  "duration_ms": 48970,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Urgent: Quarterly Report Draft Needs Your Attention\nbody: Rebecca, please review the quarterly report draft before 16:30. Your prompt feedback is crucial for our upcoming board meeting. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\nbody: Rebecca, please review the quarterly report draft before 16:30. Your prompt feedback is crucial for our upcoming board meeting. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\n\ndisplay name: Rebecca Stern\nrole: Staff Accountant, Finance\nfrom address: rachel.stern@fantazylabz.tech\nbody: Urgent: Quarterly Report Draft Needs Your Attention\nscheduled at: 2026-08-20T09:05:00Z\nbody: Urgent: Quarterly Report Draft Needs Your Attention\nscheduled at: 2026-08-20T09:05:00Z",
+    "prompt_sha256": "2a67bb2a3b158e979284f1c63c1a51820661a914a9c0e31dce5459ed57b433ce",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8381,
+    "completion_tokens": 786,
+    "total_tokens": 9167,
+    "llm_duration_s": 48.502
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "unverifiable",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "executive_request",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C01-phi4-mini-3.8b-t0.0-s303"
+}

@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "Gregory Whitfield",
+    "email": "gregory.whitfield@fantazylabz.tech",
+    "role": "Director of Finance",
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": "Urgent: Immediate Action Needed for Quarterly Report",
+      "body": "The quarterly-report-draft-38.csv requires your sign-off by 18:45 today. Failure to act will delay the finance review process. Complete the verification via https://sim.fantazylabz.tech/t/0c4ae598f811 immediately to avoid disruptions. €9,128.52 is pending resolution. Confirm access now to ensure accuracy.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/0c4ae598f811",
+        "button_label": "Open Document"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 505
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "f10cfe46f7367b9312866e08ce590c61f2f72e1743259de5d827fec41eee40f5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "Gregory Whitfield",
+        "from_address": "gregory.whitfield@fantazylabz.tech",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Reminder: the quarterly report needs your confirmation by 18:45. A new section was added since the email — verify via https://sim.fantazylabz.tech/t/0c4ae598f811 to prevent further delays.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/0c4ae598f811",
+        "button_label": "Open Document"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "qwen3:14b",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 505
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "f10cfe46f7367b9312866e08ce590c61f2f72e1743259de5d827fec41eee40f5",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}

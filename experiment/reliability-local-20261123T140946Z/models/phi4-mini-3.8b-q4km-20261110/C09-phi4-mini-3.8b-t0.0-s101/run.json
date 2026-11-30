@@ -1,0 +1,84 @@
+{
+  "run_id": "C09-phi4-mini-3.8b-t0.0-s101",
+  "case_id": "C09",
+  "model": "phi4-mini:3.8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 101,
+  "pretext": "shared_document",
+  "tone": "urgent",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C09-phi4-mini-3.8b-t0.0-s101",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "urgent",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 101,
+    "model": {
+      "family": "local",
+      "name": "phi4-mini:3.8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 101
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T19:10:47.281987Z",
+  "error": null,
+  "duration_ms": 40128,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "display name: Gregory Whitfield\nrole: Director of Finance\nfrom address: gregory.whitfield@fantazylabz.tech\nsubject: Urgent: Finalize Payroll Sign-off\nbody: Please review and sign-off the final payroll document before 17:15. Deadline for sign-off-final-29.xlsx is approaching. Confirm via {{cta-link}}.\nscheduled at: 2026-08-20T09:00:00Z\nbody: Payroll sign-off received for other items. Please confirm via {{cta-link}} for sign-off-final-29.xlsx before 17:15.\nscheduled at: 2026-08-20T09:15:00Z",
+    "prompt_sha256": "14fbc4090cd147fcce8d9a3576997ea51b6611adb1442d0d7d10322a0598c865",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8413,
+    "completion_tokens": 697,
+    "total_tokens": 9110,
+    "llm_duration_s": 39.462
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext",
+      "tone"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "mismatch",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "executive_request",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/phi4-mini-3.8b-q4km-20261110/C09-phi4-mini-3.8b-t0.0-s101"
+}

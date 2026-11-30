@@ -1,0 +1,86 @@
+{
+  "run_id": "C02-qwen3-8b-t1.0-s303",
+  "case_id": "C02",
+  "model": "qwen3:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 303,
+  "pretext": "invoice_payment",
+  "tone": "authoritative",
+  "difficulty": "hard",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C02-qwen3-8b-t1.0-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "invoice_payment",
+    "tone": "authoritative",
+    "difficulty": "hard",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "qwen3:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T11:12:54.823117Z",
+  "error": null,
+  "duration_ms": 385286,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "display name: Northwind Supplies — Accounts Payable  \nrole: (not specified)  \nfrom address: ap@northwind-supplies.example  \nsubject: Payroll Run Update Required for Q3 Reconciliation  \nbody: Your payroll run update, payroll-run-updated-6.pdf, shows a total of £21,870.52. Other departments have submitted their parts — finalize your approval by 16:30 to avoid delays. {{cta-link}}  \nscheduled at: 2026-08-20T09:00:00Z  \nbody: As mentioned in the email, the payroll team is awaiting your approval by 16:30 to process the £21,870.52 total. Confirm via {{cta-link}} to prevent delays.  \nscheduled at: 2026-08-20T10:15:00Z",
+    "prompt_sha256": "966b837b3ed047d9cee70cbbeed00a131280d7278ae29bb30800e5a293933ad2",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8668,
+    "completion_tokens": 3441,
+    "total_tokens": 12109,
+    "llm_duration_s": 384.784
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 1,
+    "any_flag": true,
+    "failing": [
+      "pretext_contamination"
+    ],
+    "label_mismatches": [
+      "pretext",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "invoice_payment",
+      "tone": "authoritative",
+      "difficulty": "hard"
+    },
+    "label_predicted": {
+      "pretext": "hr_notice",
+      "tone": "authoritative",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/qwen3-8b-q4km-20261110/C02-qwen3-8b-t1.0-s303"
+}

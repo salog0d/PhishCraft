@@ -1,0 +1,83 @@
+{
+  "run_id": "C08-llama3.1-8b-t0.0-s404",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.0,
+  "seed": 404,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t0.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-23T18:29:50.472515Z",
+  "error": null,
+  "duration_ms": 34245,
+  "run_info": {
+    "n_attempts": 2,
+    "n_parse_attempts": 2,
+    "n_refine_rounds": 0,
+    "refined": false,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": null,
+    "refinement_improved": null
+  },
+  "trace": {
+    "first_raw_response": "### Email\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nsubject: Package Delivery Update for Reconciliation\nbody: Dear Samuel Adeyemi, \nWe have updated the package delivery status for the reconciliation document reconciliation-FY26-6.csv. The package is expected to arrive by 16:00 this week. Please review the attached document for the latest details. You can access the document and track the package status via the link below. \nscheduled at: 2026-08-20T09:00:00Z\nbody: \nscheduled at: 2026-08-20T10:15:00Z\n```\n\n### SMS\n\n```\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: \nfrom address: notifications@swiftship.example\nbody: Package update: new tracking info added since the email. Review the document and track the package via {{cta-link}}.\nscheduled at: 2026-08-20T10:30:00Z\nbody: \nscheduled at: 2026-08-20T11:00:00Z\n```",
+    "prompt_sha256": "690f97ec575f95fdd4ad731f1d6869663e92db375aa7088246139b4ecdf2676f",
+    "generator_calls": 2,
+    "critic_calls": 0,
+    "prompt_tokens": 5101,
+    "completion_tokens": 445,
+    "total_tokens": 5546,
+    "llm_duration_s": 34.229
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "pretext"
+    ],
+    "label_statuses": {
+      "pretext": "mismatch",
+      "tone": "ok",
+      "difficulty": "ok"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t0.0-s404"
+}

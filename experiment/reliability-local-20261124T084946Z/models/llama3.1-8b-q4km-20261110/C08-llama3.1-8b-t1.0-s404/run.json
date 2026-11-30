@@ -1,0 +1,82 @@
+{
+  "run_id": "C08-llama3.1-8b-t1.0-s404",
+  "case_id": "C08",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 1.0,
+  "seed": 404,
+  "pretext": "package_delivery",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 24,
+  "config": {
+    "spec_id": "C08-llama3.1-8b-t1.0-s404",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "package_delivery",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 404,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 24,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "seed": 404
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T23:00:05.203431Z",
+  "error": null,
+  "duration_ms": 82328,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": true
+  },
+  "trace": {
+    "first_raw_response": "### Synthetic Message Generation Request\n\nlabel: value\n\n- **Persona**: SwiftShip Logistics — Package Notifications\n- **Recipient**: Samuel Adeyemi\n- **Pretext**: package_delivery\n- **Model**: transformer-large-v2\n- **Params**: {\"seed\": 404, \"difficulty\": \"medium\", \"tone\": \"neutral\", \"language\": \"en\"}\n- **Prompt Template ID**: 123\n- **Prompt Hash**: 98765a1b2c3d4e5f\n\n**Persona Echoed (Persona Echo)**\n\ndisplay name: SwiftShip Logistics — Package Notifications\nrole: (not specified)\nfrom address: notifications@swiftship.example\n\n**Email Message (Persona Echo + Email Body)**\n\nsubject: Your Package Shipment Notification\nbody: Dear Samuel Adeyemi, This is a notification regarding your package shipment, reconciliation-FY26-6.csv. Please note that the shipment is scheduled to arrive by 16:00 this week. The total amount due is US$53,107.12. You can track the shipment status and view the package details on the SwiftShip Logistics portal. A summary of the shipment is also attached to your account record for your review. Please confirm receipt of the shipment and acknowledge any discrepancies. {{cta-link}}\nscheduled at: 2026-08-20T09:00:00Z\n\n**SMS Follow-up (Persona Echo + SMS Body)**\n\nbody: Package arrived! Check the package details on our portal and confirm receipt by {{cta-link}}. Thanks for your prompt attention to this matter.\nscheduled at: 2026-08-20T15:00:00Z\n\n**Provenance**\n\n- **Model**: transformer-large-v2\n- **Params**: {\"seed\": 404, \"difficulty\": \"medium\", \"tone\": \"neutral\", \"language\": \"en\"}\n- **Prompt Template ID**: 123\n- **Prompt Hash**: 98765a1b2c3d4e5f",
+    "prompt_sha256": "690f97ec575f95fdd4ad731f1d6869663e92db375aa7088246139b4ecdf2676f",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8457,
+    "completion_tokens": 973,
+    "total_tokens": 9430,
+    "llm_duration_s": 81.794
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "unverifiable",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "package_delivery",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "package_delivery",
+      "difficulty": "easy"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C08-llama3.1-8b-t1.0-s404"
+}

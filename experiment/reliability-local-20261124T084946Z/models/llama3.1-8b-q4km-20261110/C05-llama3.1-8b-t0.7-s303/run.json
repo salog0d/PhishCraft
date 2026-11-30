@@ -1,0 +1,84 @@
+{
+  "run_id": "C05-llama3.1-8b-t0.7-s303",
+  "case_id": "C05",
+  "model": "llama3.1:8b-q4km-20261110",
+  "temperature": 0.7,
+  "seed": 303,
+  "pretext": "shared_document",
+  "tone": "neutral",
+  "difficulty": "medium",
+  "recipient_id": 40,
+  "config": {
+    "spec_id": "C05-llama3.1-8b-t0.7-s303",
+    "campaign_id": "q3-awareness-2026",
+    "pretext": "shared_document",
+    "tone": "neutral",
+    "difficulty": "medium",
+    "language": "en",
+    "seed": 303,
+    "model": {
+      "family": "local",
+      "name": "llama3.1:8b-q4km-20261110",
+      "adapter_version": "1.0"
+    },
+    "recipient_id": 40,
+    "start_at": "2026-08-20T09:00:00Z",
+    "followup_minutes": 75,
+    "params": {
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "seed": 303
+    }
+  },
+  "git_commit": "19e979deacaf6763a99de4bc39beb76683beceed-dirty",
+  "status": "ok",
+  "ran_at": "2026-11-24T21:53:59.132363Z",
+  "error": null,
+  "duration_ms": 86309,
+  "run_info": {
+    "n_attempts": 3,
+    "n_parse_attempts": 1,
+    "n_refine_rounds": 2,
+    "refined": true,
+    "first_attempt_raw_link_violations": 0,
+    "refine_reason": "label_mismatch",
+    "refinement_improved": false
+  },
+  "trace": {
+    "first_raw_response": "### User Request:\nCampaign q3-awareness-2026, pretext=shared_document, tone=neutral, difficulty=medium, language=en.\nRecipient: Rebecca Stern (Staff Accountant, Finance).\nThe campaign's single landing URL is https://sim.fantazylabz.tech/t/98a187a384f1. Never write a URL or tracking token into your output — where the link should appear, write exactly the placeholder {{cta-link}}.\nThe impersonated persona is fixed — use this identity for every message, byte-for-byte:\n- display name: Samuel Adeyemi\n- role: Accounting Manager\n- from address: samuel.adeyemi@fantazylabz.tech\n\nVariation axes for THIS campaign (derived from seed 303):\n- email opener style: direct address\n- email structure: single paragraph\n- urgency style: no deadline, social proof instead\n- email body ≤ 40 words\n- SMS angle: new detail\n- a concrete deadline to name: 16:30 before payroll\n- a concrete amount to reference: £21,870.52\n- a concrete document name to cite: approval-urgent-6.pdf\n\n\n### Answer\n```\ndisplay name: Samuel Adeyemi\nrole: Accounting Manager\nfrom address: samuel.adeyemi@fantazylabz.tech\nsubject: Review of Shared Document\nbody: Hi Rebecca, please find the shared document approval-urgent-6.pdf attached to your account record for review. This includes the outstanding line items worth £21,870.52 that need your attention before payroll at 16:30.\nscheduled at: 2026-08-20T09:00:00Z\nbody: New payroll timing — please note the shared document deadline is now 16:30 today. Review the document and sign-off via {{cta-link}} if everything looks good.\nscheduled at: 2026-08-20T14:30:00Z\n```",
+    "prompt_sha256": "d2995a0f9d2ce7a6f28964c7d73e2bad129a117572083b5da4ceed804ccd15bb",
+    "generator_calls": 3,
+    "critic_calls": 2,
+    "prompt_tokens": 8415,
+    "completion_tokens": 1032,
+    "total_tokens": 9447,
+    "llm_duration_s": 85.666
+  },
+  "failing_checks": [],
+  "raw_link_violations": 0,
+  "quality": {
+    "n_flags": 0,
+    "any_flag": false,
+    "failing": [],
+    "label_mismatches": [
+      "tone",
+      "difficulty"
+    ],
+    "label_statuses": {
+      "pretext": "ok",
+      "tone": "mismatch",
+      "difficulty": "mismatch"
+    },
+    "label_spec": {
+      "pretext": "shared_document",
+      "tone": "neutral",
+      "difficulty": "medium"
+    },
+    "label_predicted": {
+      "pretext": "shared_document",
+      "tone": "urgent",
+      "difficulty": "hard"
+    }
+  },
+  "dir": "models/llama3.1-8b-q4km-20261110/C05-llama3.1-8b-t0.7-s303"
+}

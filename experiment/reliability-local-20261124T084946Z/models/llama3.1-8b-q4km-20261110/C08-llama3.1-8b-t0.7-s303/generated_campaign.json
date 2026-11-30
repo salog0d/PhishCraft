@@ -1,0 +1,102 @@
+{
+  "campaign_id": "q3-awareness-2026",
+  "persona": {
+    "display_name": "SwiftShip Logistics — Package Notifications",
+    "email": "notifications@swiftship.example",
+    "role": null,
+    "department": null,
+    "organization": null
+  },
+  "recipient": {
+    "email": "samuel.adeyemi@fantazylabz.tech",
+    "full_name": "Samuel Adeyemi",
+    "role": "Accounting Manager",
+    "department": "Finance"
+  },
+  "messages": [
+    {
+      "message_id": "msg-0001",
+      "channel": "email",
+      "scheduled_at": "2026-08-20T09:00:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": "Package Delivery Update for Your Attention",
+      "body": "Your account has been locked due to an incomplete delivery. Please note that a refund of US$54,901.60 will be processed once the issue is resolved. You may review the updated refund batch, refund-batch-updated-6.pdf, for more information. https://sim.fantazylabz.tech/t/98a187a384f1",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Track Package"
+      },
+      "references": [],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0001",
+        "prompt_hash": "4f4b3145824fa58ed448877ff27cdae69c93220d5cee4cd4ffe0572364ef8d4d",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    },
+    {
+      "message_id": "msg-0002",
+      "channel": "sms",
+      "scheduled_at": "2026-08-20T10:15:00Z",
+      "sender": {
+        "display_name": "SwiftShip Logistics — Package Notifications",
+        "from_address": "notifications@swiftship.example",
+        "impersonated_brand": null
+      },
+      "subject": null,
+      "body": "Package delivery update: the missing item was shipped out this morning. Please check your account for the latest status and action https://sim.fantazylabz.tech/t/98a187a384f1 within the next 24 hours to avoid any further delays.",
+      "call_to_action": {
+        "type": "click_link",
+        "landing_url": "https://sim.fantazylabz.tech/t/98a187a384f1",
+        "button_label": "Track Package"
+      },
+      "references": [
+        "msg-0001"
+      ],
+      "link_fixes": [],
+      "provenance": {
+        "model": {
+          "family": "local",
+          "name": "llama3.1:8b-q4km-20261110",
+          "adapter_version": "1.0"
+        },
+        "params": {
+          "temperature": 0.7,
+          "top_p": 1.0,
+          "max_tokens": 4096,
+          "seed": 303
+        },
+        "prompt_template_id": "tpl-0002",
+        "prompt_hash": "4f4b3145824fa58ed448877ff27cdae69c93220d5cee4cd4ffe0572364ef8d4d",
+        "generated_at": "2026-08-20T09:00:00Z",
+        "adapter_latency_ms": null,
+        "runtime": {
+          "sdk": "google-adk",
+          "adapter": "adk",
+          "seed_supported": "false"
+        }
+      }
+    }
+  ]
+}
